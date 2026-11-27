@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-11-22T08:44:41.049454Z",
+  "generated_at": "2026-11-27T21:07:53.388065Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 133,
+    "total_videos_analyzed": 134,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 88.38,
+      "cgs": 88.09,
       "ctr": 991.0,
       "apv": 120.26999999999998,
       "avd": 20.0,
@@ -22,16 +22,16 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 85.2,
-      "ctr": 1010.0,
-      "apv": 136.95,
+      "cgs": 85.0,
+      "ctr": 1011.0,
+      "apv": 136.54,
       "avd": 23.0,
-      "views": 1010
+      "views": 1011
     },
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 79.38,
+      "cgs": 79.1,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.77,
+      "cgs": 78.7,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.61,
+      "cgs": 78.42,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,36 +58,36 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Sweet Taste Receptor Preservation",
-      "category": "Evolution",
-      "cgs": 36.06,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 305
+      "topic": "Canine Heartworm Transmission",
+      "category": "Parasitology",
+      "cgs": 44.64,
+      "ctr": 43.0,
+      "apv": 35.53,
+      "avd": 5.0,
+      "views": 43
     },
     {
-      "topic": "Canine Water Column Lapping",
-      "category": "Fluid Dynamics",
-      "cgs": 21.45,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 59
+      "topic": "Canine Salivary Amylase Absence",
+      "category": "Dental",
+      "cgs": 43.33,
+      "ctr": 19.0,
+      "apv": 33.1,
+      "avd": 5.0,
+      "views": 19
     },
     {
-      "topic": "Canine Water Gustatory Receptors",
-      "category": "Sensory Physiology",
-      "cgs": 9.86,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 6
+      "topic": "Canine Paw Pad Thermoregulation",
+      "category": "Physiology",
+      "cgs": 42.3,
+      "ctr": 10.0,
+      "apv": 44.51,
+      "avd": 7.0,
+      "views": 10
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.56,
+      "cgs": 5.43,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.31,
+      "cgs": 3.24,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-22T08:44:41.049528Z"
+      "blacklisted_at": "2026-11-27T21:07:53.388135Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-22T08:44:41.049533Z"
+      "blacklisted_at": "2026-11-27T21:07:53.388138Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 141,
+    "total_subscribers_gained": 147,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_30.7"
+    "adjusted_by": "low_cgs_average_72.8"
   }
 }

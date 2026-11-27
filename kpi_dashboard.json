@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-22T08:46:12.800348Z",
+  "generated_at": "2026-11-27T21:23:02.191182Z",
   "kpis": {
-    "uploads": 133,
-    "views": 66381,
-    "ctr_average": 500.88,
-    "apv_average": 67.02,
-    "subscribers_gained": 141,
-    "cgs_average": 62.76,
+    "uploads": 134,
+    "views": 66854,
+    "ctr_average": 498.76,
+    "apv_average": 68.31,
+    "subscribers_gained": 147,
+    "cgs_average": 63.95,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Carnassial Shearing Mechanism",
       "Understanding Dog Adult Canine Lactase Deficiency",
-      "Understanding Dog Canine Heartworm Transmission"
+      "Understanding Dog Canine Heartworm Transmission",
+      "Why Your Dog Canine Kennel Cough Transmission"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.61,
-    "failure_rate_percent": 19.39,
-    "retry_rate_percent": 15.15,
-    "upload_latency_seconds": 4.51,
-    "generation_latency_seconds": 86.72
+    "success_rate_percent": 80.72,
+    "failure_rate_percent": 19.28,
+    "retry_rate_percent": 15.06,
+    "upload_latency_seconds": 5.64,
+    "generation_latency_seconds": 110.19
   },
   "warnings": []
 }

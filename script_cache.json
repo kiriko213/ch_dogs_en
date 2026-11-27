@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-22T08:46:12.788876Z",
+  "updated_at": "2026-11-27T21:23:02.182891Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3729,6 +3729,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-11-22T20:00:00Z"
+    },
+    {
+      "topic": "Canine Thoracic Limb Load Distribution",
+      "title": "Understanding Dog Canine Thoracic Limb Load Distribution",
+      "hook_framework": "Warning",
+      "script": "Be mindful that dogs carry most weight up front. Canine anatomy places sixty percent of mass on front limbs. Does your dog stand tall?",
+      "video_search_query": "dog standing alert",
+      "category": "Physics",
+      "subtopic": "Postural Mechanics",
+      "unique_fact": "Due to head and ribcage placement, dogs naturally support sixty percent of their static body mass on their thoracic limbs.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog standing alert",
+      "id": "aq_1795814463_0",
+      "status": "uploaded",
+      "locked_at": "2026-11-27T21:21:03.774892Z",
+      "used_at": "2026-11-27T21:23:02.181962Z",
+      "video_id": "ZBkBfE3cehI",
+      "original_title": "The Fascinating Reason Dogs Lean Front",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        35637297
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-28T20:00:00Z"
     }
   ]
 }
