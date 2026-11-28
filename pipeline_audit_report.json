@@ -1,7 +1,12 @@
 {
-  "timestamp": "2026-11-28T09:45:12.605032Z",
+  "timestamp": "2026-11-28T14:09:39.946674Z",
   "audit_status": "PASS",
   "findings": [
+    {
+      "category": "cache",
+      "severity": "WARNING",
+      "message": "Script cache is empty. Next run will force batch refill."
+    },
     {
       "category": "stability",
       "severity": "WARNING",

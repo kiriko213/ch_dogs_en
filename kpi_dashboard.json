@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-28T09:45:12.607263Z",
+  "generated_at": "2026-11-28T14:09:39.948595Z",
   "kpis": {
-    "uploads": 135,
+    "uploads": 136,
     "views": 66858,
     "ctr_average": 498.76,
     "apv_average": 68.31,
     "subscribers_gained": 147,
-    "cgs_average": 63.55,
+    "cgs_average": 63.17,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Understanding Dog Canine Heartworm Transmission",
       "Why Your Dog Canine Kennel Cough Transmission",
-      "Why Your Dog Canine Cutaneous Thermal Pad Vulnerability"
+      "Why Your Dog Canine Cutaneous Thermal Pad Vulnerability",
+      "Understanding Dog Canine Secure Base Attachment Effect"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.36,
-    "failure_rate_percent": 19.64,
-    "retry_rate_percent": 15.48,
-    "upload_latency_seconds": 9.53,
-    "generation_latency_seconds": 67.57
+    "success_rate_percent": 80.47,
+    "failure_rate_percent": 19.53,
+    "retry_rate_percent": 15.38,
+    "upload_latency_seconds": 5.85,
+    "generation_latency_seconds": 61.42
   },
   "warnings": []
 }

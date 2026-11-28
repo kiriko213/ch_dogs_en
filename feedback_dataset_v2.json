@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-11-28T09:23:49.756415Z",
+  "generated_at": "2026-11-28T14:08:32.269436Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 135,
+    "total_videos_analyzed": 136,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 88.13,
+      "cgs": 88.12,
       "ctr": 991.0,
       "apv": 120.26999999999998,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.98,
+      "cgs": 84.97,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 79.11,
+      "cgs": 79.14,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -58,15 +58,6 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Salivary Amylase Absence",
-      "category": "Dental",
-      "cgs": 43.33,
-      "ctr": 19.0,
-      "apv": 33.1,
-      "avd": 5.0,
-      "views": 19
-    },
-    {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
       "cgs": 42.3,
@@ -76,9 +67,18 @@
       "views": 10
     },
     {
+      "topic": "Canine Frenetic Random Activity Periods",
+      "category": "Neurophysiology",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Thoracic Limb Load Distribution",
       "category": "Physics",
-      "cgs": 9.5,
+      "cgs": 9.4,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.42,
+      "cgs": 5.41,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-28T09:23:49.756467Z"
+      "blacklisted_at": "2026-11-28T14:08:32.269496Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-28T09:23:49.756470Z"
+      "blacklisted_at": "2026-11-28T14:08:32.269499Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_51.8"
+    "adjusted_by": "low_cgs_average_30.8"
   }
 }

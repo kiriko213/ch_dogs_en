@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-28T09:45:12.601060Z",
+  "updated_at": "2026-11-28T14:09:39.941053Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3800,14 +3800,19 @@
       "development_stage": "Adult",
       "search_query": "dog playing",
       "id": "aq_1795859035_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-11-28T14:08:32.347780Z",
+      "used_at": "2026-11-28T14:09:39.940539Z",
+      "video_id": "-lLLS6PmGSQ",
       "original_title": "Why You Should Pause Fetch Games",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        6664402
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-28T20:00:00Z"
     }
   ]
 }

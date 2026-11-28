@@ -1,35 +1,35 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-11-28T09:23:48.458347Z",
+  "generated_at": "2026-11-28T14:08:31.185991Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 68.53,
+      "score": 68.49,
       "views": 991
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 64.48,
+      "score": 64.47,
       "views": 1000
     },
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "score": 59.92,
+      "score": 59.89,
       "views": 1011
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.29,
+      "score": 59.48,
       "views": 681
     },
     {
       "topic": "Crossed Extensor Balance Reflex",
       "category": "Neurology",
-      "score": 59.09,
+      "score": 59.07,
       "views": 1010
     }
   ],
@@ -55,13 +55,13 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.94,
+      "score": 0.93,
       "views": 1
     },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
-      "score": 0.43,
+      "score": 0.44,
       "views": 10
     }
   ]
