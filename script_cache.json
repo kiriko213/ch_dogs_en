@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-27T21:23:02.182891Z",
+  "updated_at": "2026-11-28T09:45:12.601060Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3757,6 +3757,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-11-28T20:00:00Z"
+    },
+    {
+      "topic": "Canine Frenetic Random Activity Periods",
+      "title": "Understanding Dog Canine Frenetic Random Activity Periods",
+      "hook_framework": "Myth vs Fact",
+      "script": "Sudden running bursts are healthy releases rather than crazy disobedience. These quick zoomies reset nervous system excitement after quiet hours. Does your dog get zoomies?",
+      "video_search_query": "dog running happy",
+      "category": "Neurophysiology",
+      "subtopic": "Arousal",
+      "unique_fact": "Frenetic Random Activity Periods are involuntary autonomic nervous system energy discharges that regulate stress and arousal.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog running happy",
+      "id": "aq_1795859035_0",
+      "status": "uploaded",
+      "locked_at": "2026-11-28T09:43:55.447840Z",
+      "used_at": "2026-11-28T09:45:12.600440Z",
+      "video_id": "zxHp3Bx8ZH4",
+      "original_title": "The Fascinating Reason Dogs Zoom",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        30432350
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-28T20:00:00Z"
+    },
+    {
+      "topic": "Canine Hyponatremia Water Intoxication",
+      "title": "Understanding Dog Canine Hyponatremia Water Intoxication",
+      "hook_framework": "Problem & Solution",
+      "script": "When your dog swims, taking calm breaks prevents water overconsumption. This pause keeps their sodium levels perfectly balanced. Does your dog love swimming?",
+      "video_search_query": "dog playing",
+      "category": "Safety",
+      "subtopic": "Physiology",
+      "unique_fact": "Swallowing lake or sprinkler water while retrieving toys can dilute canine blood electrolytes dangerously",
+      "angle": "Prevention",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog playing",
+      "id": "aq_1795859035_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Pause Fetch Games",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }

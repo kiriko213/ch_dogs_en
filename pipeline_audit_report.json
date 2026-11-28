@@ -1,16 +1,11 @@
 {
-  "timestamp": "2026-11-27T21:23:02.188146Z",
+  "timestamp": "2026-11-28T09:45:12.605032Z",
   "audit_status": "PASS",
   "findings": [
     {
-      "category": "cache",
-      "severity": "WARNING",
-      "message": "Script cache is empty. Next run will force batch refill."
-    },
-    {
       "category": "stability",
       "severity": "WARNING",
-      "message": "High frequency of recorded failures in failure registry (32 events)."
+      "message": "High frequency of recorded failures in failure registry (33 events)."
     }
   ]
 }

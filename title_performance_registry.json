@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "video_id": "le4dVwkyuzg",
-      "title": "Understanding Dog Adult Canine Lactase Deficiency",
-      "ctr": 0.0,
-      "apv": 0.0,
-      "subscribers_gained": 0,
-      "performance_score": 0.0,
-      "recorded_at": "2026-10-20T10:01:59.223746Z"
-    },
-    {
       "video_id": "eS-2bjHd3eA",
       "title": "Understanding Dog Canine Heartworm Transmission",
       "ctr": 0.0,
@@ -449,6 +440,15 @@
       "subscribers_gained": 0,
       "performance_score": 0.0,
       "recorded_at": "2026-11-27T21:23:02.187381Z"
+    },
+    {
+      "video_id": "zxHp3Bx8ZH4",
+      "title": "Understanding Dog Canine Frenetic Random Activity Periods",
+      "ctr": 0.0,
+      "apv": 0.0,
+      "subscribers_gained": 0,
+      "performance_score": 0.0,
+      "recorded_at": "2026-11-28T09:45:12.604467Z"
     }
   ]
 }
