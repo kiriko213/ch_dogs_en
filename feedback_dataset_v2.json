@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-11-29T14:11:04.986591Z",
+  "generated_at": "2026-11-29T20:26:09.277380Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 138,
+    "total_videos_analyzed": 139,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 88.08,
+      "cgs": 88.07,
       "ctr": 991.0,
       "apv": 120.26999999999998,
       "avd": 20.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 79.15,
+      "cgs": 79.17,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.37,
+      "cgs": 78.36,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -60,29 +60,29 @@
     {
       "topic": "Canine Thoracic Limb Load Distribution",
       "category": "Physics",
-      "cgs": 37.09,
+      "cgs": 41.02,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 67
-    },
-    {
-      "topic": "Canine Hyponatremia Water Intoxication",
-      "category": "Safety",
-      "cgs": 30.75,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 60
+      "views": 101
     },
     {
       "topic": "Canine Paroxysmal Respiration",
       "category": "Respiratory Physiology",
-      "cgs": 10.0,
+      "cgs": 38.45,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 2
+    },
+    {
+      "topic": "Canine Flea Saliva Hypersensitivity",
+      "category": "Healthcare",
+      "cgs": 20.05,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 75
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-29T14:11:04.986644Z"
+      "blacklisted_at": "2026-11-29T20:26:09.277440Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-29T14:11:04.986646Z"
+      "blacklisted_at": "2026-11-29T20:26:09.277444Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_28.3"
+    "adjusted_by": "low_cgs_average_33.4"
   }
 }

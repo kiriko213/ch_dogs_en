@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-29T14:12:27.124785Z",
+  "updated_at": "2026-11-29T20:48:33.342412Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3869,6 +3869,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-11-29T20:00:00Z"
+    },
+    {
+      "topic": "Canine Coronary Collateral Circulation",
+      "title": "Understanding Dog Canine Coronary Collateral Circulation",
+      "hook_framework": "Secret Meaning",
+      "script": "Your dog possesses natural heart protection. Dense collateral vessels create alternative bypass routes, keeping heart tissue fully oxygenated. Does your dog walk daily?",
+      "video_search_query": "dog owner walking",
+      "category": "Cardiovascular",
+      "subtopic": "Vascular Anatomy",
+      "unique_fact": "Canine myocardial architecture features extensive native collateral microvessels that provide alternative blood flow routes.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Senior",
+      "search_query": "dog owner walking",
+      "id": "aq_1795985232_0",
+      "status": "uploaded",
+      "locked_at": "2026-11-29T20:47:12.554789Z",
+      "used_at": "2026-11-29T20:48:33.341782Z",
+      "video_id": "bJgSWIK9Who",
+      "original_title": "Why You Should Walk With Your Dog",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        16491685
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-30T20:00:00Z"
     }
   ]
 }

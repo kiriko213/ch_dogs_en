@@ -237,6 +237,20 @@
       "error_type": "UPLOAD_FAILURE",
       "error_message": "[SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2592)",
       "recovery_action": "Retrying YouTube upload (attempt 1/2)..."
+    },
+    {
+      "timestamp": "2026-11-29T20:36:08.280177Z",
+      "component": "Gemini_API",
+      "error_type": "GENERATION_FAILURE",
+      "error_message": "504 Deadline expired before operation could complete.",
+      "recovery_action": "Retrying Gemini generation (attempt 1/3)..."
+    },
+    {
+      "timestamp": "2026-11-29T20:48:23.369581Z",
+      "component": "YouTube_Upload",
+      "error_type": "UPLOAD_FAILURE",
+      "error_message": "[SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2592)",
+      "recovery_action": "Retrying YouTube upload (attempt 1/2)..."
     }
   ]
 }
