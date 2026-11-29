@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-28T14:09:39.941053Z",
+  "updated_at": "2026-11-29T09:47:36.638915Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3813,6 +3813,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-11-28T20:00:00Z"
+    },
+    {
+      "topic": "Canine Paroxysmal Respiration",
+      "title": "Understanding Dog Canine Paroxysmal Respiration",
+      "hook_framework": "Problem & Solution",
+      "script": "When your dog snorts inward suddenly, they are experiencing reverse sneezing. Gently stroking their throat resets the soft palate quickly. Has your dog done this?",
+      "video_search_query": "cute dog couch",
+      "category": "Respiratory Physiology",
+      "subtopic": "Airway Reflex",
+      "unique_fact": "Reverse sneezing is a benign mechanical spasm caused by transient irritation of the nasopharynx and soft palate.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "cute dog couch",
+      "id": "aq_1795945549_0",
+      "status": "uploaded",
+      "locked_at": "2026-11-29T09:45:49.621035Z",
+      "used_at": "2026-11-29T09:47:36.638074Z",
+      "video_id": "cNB2SmNQ7CM",
+      "original_title": "What Your Dog's Snort Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0,
+      "video_ids": [
+        34931516
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-29T20:00:00Z"
+    },
+    {
+      "topic": "Canine Flea Saliva Hypersensitivity",
+      "title": "Understanding Dog Canine Flea Saliva Hypersensitivity",
+      "hook_framework": "Myth vs Fact",
+      "script": "Your dog actually reacts to flea saliva rather than bug bites. One bite triggers intense itching across their entire coat. Does your dog scratch often?",
+      "video_search_query": "dog running",
+      "category": "Healthcare",
+      "subtopic": "Immunology",
+      "unique_fact": "A single flea bite deposits salivary antigens that induce a systemic histamine reaction in sensitive dogs.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog running",
+      "id": "aq_1795945549_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Check Dogs For Fleas",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }
