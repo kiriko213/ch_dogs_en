@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-11-29T09:21:22.618269Z",
+  "generated_at": "2026-11-29T14:11:04.986591Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 137,
+    "total_videos_analyzed": 138,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 88.09,
+      "cgs": 88.08,
       "ctr": 991.0,
       "apv": 120.26999999999998,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.95,
+      "cgs": 84.94,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 79.12,
+      "cgs": 79.15,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -58,18 +58,9 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Paw Pad Thermoregulation",
-      "category": "Physiology",
-      "cgs": 42.3,
-      "ctr": 10.0,
-      "apv": 44.51,
-      "avd": 7.0,
-      "views": 10
-    },
-    {
       "topic": "Canine Thoracic Limb Load Distribution",
       "category": "Physics",
-      "cgs": 37.16,
+      "cgs": 37.09,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,16 +69,25 @@
     {
       "topic": "Canine Hyponatremia Water Intoxication",
       "category": "Safety",
-      "cgs": 30.83,
+      "cgs": 30.75,
       "ctr": null,
       "apv": null,
       "avd": null,
       "views": 60
     },
     {
+      "topic": "Canine Paroxysmal Respiration",
+      "category": "Respiratory Physiology",
+      "cgs": 10.0,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.4,
+      "cgs": 5.39,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-29T09:21:22.618350Z"
+      "blacklisted_at": "2026-11-29T14:11:04.986644Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-11-29T09:21:22.618356Z"
+      "blacklisted_at": "2026-11-29T14:11:04.986646Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_37.4"
+    "adjusted_by": "low_cgs_average_28.3"
   }
 }

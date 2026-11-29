@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-29T09:47:36.638915Z",
+  "updated_at": "2026-11-29T14:12:27.124785Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3856,14 +3856,19 @@
       "development_stage": "Adult",
       "search_query": "dog running",
       "id": "aq_1795945549_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-11-29T14:11:05.106379Z",
+      "used_at": "2026-11-29T14:12:27.124164Z",
+      "video_id": "kOGI6bMF-IM",
       "original_title": "Why You Should Check Dogs For Fleas",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        36609977
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-11-29T20:00:00Z"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T09:47:36.647488Z",
+  "generated_at": "2026-11-29T14:12:27.134634Z",
   "kpis": {
-    "uploads": 137,
-    "views": 67159,
+    "uploads": 138,
+    "views": 67162,
     "ctr_average": 498.83,
     "apv_average": 68.33,
     "subscribers_gained": 147,
-    "cgs_average": 63.38,
+    "cgs_average": 63.01,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Cutaneous Thermal Pad Vulnerability",
       "Understanding Dog Canine Secure Base Attachment Effect",
-      "Understanding Dog Canine Self Domestication Flight Distance"
+      "Understanding Dog Canine Self Domestication Flight Distance",
+      "Why Your Dog Canine Epiphyseal Plate Ossification"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.12,
-    "failure_rate_percent": 19.88,
-    "retry_rate_percent": 15.79,
-    "upload_latency_seconds": 10.56,
-    "generation_latency_seconds": 96.38
+    "success_rate_percent": 80.23,
+    "failure_rate_percent": 19.77,
+    "retry_rate_percent": 15.7,
+    "upload_latency_seconds": 4.6,
+    "generation_latency_seconds": 77.11
   },
   "warnings": []
 }
