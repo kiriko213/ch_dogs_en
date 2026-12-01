@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T20:48:33.349545Z",
+  "generated_at": "2026-12-01T23:56:05.617355Z",
   "kpis": {
-    "uploads": 139,
-    "views": 67312,
-    "ctr_average": 498.94,
-    "apv_average": 68.32,
-    "subscribers_gained": 147,
-    "cgs_average": 63.02,
+    "uploads": 140,
+    "views": 69669,
+    "ctr_average": 494.28,
+    "apv_average": 71.2,
+    "subscribers_gained": 151,
+    "cgs_average": 63.67,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Understanding Dog Canine Self Domestication Flight Distance",
       "Why Your Dog Canine Epiphyseal Plate Ossification",
-      "Why Your Dog Canine Geophagia Soil Ingestion"
+      "Why Your Dog Canine Geophagia Soil Ingestion",
+      "Why Your Dog Allium Toxicosis Heinz Bodies"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.43,
-    "failure_rate_percent": 20.57,
-    "retry_rate_percent": 16.57,
-    "upload_latency_seconds": 9.97,
-    "generation_latency_seconds": 70.75
+    "success_rate_percent": 79.55,
+    "failure_rate_percent": 20.45,
+    "retry_rate_percent": 16.48,
+    "upload_latency_seconds": 4.9,
+    "generation_latency_seconds": 129.4
   },
   "warnings": []
 }

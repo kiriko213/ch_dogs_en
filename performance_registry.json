@@ -1,9 +1,9 @@
 {
   "channel": "ch_dogs_en",
-  "updated_at": "2026-11-29T20:26:07.860956Z",
-  "average_views": 484.26,
+  "updated_at": "2026-12-01T23:46:59.983080Z",
+  "average_views": 497.64,
   "summary": {
-    "total_videos_tracked": 139,
+    "total_videos_tracked": 140,
     "top_performing_category": "History",
     "lowest_performing_category": "Dental"
   },
@@ -15,7 +15,7 @@
       "category": "default",
       "title": "Dog Episodic Memory's Deepest Secrets",
       "first_tracked_at": "2026-06-22T13:55:43.070877Z",
-      "last_updated_at": "2026-11-29T20:26:07.854251Z",
+      "last_updated_at": "2026-12-01T23:46:59.974776Z",
       "metrics": {
         "views": 265,
         "likes": 2,
@@ -26,10 +26,10 @@
         "apv": 73.96,
         "avd": 9.0
       },
-      "performance_score": 64.6,
-      "performance_score_v1": 19.72,
-      "performance_score_v2": 15.48,
-      "cgs_score": 64.6
+      "performance_score": 64.53,
+      "performance_score_v1": 19.35,
+      "performance_score_v2": 15.18,
+      "cgs_score": 64.53
     },
     {
       "video_id": "rR_qYus7ivE",
@@ -38,7 +38,7 @@
       "category": "default",
       "title": "The Truth About Dog Noses",
       "first_tracked_at": "2026-06-20T13:51:28.810023Z",
-      "last_updated_at": "2026-11-29T20:26:07.859109Z",
+      "last_updated_at": "2026-12-01T23:46:59.980645Z",
       "metrics": {
         "views": 237,
         "likes": 2,
@@ -49,10 +49,10 @@
         "apv": 88.32,
         "avd": 10.0
       },
-      "performance_score": 66.46,
-      "performance_score_v1": 18.99,
-      "performance_score_v2": 14.85,
-      "cgs_score": 66.46
+      "performance_score": 66.4,
+      "performance_score_v1": 18.66,
+      "performance_score_v2": 14.59,
+      "cgs_score": 66.4
     },
     {
       "video_id": "HXcXSfrEMR4",
@@ -61,7 +61,7 @@
       "category": "default",
       "title": "This Dog Vocal Communication Will Shock You",
       "first_tracked_at": "2026-07-17T22:04:11.668259Z",
-      "last_updated_at": "2026-11-29T20:26:07.859155Z",
+      "last_updated_at": "2026-12-01T23:46:59.980680Z",
       "metrics": {
         "views": 271,
         "likes": 0,
@@ -72,10 +72,10 @@
         "apv": 87.19,
         "avd": 10.0
       },
-      "performance_score": 63.55,
-      "performance_score_v1": 13.99,
-      "performance_score_v2": 11.2,
-      "cgs_score": 63.55
+      "performance_score": 63.48,
+      "performance_score_v1": 13.61,
+      "performance_score_v2": 10.9,
+      "cgs_score": 63.48
     },
     {
       "video_id": "q9RUBk19_QA",
@@ -84,7 +84,7 @@
       "category": "Nutrition",
       "title": "Why Your Dog Grape Toxicity In Canine Nutrition",
       "first_tracked_at": "2026-08-02T04:59:55.603651Z",
-      "last_updated_at": "2026-11-29T20:26:07.859175Z",
+      "last_updated_at": "2026-12-01T23:46:59.980705Z",
       "metrics": {
         "views": 80,
         "likes": 1,
@@ -95,10 +95,10 @@
         "apv": 44.67,
         "avd": 6.0
       },
-      "performance_score": 49.96,
-      "performance_score_v1": 14.13,
-      "performance_score_v2": 10.83,
-      "cgs_score": 49.96
+      "performance_score": 49.94,
+      "performance_score_v1": 14.02,
+      "performance_score_v2": 10.74,
+      "cgs_score": 49.94
     },
     {
       "video_id": "VciACp6hcls",
@@ -107,7 +107,7 @@
       "category": "Biomechanics",
       "title": "Why Your Dog Canine Lapping Mechanics",
       "first_tracked_at": "2026-08-02T07:40:48.853697Z",
-      "last_updated_at": "2026-11-29T20:26:07.859191Z",
+      "last_updated_at": "2026-12-01T23:46:59.980726Z",
       "metrics": {
         "views": 912,
         "likes": 16,
@@ -118,10 +118,10 @@
         "apv": 64.85,
         "avd": 10.0
       },
-      "performance_score": 68.87,
-      "performance_score_v1": 61.12,
-      "performance_score_v2": 48.22,
-      "cgs_score": 68.87
+      "performance_score": 68.62,
+      "performance_score_v1": 59.85,
+      "performance_score_v2": 47.2,
+      "cgs_score": 68.62
     },
     {
       "video_id": "OJFt1ByU_FA",
@@ -130,7 +130,7 @@
       "category": "Behavior",
       "title": "Why Your Dog Frenetic Random Activity Periods",
       "first_tracked_at": "2026-08-02T13:49:45.350925Z",
-      "last_updated_at": "2026-11-29T20:26:07.859206Z",
+      "last_updated_at": "2026-12-01T23:46:59.980746Z",
       "metrics": {
         "views": 1301,
         "likes": 15,
@@ -141,10 +141,10 @@
         "apv": 61.6,
         "avd": 9.0
       },
-      "performance_score": 75.34,
+      "performance_score": 75.33,
       "performance_score_v1": 59.22,
-      "performance_score_v2": 46.95,
-      "cgs_score": 75.34
+      "performance_score_v2": 46.94,
+      "cgs_score": 75.33
     },
     {
       "video_id": "7v1QhfHpoOY",
@@ -153,7 +153,7 @@
       "category": "Physiology",
       "title": "Understanding Dog Canine Paw Pad Thermoregulation",
       "first_tracked_at": "2026-08-03T05:11:52.472080Z",
-      "last_updated_at": "2026-11-29T20:26:07.859228Z",
+      "last_updated_at": "2026-12-01T23:46:59.980773Z",
       "metrics": {
         "views": 10,
         "likes": 0,
@@ -165,8 +165,8 @@
         "avd": 7.0
       },
       "performance_score": 42.3,
-      "performance_score_v1": 0.52,
-      "performance_score_v2": 0.44,
+      "performance_score_v1": 0.5,
+      "performance_score_v2": 0.43,
       "cgs_score": 42.3
     },
     {
@@ -176,7 +176,7 @@
       "category": "Sleep",
       "title": "Understanding Dog Canine Rem Sleep Dynamics",
       "first_tracked_at": "2026-08-03T08:41:37.374225Z",
-      "last_updated_at": "2026-11-29T20:26:07.859246Z",
+      "last_updated_at": "2026-12-01T23:46:59.980795Z",
       "metrics": {
         "views": 812,
         "likes": 9,
@@ -187,10 +187,10 @@
         "apv": 67.25,
         "avd": 9.0
       },
-      "performance_score": 71.77,
-      "performance_score_v1": 50.79,
-      "performance_score_v2": 40.21,
-      "cgs_score": 71.77
+      "performance_score": 71.55,
+      "performance_score_v1": 49.66,
+      "performance_score_v2": 39.31,
+      "cgs_score": 71.55
     },
     {
       "video_id": "Xxpa8xe-O1U",
@@ -199,7 +199,7 @@
       "category": "Body Language",
       "title": "Why Your Dog Canine Play Bow Communication",
       "first_tracked_at": "2026-08-03T15:12:29.344988Z",
-      "last_updated_at": "2026-11-29T20:26:07.859266Z",
+      "last_updated_at": "2026-12-01T23:46:59.980822Z",
       "metrics": {
         "views": 51,
         "likes": 0,
@@ -210,10 +210,10 @@
         "apv": 48.64,
         "avd": 8.0
       },
-      "performance_score": 49.27,
-      "performance_score_v1": 2.63,
-      "performance_score_v2": 2.14,
-      "cgs_score": 49.27
+      "performance_score": 49.26,
+      "performance_score_v1": 2.56,
+      "performance_score_v2": 2.08,
+      "cgs_score": 49.26
     },
     {
       "video_id": "MsUF_nBempI",
@@ -222,7 +222,7 @@
       "category": "Training",
       "title": "Understanding Dog Dog Reward Association Timing",
       "first_tracked_at": "2026-08-04T04:48:04.683089Z",
-      "last_updated_at": "2026-11-29T20:26:07.859282Z",
+      "last_updated_at": "2026-12-01T23:46:59.980841Z",
       "metrics": {
         "views": 203,
         "likes": 9,
@@ -233,10 +233,10 @@
         "apv": 61.92999999999999,
         "avd": 9.0
       },
-      "performance_score": 66.48,
-      "performance_score_v1": 45.95,
-      "performance_score_v2": 35.01,
-      "cgs_score": 66.48
+      "performance_score": 66.42,
+      "performance_score_v1": 45.67,
+      "performance_score_v2": 34.79,
+      "cgs_score": 66.42
     },
     {
       "video_id": "si1teOx1sT8",
@@ -245,7 +245,7 @@
       "category": "Anatomy",
       "title": "The Reason Dogs Have 42 Teeth",
       "first_tracked_at": "2026-08-04T07:47:58.463606Z",
-      "last_updated_at": "2026-11-29T20:26:07.859295Z",
+      "last_updated_at": "2026-12-01T23:46:59.980860Z",
       "metrics": {
         "views": 58,
         "likes": 0,
@@ -256,10 +256,10 @@
         "apv": 54.78000000000001,
         "avd": 7.0
       },
-      "performance_score": 51.9,
-      "performance_score_v1": 2.99,
-      "performance_score_v2": 2.43,
-      "cgs_score": 51.9
+      "performance_score": 51.88,
+      "performance_score_v1": 2.91,
+      "performance_score_v2": 2.36,
+      "cgs_score": 51.88
     },
     {
       "video_id": "lRQ5hyKnc0c",
@@ -268,7 +268,7 @@
       "category": "Evolution",
       "title": "Understanding Dog Canine Starch Digestion",
       "first_tracked_at": "2026-08-04T14:36:48.236841Z",
-      "last_updated_at": "2026-11-29T20:26:07.859308Z",
+      "last_updated_at": "2026-12-01T23:46:59.980877Z",
       "metrics": {
         "views": 800,
         "likes": 13,
@@ -279,10 +279,10 @@
         "apv": 65.62,
         "avd": 9.0
       },
-      "performance_score": 71.81,
-      "performance_score_v1": 54.3,
-      "performance_score_v2": 42.82,
-      "cgs_score": 71.81
+      "performance_score": 71.59,
+      "performance_score_v1": 53.19,
+      "performance_score_v2": 41.93,
+      "cgs_score": 71.59
     },
     {
       "video_id": "b1CnFm706_c",
@@ -291,7 +291,7 @@
       "category": "Bonding",
       "title": "Understanding Dog Physical Weight Leaning Behavior",
       "first_tracked_at": "2026-08-05T04:47:19.475776Z",
-      "last_updated_at": "2026-11-29T20:26:07.859321Z",
+      "last_updated_at": "2026-12-01T23:46:59.980894Z",
       "metrics": {
         "views": 899,
         "likes": 14,
@@ -302,10 +302,10 @@
         "apv": 65.02,
         "avd": 8.0
       },
-      "performance_score": 66.51,
-      "performance_score_v1": 58.87,
-      "performance_score_v2": 46.5,
-      "cgs_score": 66.51
+      "performance_score": 66.26,
+      "performance_score_v1": 57.62,
+      "performance_score_v2": 45.5,
+      "cgs_score": 66.26
     },
     {
       "video_id": "rh7saz8wyM0",
@@ -314,7 +314,7 @@
       "category": "Navigation",
       "title": "Why Your Dog Canine Geomagnetic Orientation",
       "first_tracked_at": "2026-08-05T07:49:38.153510Z",
-      "last_updated_at": "2026-11-29T20:26:07.859333Z",
+      "last_updated_at": "2026-12-01T23:46:59.980912Z",
       "metrics": {
         "views": 1304,
         "likes": 12,
@@ -337,7 +337,7 @@
       "category": "Biomechanics",
       "title": "Understanding Dog Hind Leg Sploot Posture Mechanics",
       "first_tracked_at": "2026-08-05T14:29:18.515071Z",
-      "last_updated_at": "2026-11-29T20:26:07.859345Z",
+      "last_updated_at": "2026-12-01T23:46:59.980928Z",
       "metrics": {
         "views": 315,
         "likes": 1,
@@ -348,10 +348,10 @@
         "apv": 53.400000000000006,
         "avd": 9.0
       },
-      "performance_score": 53.76,
-      "performance_score_v1": 18.8,
-      "performance_score_v2": 14.95,
-      "cgs_score": 53.76
+      "performance_score": 53.67,
+      "performance_score_v1": 18.36,
+      "performance_score_v2": 14.59,
+      "cgs_score": 53.67
     },
     {
       "video_id": "J5KmDMb2bnA",
@@ -360,21 +360,21 @@
       "category": "Sensory Biology",
       "title": "Why Your Dog Canine Tactile Whiskers",
       "first_tracked_at": "2026-08-06T04:48:24.166069Z",
-      "last_updated_at": "2026-11-29T20:26:07.859356Z",
+      "last_updated_at": "2026-12-01T23:46:59.980944Z",
       "metrics": {
         "views": 866,
         "likes": 7,
         "comments": 0,
         "retention": 53.900000000000006,
-        "ctr": 865.0,
+        "ctr": 866.0,
         "subscribers_gained": 2,
         "apv": 53.900000000000006,
         "avd": 9.0
       },
-      "performance_score": 64.88,
-      "performance_score_v1": 51.17,
-      "performance_score_v2": 40.65,
-      "cgs_score": 64.88
+      "performance_score": 64.63,
+      "performance_score_v1": 49.97,
+      "performance_score_v2": 39.68,
+      "cgs_score": 64.63
     },
     {
       "video_id": "GUunj_VNnwc",
@@ -383,7 +383,7 @@
       "category": "Evolution",
       "title": "Understanding Dog Eyebrow Muscle Facial Evolution",
       "first_tracked_at": "2026-08-06T07:49:04.463982Z",
-      "last_updated_at": "2026-11-29T20:26:07.859368Z",
+      "last_updated_at": "2026-12-01T23:46:59.980959Z",
       "metrics": {
         "views": 164,
         "likes": 5,
@@ -394,10 +394,10 @@
         "apv": 43.3,
         "avd": 7.0
       },
-      "performance_score": 57.01,
-      "performance_score_v1": 32.86,
-      "performance_score_v2": 25.1,
-      "cgs_score": 57.01
+      "performance_score": 56.96,
+      "performance_score_v1": 32.63,
+      "performance_score_v2": 24.91,
+      "cgs_score": 56.96
     },
     {
       "video_id": "rZhnTPLorkU",
@@ -406,7 +406,7 @@
       "category": "Locomotion",
       "title": "Why Your Dog Dog Paddle Biomechanics",
       "first_tracked_at": "2026-08-06T14:32:32.942311Z",
-      "last_updated_at": "2026-11-29T20:26:07.859379Z",
+      "last_updated_at": "2026-12-01T23:46:59.980975Z",
       "metrics": {
         "views": 1306,
         "likes": 16,
@@ -419,7 +419,7 @@
       },
       "performance_score": 68.59,
       "performance_score_v1": 61.33,
-      "performance_score_v2": 50.45,
+      "performance_score_v2": 50.44,
       "cgs_score": 68.59
     },
     {
@@ -429,7 +429,7 @@
       "category": "Nutrition",
       "title": "Why Your Dog Canine Grass Eating",
       "first_tracked_at": "2026-08-07T04:15:09.056510Z",
-      "last_updated_at": "2026-11-29T20:26:07.859390Z",
+      "last_updated_at": "2026-12-01T23:46:59.980990Z",
       "metrics": {
         "views": 1201,
         "likes": 6,
@@ -452,9 +452,9 @@
       "category": "Behavior",
       "title": "Understanding Dog Canine Deep Sighing Meaning",
       "first_tracked_at": "2026-08-07T14:18:51.702661Z",
-      "last_updated_at": "2026-11-29T20:26:07.859402Z",
+      "last_updated_at": "2026-12-01T23:46:59.981007Z",
       "metrics": {
-        "views": 1060,
+        "views": 1061,
         "likes": 17,
         "comments": 0,
         "retention": 69.33,
@@ -464,8 +464,8 @@
         "avd": 11.0
       },
       "performance_score": 73.41,
-      "performance_score_v1": 62.83,
-      "performance_score_v2": 49.66,
+      "performance_score_v1": 62.82,
+      "performance_score_v2": 49.64,
       "cgs_score": 73.41
     },
     {
@@ -475,7 +475,7 @@
       "category": "Behavior",
       "title": "Why Your Dog Canine Contagious Yawning",
       "first_tracked_at": "2026-08-08T03:12:38.818504Z",
-      "last_updated_at": "2026-11-29T20:26:07.859414Z",
+      "last_updated_at": "2026-12-01T23:46:59.981023Z",
       "metrics": {
         "views": 903,
         "likes": 8,
@@ -486,10 +486,10 @@
         "apv": 68.05,
         "avd": 10.0
       },
-      "performance_score": 70.68,
-      "performance_score_v1": 53.71,
-      "performance_score_v2": 42.65,
-      "cgs_score": 70.68
+      "performance_score": 70.43,
+      "performance_score_v1": 52.45,
+      "performance_score_v2": 41.64,
+      "cgs_score": 70.43
     },
     {
       "video_id": "53pNaGmaIvs",
@@ -498,7 +498,7 @@
       "category": "Aging",
       "title": "Understanding Dog Premature Graying In Canines",
       "first_tracked_at": "2026-08-08T05:54:57.385734Z",
-      "last_updated_at": "2026-11-29T20:26:07.859425Z",
+      "last_updated_at": "2026-12-01T23:46:59.981038Z",
       "metrics": {
         "views": 684,
         "likes": 11,
@@ -509,10 +509,10 @@
         "apv": 48.37,
         "avd": 8.0
       },
-      "performance_score": 58.12,
-      "performance_score_v1": 48.18,
-      "performance_score_v2": 37.93,
-      "cgs_score": 58.12
+      "performance_score": 57.93,
+      "performance_score_v1": 47.23,
+      "performance_score_v2": 37.17,
+      "cgs_score": 57.93
     },
     {
       "video_id": "XAYTQOgsPck",
@@ -521,7 +521,7 @@
       "category": "Nutrition",
       "title": "Understanding Dog Canine Water And Sweet Receptors",
       "first_tracked_at": "2026-08-08T13:09:25.467285Z",
-      "last_updated_at": "2026-11-29T20:26:07.859436Z",
+      "last_updated_at": "2026-12-01T23:46:59.981053Z",
       "metrics": {
         "views": 150,
         "likes": 1,
@@ -532,10 +532,10 @@
         "apv": 51.22,
         "avd": 8.0
       },
-      "performance_score": 52.26,
-      "performance_score_v1": 13.08,
-      "performance_score_v2": 10.23,
-      "cgs_score": 52.26
+      "performance_score": 52.22,
+      "performance_score_v1": 12.87,
+      "performance_score_v2": 10.06,
+      "cgs_score": 52.22
     },
     {
       "video_id": "YmmyFJiuX08",
@@ -544,7 +544,7 @@
       "category": "Vision",
       "title": "Why Your Dog Canine Dichromatic Color Vision",
       "first_tracked_at": "2026-08-09T03:20:24.239965Z",
-      "last_updated_at": "2026-11-29T20:26:07.859448Z",
+      "last_updated_at": "2026-12-01T23:46:59.981068Z",
       "metrics": {
         "views": 408,
         "likes": 9,
@@ -555,10 +555,10 @@
         "apv": 58.42,
         "avd": 9.0
       },
-      "performance_score": 59.94,
-      "performance_score_v1": 38.71,
-      "performance_score_v2": 30.12,
-      "cgs_score": 59.94
+      "performance_score": 59.83,
+      "performance_score_v1": 38.14,
+      "performance_score_v2": 29.67,
+      "cgs_score": 59.83
     },
     {
       "video_id": "E2pS9Sm8OF0",
@@ -567,7 +567,7 @@
       "category": "Genetics",
       "title": "Why Your Dog Canine Hypersociability Genetics",
       "first_tracked_at": "2026-08-09T05:57:00.173990Z",
-      "last_updated_at": "2026-11-29T20:26:07.859458Z",
+      "last_updated_at": "2026-12-01T23:46:59.981083Z",
       "metrics": {
         "views": 182,
         "likes": 3,
@@ -578,10 +578,10 @@
         "apv": 75.38,
         "avd": 12.0
       },
-      "performance_score": 63.13,
-      "performance_score_v1": 22.58,
-      "performance_score_v2": 17.44,
-      "cgs_score": 63.13
+      "performance_score": 63.08,
+      "performance_score_v1": 22.33,
+      "performance_score_v2": 17.24,
+      "cgs_score": 63.08
     },
     {
       "video_id": "V1muk7Ieux8",
@@ -590,7 +590,7 @@
       "category": "Reproduction",
       "title": "Why Your Dog Canine Pseudopregnancy Hormones",
       "first_tracked_at": "2026-08-09T13:12:20.244187Z",
-      "last_updated_at": "2026-11-29T20:26:07.859469Z",
+      "last_updated_at": "2026-12-01T23:46:59.981099Z",
       "metrics": {
         "views": 258,
         "likes": 0,
@@ -601,10 +601,10 @@
         "apv": 74.22,
         "avd": 11.0
       },
-      "performance_score": 61.0,
-      "performance_score_v1": 13.32,
-      "performance_score_v2": 10.69,
-      "cgs_score": 61.0
+      "performance_score": 60.93,
+      "performance_score_v1": 12.96,
+      "performance_score_v2": 10.4,
+      "cgs_score": 60.93
     },
     {
       "video_id": "Y7jmbNWEg7Q",
@@ -613,7 +613,7 @@
       "category": "Health",
       "title": "The Fascinating Reason Dogs Eat Bones",
       "first_tracked_at": "2026-08-10T03:29:51.282641Z",
-      "last_updated_at": "2026-11-29T20:26:07.859480Z",
+      "last_updated_at": "2026-12-01T23:46:59.981114Z",
       "metrics": {
         "views": 1154,
         "likes": 13,
@@ -626,7 +626,7 @@
       },
       "performance_score": 70.55,
       "performance_score_v1": 59.01,
-      "performance_score_v2": 46.8,
+      "performance_score_v2": 46.79,
       "cgs_score": 70.55
     },
     {
@@ -636,7 +636,7 @@
       "category": "Coat Physiology",
       "title": "Understanding Dog Canine Double Coat Thermal Insulation",
       "first_tracked_at": "2026-08-10T06:21:39.598172Z",
-      "last_updated_at": "2026-11-29T20:26:07.859491Z",
+      "last_updated_at": "2026-12-01T23:46:59.981130Z",
       "metrics": {
         "views": 309,
         "likes": 5,
@@ -647,10 +647,10 @@
         "apv": 45.76,
         "avd": 7.0
       },
-      "performance_score": 52.79,
-      "performance_score_v1": 28.9,
-      "performance_score_v2": 22.51,
-      "cgs_score": 52.79
+      "performance_score": 52.7,
+      "performance_score_v1": 28.47,
+      "performance_score_v2": 22.16,
+      "cgs_score": 52.7
     },
     {
       "video_id": "rue5PQbVjk4",
@@ -659,7 +659,7 @@
       "category": "Nutrition",
       "title": "Why You Should Add Water With Dog Food",
       "first_tracked_at": "2026-08-10T13:38:36.805253Z",
-      "last_updated_at": "2026-11-29T20:26:07.859502Z",
+      "last_updated_at": "2026-12-01T23:46:59.981146Z",
       "metrics": {
         "views": 318,
         "likes": 10,
@@ -670,10 +670,10 @@
         "apv": 74.79,
         "avd": 11.0
       },
-      "performance_score": 68.56,
-      "performance_score_v1": 41.57,
-      "performance_score_v2": 32.04,
-      "cgs_score": 68.56
+      "performance_score": 68.47,
+      "performance_score_v1": 41.13,
+      "performance_score_v2": 31.68,
+      "cgs_score": 68.47
     },
     {
       "video_id": "xh6BzA7D0Ik",
@@ -682,21 +682,21 @@
       "category": "Physiology",
       "title": "Understanding Dog Canine Scratch Reflex Mechanism",
       "first_tracked_at": "2026-08-11T03:22:25.261335Z",
-      "last_updated_at": "2026-11-29T20:26:07.859512Z",
+      "last_updated_at": "2026-12-01T23:46:59.981161Z",
       "metrics": {
-        "views": 527,
+        "views": 528,
         "likes": 9,
         "comments": 0,
         "retention": 47.81,
-        "ctr": 527.0,
+        "ctr": 528.0,
         "subscribers_gained": 1,
         "apv": 47.81,
         "avd": 8.0
       },
-      "performance_score": 58.44,
-      "performance_score_v1": 40.87,
-      "performance_score_v2": 32.05,
-      "cgs_score": 58.44
+      "performance_score": 58.3,
+      "performance_score_v1": 40.16,
+      "performance_score_v2": 31.49,
+      "cgs_score": 58.3
     },
     {
       "video_id": "h16yFEz1XK4",
@@ -705,7 +705,7 @@
       "category": "Anatomy",
       "title": "Understanding Dog Canine Dewclaw Function",
       "first_tracked_at": "2026-08-11T06:02:24.364829Z",
-      "last_updated_at": "2026-11-29T20:26:07.859523Z",
+      "last_updated_at": "2026-12-01T23:46:59.981176Z",
       "metrics": {
         "views": 298,
         "likes": 7,
@@ -716,10 +716,10 @@
         "apv": 54.97,
         "avd": 9.0
       },
-      "performance_score": 57.72,
-      "performance_score_v1": 34.18,
-      "performance_score_v2": 26.44,
-      "cgs_score": 57.72
+      "performance_score": 57.64,
+      "performance_score_v1": 33.76,
+      "performance_score_v2": 26.11,
+      "cgs_score": 57.64
     },
     {
       "video_id": "Exg8G9mnbzQ",
@@ -728,7 +728,7 @@
       "category": "Psychology",
       "title": "Understanding Dog Canine Social Hierarchy Dynamics",
       "first_tracked_at": "2026-08-11T13:36:44.755014Z",
-      "last_updated_at": "2026-11-29T20:26:07.859535Z",
+      "last_updated_at": "2026-12-01T23:46:59.981191Z",
       "metrics": {
         "views": 162,
         "likes": 2,
@@ -739,10 +739,10 @@
         "apv": 55.010000000000005,
         "avd": 7.0
       },
-      "performance_score": 54.66,
-      "performance_score_v1": 18.24,
-      "performance_score_v2": 14.14,
-      "cgs_score": 54.66
+      "performance_score": 54.62,
+      "performance_score_v1": 18.02,
+      "performance_score_v2": 13.96,
+      "cgs_score": 54.62
     },
     {
       "video_id": "tyDl0Sgwwa4",
@@ -751,7 +751,7 @@
       "category": "Cognition",
       "title": "Understanding Dog Canine Biological Circadian Clock",
       "first_tracked_at": "2026-08-12T03:49:29.607286Z",
-      "last_updated_at": "2026-11-29T20:26:07.859546Z",
+      "last_updated_at": "2026-12-01T23:46:59.981206Z",
       "metrics": {
         "views": 243,
         "likes": 4,
@@ -762,10 +762,10 @@
         "apv": 87.28,
         "avd": 14.0
       },
-      "performance_score": 64.99,
-      "performance_score_v1": 25.71,
-      "performance_score_v2": 19.96,
-      "cgs_score": 64.99
+      "performance_score": 64.92,
+      "performance_score_v1": 25.38,
+      "performance_score_v2": 19.68,
+      "cgs_score": 64.92
     },
     {
       "video_id": "JouwELOTZhY",
@@ -774,21 +774,21 @@
       "category": "Instinct",
       "title": "Understanding Dog Canine Nesting Digging Instinct",
       "first_tracked_at": "2026-08-12T06:41:53.755045Z",
-      "last_updated_at": "2026-11-29T20:26:07.859557Z",
+      "last_updated_at": "2026-12-01T23:46:59.981221Z",
       "metrics": {
         "views": 722,
         "likes": 5,
         "comments": 0,
         "retention": 60.54999999999999,
-        "ctr": 721.0,
+        "ctr": 722.0,
         "subscribers_gained": 1,
         "apv": 60.54999999999999,
         "avd": 9.0
       },
-      "performance_score": 63.71,
-      "performance_score_v1": 42.81,
-      "performance_score_v2": 34.02,
-      "cgs_score": 63.71
+      "performance_score": 63.51,
+      "performance_score_v1": 41.81,
+      "performance_score_v2": 33.21,
+      "cgs_score": 63.51
     },
     {
       "video_id": "mHX0YDkqlqI",
@@ -797,7 +797,7 @@
       "category": "Health",
       "title": "Understanding Dog Canine Skin Elasticity Hydration Test",
       "first_tracked_at": "2026-08-12T13:39:45.051953Z",
-      "last_updated_at": "2026-11-29T20:26:07.859568Z",
+      "last_updated_at": "2026-12-01T23:46:59.981237Z",
       "metrics": {
         "views": 383,
         "likes": 5,
@@ -808,10 +808,10 @@
         "apv": 52.49,
         "avd": 7.0
       },
-      "performance_score": 55.61,
-      "performance_score_v1": 30.22,
-      "performance_score_v2": 23.7,
-      "cgs_score": 55.61
+      "performance_score": 55.5,
+      "performance_score_v1": 29.68,
+      "performance_score_v2": 23.27,
+      "cgs_score": 55.5
     },
     {
       "video_id": "shw-MLxE8vQ",
@@ -820,7 +820,7 @@
       "category": "Motor Control",
       "title": "Why Your Dog Canine Paw Preference Ambidexterity",
       "first_tracked_at": "2026-08-13T03:53:56.223098Z",
-      "last_updated_at": "2026-11-29T20:26:07.859580Z",
+      "last_updated_at": "2026-12-01T23:46:59.981252Z",
       "metrics": {
         "views": 328,
         "likes": 4,
@@ -831,10 +831,10 @@
         "apv": 88.45,
         "avd": 12.0
       },
-      "performance_score": 67.73,
-      "performance_score_v1": 26.69,
-      "performance_score_v2": 20.91,
-      "cgs_score": 67.73
+      "performance_score": 67.64,
+      "performance_score_v1": 26.23,
+      "performance_score_v2": 20.54,
+      "cgs_score": 67.64
     },
     {
       "video_id": "xmYcrUx8l1o",
@@ -843,7 +843,7 @@
       "category": "Respiratory",
       "title": "Why Your Dog Canine Reverse Sneezing Reflex",
       "first_tracked_at": "2026-08-13T06:44:44.342943Z",
-      "last_updated_at": "2026-11-29T20:26:07.859591Z",
+      "last_updated_at": "2026-12-01T23:46:59.981266Z",
       "metrics": {
         "views": 907,
         "likes": 9,
@@ -854,10 +854,10 @@
         "apv": 58.92000000000001,
         "avd": 9.0
       },
-      "performance_score": 63.46,
-      "performance_score_v1": 54.76,
-      "performance_score_v2": 43.46,
-      "cgs_score": 63.46
+      "performance_score": 63.21,
+      "performance_score_v1": 53.5,
+      "performance_score_v2": 42.45,
+      "cgs_score": 63.21
     },
     {
       "video_id": "annC9Ddd0xs",
@@ -866,7 +866,7 @@
       "category": "Psychology",
       "title": "Understanding Dog Canine Heartbeat Synchronization",
       "first_tracked_at": "2026-08-13T13:40:25.124854Z",
-      "last_updated_at": "2026-11-29T20:26:07.859602Z",
+      "last_updated_at": "2026-12-01T23:46:59.981281Z",
       "metrics": {
         "views": 1343,
         "likes": 23,
@@ -889,7 +889,7 @@
       "category": "Social Bonding",
       "title": "Why Your Dog Canine Social Allogrooming",
       "first_tracked_at": "2026-08-14T03:50:26.673833Z",
-      "last_updated_at": "2026-11-29T20:26:07.859615Z",
+      "last_updated_at": "2026-12-01T23:46:59.981333Z",
       "metrics": {
         "views": 910,
         "likes": 26,
@@ -900,10 +900,10 @@
         "apv": 61.55,
         "avd": 10.0
       },
-      "performance_score": 71.27,
-      "performance_score_v1": 69.84,
-      "performance_score_v2": 54.77,
-      "cgs_score": 71.27
+      "performance_score": 71.02,
+      "performance_score_v1": 68.57,
+      "performance_score_v2": 53.76,
+      "cgs_score": 71.02
     },
     {
       "video_id": "0TfiiIlj-Og",
@@ -912,7 +912,7 @@
       "category": "Immunology",
       "title": "Understanding Dog Canine Colostrum Antibody Transfer",
       "first_tracked_at": "2026-08-14T13:35:54.852867Z",
-      "last_updated_at": "2026-11-29T20:26:07.859627Z",
+      "last_updated_at": "2026-12-01T23:46:59.981353Z",
       "metrics": {
         "views": 309,
         "likes": 8,
@@ -923,10 +923,10 @@
         "apv": 65.57,
         "avd": 11.0
       },
-      "performance_score": 64.18,
-      "performance_score_v1": 36.66,
-      "performance_score_v2": 28.35,
-      "cgs_score": 64.18
+      "performance_score": 64.09,
+      "performance_score_v1": 36.24,
+      "performance_score_v2": 28.0,
+      "cgs_score": 64.09
     },
     {
       "video_id": "QoodlYYCBzM",
@@ -935,7 +935,7 @@
       "category": "Care",
       "title": "Why You Should Pick Safe Dog Toys",
       "first_tracked_at": "2026-08-16T02:46:33.948458Z",
-      "last_updated_at": "2026-11-29T20:26:07.859638Z",
+      "last_updated_at": "2026-12-01T23:46:59.981370Z",
       "metrics": {
         "views": 102,
         "likes": 0,
@@ -946,10 +946,10 @@
         "apv": 61.33,
         "avd": 10.0
       },
-      "performance_score": 54.57,
-      "performance_score_v1": 5.27,
-      "performance_score_v2": 4.27,
-      "cgs_score": 54.57
+      "performance_score": 54.54,
+      "performance_score_v1": 5.12,
+      "performance_score_v2": 4.15,
+      "cgs_score": 54.54
     },
     {
       "video_id": "NM9SSgBMhHI",
@@ -958,7 +958,7 @@
       "category": "Locomotion",
       "title": "Understanding Dog Canine Rotary Gallop Biomechanics",
       "first_tracked_at": "2026-08-18T02:40:40.777106Z",
-      "last_updated_at": "2026-11-29T20:26:07.859649Z",
+      "last_updated_at": "2026-12-01T23:46:59.981388Z",
       "metrics": {
         "views": 446,
         "likes": 3,
@@ -969,10 +969,10 @@
         "apv": 56.10000000000001,
         "avd": 8.0
       },
-      "performance_score": 56.67,
-      "performance_score_v1": 28.41,
-      "performance_score_v2": 22.51,
-      "cgs_score": 56.67
+      "performance_score": 56.54,
+      "performance_score_v1": 27.79,
+      "performance_score_v2": 22.01,
+      "cgs_score": 56.54
     },
     {
       "video_id": "TxfOUYvIYVw",
@@ -981,7 +981,7 @@
       "category": "Anatomy",
       "title": "Understanding Dog Canine Vestigial Clavicle",
       "first_tracked_at": "2026-08-20T02:43:04.366191Z",
-      "last_updated_at": "2026-11-29T20:26:07.859668Z",
+      "last_updated_at": "2026-12-01T23:46:59.981404Z",
       "metrics": {
         "views": 70,
         "likes": 0,
@@ -992,10 +992,10 @@
         "apv": 37.76,
         "avd": 6.0
       },
-      "performance_score": 45.4,
-      "performance_score_v1": 3.61,
-      "performance_score_v2": 2.96,
-      "cgs_score": 45.4
+      "performance_score": 45.38,
+      "performance_score_v1": 3.52,
+      "performance_score_v2": 2.87,
+      "cgs_score": 45.38
     },
     {
       "video_id": "x05Bz7CsIyk",
@@ -1004,7 +1004,7 @@
       "category": "Biology",
       "title": "Why Your Dog Canine Erythrocyte Antigen System",
       "first_tracked_at": "2026-08-23T02:48:43.625046Z",
-      "last_updated_at": "2026-11-29T20:26:07.859686Z",
+      "last_updated_at": "2026-12-01T23:46:59.981419Z",
       "metrics": {
         "views": 1023,
         "likes": 19,
@@ -1017,7 +1017,7 @@
       },
       "performance_score": 65.11,
       "performance_score_v1": 64.86,
-      "performance_score_v2": 51.22,
+      "performance_score_v2": 51.21,
       "cgs_score": 65.11
     },
     {
@@ -1027,7 +1027,7 @@
       "category": "Anatomy",
       "title": "The Fascinating Reason Dogs Walk on Toes",
       "first_tracked_at": "2026-08-23T12:59:14.763930Z",
-      "last_updated_at": "2026-11-29T20:26:07.859704Z",
+      "last_updated_at": "2026-12-01T23:46:59.981435Z",
       "metrics": {
         "views": 884,
         "likes": 7,
@@ -1038,10 +1038,10 @@
         "apv": 50.59,
         "avd": 8.0
       },
-      "performance_score": 62.94,
-      "performance_score_v1": 54.23,
-      "performance_score_v2": 45.86,
-      "cgs_score": 62.94
+      "performance_score": 62.69,
+      "performance_score_v1": 53.01,
+      "performance_score_v2": 44.87,
+      "cgs_score": 62.69
     },
     {
       "video_id": "o-ePhLLAK6I",
@@ -1050,7 +1050,7 @@
       "category": "Socialization",
       "title": "Why Your Dog Canine Play Bite Inhibition",
       "first_tracked_at": "2026-08-25T02:44:37.558370Z",
-      "last_updated_at": "2026-11-29T20:26:07.859721Z",
+      "last_updated_at": "2026-12-01T23:46:59.981450Z",
       "metrics": {
         "views": 323,
         "likes": 7,
@@ -1061,10 +1061,10 @@
         "apv": 57.74,
         "avd": 9.0
       },
-      "performance_score": 59.26,
-      "performance_score_v1": 34.01,
-      "performance_score_v2": 26.43,
-      "cgs_score": 59.26
+      "performance_score": 59.17,
+      "performance_score_v1": 33.56,
+      "performance_score_v2": 26.06,
+      "cgs_score": 59.17
     },
     {
       "video_id": "qeoBfOtvnIQ",
@@ -1073,7 +1073,7 @@
       "category": "Cognition",
       "title": "The Fascinating Reason Dogs Count",
       "first_tracked_at": "2026-08-31T07:34:59.432275Z",
-      "last_updated_at": "2026-11-29T20:26:07.859738Z",
+      "last_updated_at": "2026-12-01T23:46:59.981465Z",
       "metrics": {
         "views": 567,
         "likes": 6,
@@ -1084,10 +1084,10 @@
         "apv": 42.37,
         "avd": 7.0
       },
-      "performance_score": 53.86,
-      "performance_score_v1": 37.74,
-      "performance_score_v2": 29.88,
-      "cgs_score": 53.86
+      "performance_score": 53.7,
+      "performance_score_v1": 36.95,
+      "performance_score_v2": 29.24,
+      "cgs_score": 53.7
     },
     {
       "video_id": "viDjc2nfhFo",
@@ -1096,7 +1096,7 @@
       "category": "Dermatology",
       "title": "Why Your Dog Canine Piloerection Reflex",
       "first_tracked_at": "2026-09-07T13:01:11.178929Z",
-      "last_updated_at": "2026-11-29T20:26:07.859754Z",
+      "last_updated_at": "2026-12-01T23:46:59.981481Z",
       "metrics": {
         "views": 594,
         "likes": 23,
@@ -1107,10 +1107,10 @@
         "apv": 73.34,
         "avd": 11.0
       },
-      "performance_score": 75.98,
-      "performance_score_v1": 61.64,
-      "performance_score_v2": 47.93,
-      "cgs_score": 75.98
+      "performance_score": 75.81,
+      "performance_score_v1": 60.82,
+      "performance_score_v2": 47.25,
+      "cgs_score": 75.81
     },
     {
       "video_id": "jeADDTH8nqY",
@@ -1119,7 +1119,7 @@
       "category": "Digestion",
       "title": "Why Your Dog Canine Gorge Feeding Elasticity",
       "first_tracked_at": "2026-09-07T17:44:08.211102Z",
-      "last_updated_at": "2026-11-29T20:26:07.859771Z",
+      "last_updated_at": "2026-12-01T23:46:59.981496Z",
       "metrics": {
         "views": 800,
         "likes": 11,
@@ -1130,10 +1130,10 @@
         "apv": 67.38,
         "avd": 10.0
       },
-      "performance_score": 74.13,
-      "performance_score_v1": 52.3,
-      "performance_score_v2": 41.45,
-      "cgs_score": 74.13
+      "performance_score": 73.91,
+      "performance_score_v1": 51.19,
+      "performance_score_v2": 40.55,
+      "cgs_score": 73.91
     },
     {
       "video_id": "otAsNEgc0Kw",
@@ -1142,7 +1142,7 @@
       "category": "Biology",
       "title": "Why Your Dog Photoperiod Dependent Fur Shedding",
       "first_tracked_at": "2026-09-12T15:28:29.958350Z",
-      "last_updated_at": "2026-11-29T20:26:07.859787Z",
+      "last_updated_at": "2026-12-01T23:46:59.981511Z",
       "metrics": {
         "views": 115,
         "likes": 3,
@@ -1153,10 +1153,10 @@
         "apv": 49.07,
         "avd": 8.0
       },
-      "performance_score": 54.05,
-      "performance_score_v1": 26.81,
-      "performance_score_v2": 20.61,
-      "cgs_score": 54.05
+      "performance_score": 54.02,
+      "performance_score_v1": 26.65,
+      "performance_score_v2": 20.46,
+      "cgs_score": 54.02
     },
     {
       "video_id": "YRNTikl-pE0",
@@ -1165,7 +1165,7 @@
       "category": "Digestion",
       "title": "Why You Should Elevate Dog Bowls",
       "first_tracked_at": "2026-09-23T16:51:22.278402Z",
-      "last_updated_at": "2026-11-29T20:26:07.859804Z",
+      "last_updated_at": "2026-12-01T23:46:59.981527Z",
       "metrics": {
         "views": 1065,
         "likes": 5,
@@ -1176,10 +1176,10 @@
         "apv": 64.94,
         "avd": 11.0
       },
-      "performance_score": 65.65,
+      "performance_score": 65.64,
       "performance_score_v1": 53.76,
-      "performance_score_v2": 43.18,
-      "cgs_score": 65.65
+      "performance_score_v2": 43.14,
+      "cgs_score": 65.64
     },
     {
       "video_id": "BX1dSsX3sos",
@@ -1188,7 +1188,7 @@
       "category": "Behavior",
       "title": "The Fascinating Reason Dogs Circle",
       "first_tracked_at": "2026-09-28T07:33:16.216628Z",
-      "last_updated_at": "2026-11-29T20:26:07.859822Z",
+      "last_updated_at": "2026-12-01T23:46:59.981542Z",
       "metrics": {
         "views": 1220,
         "likes": 24,
@@ -1199,10 +1199,10 @@
         "apv": 65.32,
         "avd": 11.0
       },
-      "performance_score": 74.56,
+      "performance_score": 74.55,
       "performance_score_v1": 65.74,
-      "performance_score_v2": 52.26,
-      "cgs_score": 74.56
+      "performance_score_v2": 52.21,
+      "cgs_score": 74.55
     },
     {
       "video_id": "y-qVMdtg8O0",
@@ -1211,7 +1211,7 @@
       "category": "Health",
       "title": "The Fascinating Reason Dogs Pant Loudly",
       "first_tracked_at": "2026-10-03T07:03:44.396594Z",
-      "last_updated_at": "2026-11-29T20:26:07.859833Z",
+      "last_updated_at": "2026-12-01T23:46:59.981558Z",
       "metrics": {
         "views": 21,
         "likes": 0,
@@ -1222,10 +1222,10 @@
         "apv": 56.76,
         "avd": 9.0
       },
-      "performance_score": 52.15,
-      "performance_score_v1": 1.08,
-      "performance_score_v2": 1.45,
-      "cgs_score": 52.15
+      "performance_score": 52.12,
+      "performance_score_v1": 1.05,
+      "performance_score_v2": 1.36,
+      "cgs_score": 52.12
     },
     {
       "video_id": "qyRCRBI8Ths",
@@ -1234,7 +1234,7 @@
       "category": "Neurobiology",
       "title": "Why Your Dog Autonomic Nervous System Shake-Off",
       "first_tracked_at": "2026-10-09T07:58:43.521054Z",
-      "last_updated_at": "2026-11-29T20:26:07.859845Z",
+      "last_updated_at": "2026-12-01T23:46:59.981574Z",
       "metrics": {
         "views": 1126,
         "likes": 9,
@@ -1245,10 +1245,10 @@
         "apv": 70.86,
         "avd": 10.0
       },
-      "performance_score": 72.47,
+      "performance_score": 72.45,
       "performance_score_v1": 56.39,
-      "performance_score_v2": 45.58,
-      "cgs_score": 72.47
+      "performance_score_v2": 45.5,
+      "cgs_score": 72.45
     },
     {
       "video_id": "8-2Zorl0GX8",
@@ -1257,7 +1257,7 @@
       "category": "Safety",
       "title": "Understanding Dog Canine Microchipping Biocompatibility",
       "first_tracked_at": "2026-10-09T11:53:04.342359Z",
-      "last_updated_at": "2026-11-29T20:26:07.859857Z",
+      "last_updated_at": "2026-12-01T23:46:59.981590Z",
       "metrics": {
         "views": 457,
         "likes": 36,
@@ -1268,10 +1268,10 @@
         "apv": 52.290000000000006,
         "avd": 8.0
       },
-      "performance_score": 72.02,
-      "performance_score_v1": 63.59,
-      "performance_score_v2": 49.66,
-      "cgs_score": 72.02
+      "performance_score": 71.88,
+      "performance_score_v1": 62.96,
+      "performance_score_v2": 49.07,
+      "cgs_score": 71.88
     },
     {
       "video_id": "9xtIFkUKs1Q",
@@ -1280,7 +1280,7 @@
       "category": "Toxicology",
       "title": "Understanding Dog Theobromine Hepatic Clearance",
       "first_tracked_at": "2026-10-10T07:42:58.679597Z",
-      "last_updated_at": "2026-11-29T20:26:07.859868Z",
+      "last_updated_at": "2026-12-01T23:46:59.981606Z",
       "metrics": {
         "views": 1208,
         "likes": 32,
@@ -1291,10 +1291,10 @@
         "apv": 95.23,
         "avd": 16.0
       },
-      "performance_score": 78.68,
+      "performance_score": 78.66,
       "performance_score_v1": 71.19,
-      "performance_score_v2": 56.71,
-      "cgs_score": 78.68
+      "performance_score_v2": 56.63,
+      "cgs_score": 78.66
     },
     {
       "video_id": "Mryeit7s-zs",
@@ -1303,7 +1303,7 @@
       "category": "Dental",
       "title": "Understanding Dog Canine Salivary Amylase Absence",
       "first_tracked_at": "2026-10-10T11:09:29.050952Z",
-      "last_updated_at": "2026-11-29T20:26:07.859880Z",
+      "last_updated_at": "2026-12-01T23:46:59.981622Z",
       "metrics": {
         "views": 19,
         "likes": 0,
@@ -1314,10 +1314,10 @@
         "apv": 33.1,
         "avd": 5.0
       },
-      "performance_score": 43.32,
-      "performance_score_v1": 0.98,
-      "performance_score_v2": 1.61,
-      "cgs_score": 43.32
+      "performance_score": 43.29,
+      "performance_score_v1": 0.95,
+      "performance_score_v2": 1.51,
+      "cgs_score": 43.29
     },
     {
       "video_id": "QTSD7gZ7g3A",
@@ -1326,7 +1326,7 @@
       "category": "Behavior",
       "title": "Understanding Dog Canine Resource Caching Instinct",
       "first_tracked_at": "2026-10-10T17:19:28.890722Z",
-      "last_updated_at": "2026-11-29T20:26:07.859892Z",
+      "last_updated_at": "2026-12-01T23:46:59.981638Z",
       "metrics": {
         "views": 1,
         "likes": 0,
@@ -1337,10 +1337,10 @@
         "apv": 0.0,
         "avd": 0.0
       },
-      "performance_score": 3.22,
+      "performance_score": 3.2,
       "performance_score_v1": 0.05,
-      "performance_score_v2": 0.88,
-      "cgs_score": 3.22
+      "performance_score_v2": 0.79,
+      "cgs_score": 3.2
     },
     {
       "video_id": "eS7QqU_7DwM",
@@ -1349,7 +1349,7 @@
       "category": "Development",
       "title": "Why Your Dog Canine Umbilical Scar Anatomy",
       "first_tracked_at": "2026-10-11T07:47:38.159312Z",
-      "last_updated_at": "2026-11-29T20:26:07.859903Z",
+      "last_updated_at": "2026-12-01T23:46:59.981654Z",
       "metrics": {
         "views": 107,
         "likes": 0,
@@ -1360,10 +1360,10 @@
         "apv": 42.95,
         "avd": 6.0
       },
-      "performance_score": 47.93,
-      "performance_score_v1": 5.52,
-      "performance_score_v2": 5.28,
-      "cgs_score": 47.93
+      "performance_score": 47.87,
+      "performance_score_v1": 5.38,
+      "performance_score_v2": 5.07,
+      "cgs_score": 47.87
     },
     {
       "video_id": "wF1-_bPQ9GQ",
@@ -1372,7 +1372,7 @@
       "category": "Genetics",
       "title": "Why Your Dog Canine Domestication Neural Crest Changes",
       "first_tracked_at": "2026-10-11T11:23:42.192585Z",
-      "last_updated_at": "2026-11-29T20:26:07.859915Z",
+      "last_updated_at": "2026-12-01T23:46:59.981671Z",
       "metrics": {
         "views": 43,
         "likes": 0,
@@ -1383,10 +1383,10 @@
         "apv": 84.84,
         "avd": 12.0
       },
-      "performance_score": 60.66,
-      "performance_score_v1": 2.22,
-      "performance_score_v2": 2.64,
-      "cgs_score": 60.66
+      "performance_score": 60.63,
+      "performance_score_v1": 2.16,
+      "performance_score_v2": 2.51,
+      "cgs_score": 60.63
     },
     {
       "video_id": "O5r1PJNHiJk",
@@ -1395,7 +1395,7 @@
       "category": "Dermatology",
       "title": "Why Your Dog Canine Sebaceous Fur Coating",
       "first_tracked_at": "2026-10-11T17:40:44.181877Z",
-      "last_updated_at": "2026-11-29T20:26:07.859927Z",
+      "last_updated_at": "2026-12-01T23:46:59.981686Z",
       "metrics": {
         "views": 17,
         "likes": 0,
@@ -1406,10 +1406,10 @@
         "apv": 108.15,
         "avd": 17.0
       },
-      "performance_score": 60.9,
-      "performance_score_v1": 0.88,
-      "performance_score_v2": 1.58,
-      "cgs_score": 60.9
+      "performance_score": 60.87,
+      "performance_score_v1": 0.85,
+      "performance_score_v2": 1.47,
+      "cgs_score": 60.87
     },
     {
       "video_id": "6U29jDi-DJc",
@@ -1418,7 +1418,7 @@
       "category": "Hematology",
       "title": "Why Your Dog Canine Splenic Erythrocyte Contraction",
       "first_tracked_at": "2026-10-12T07:56:52.799892Z",
-      "last_updated_at": "2026-11-29T20:26:07.859938Z",
+      "last_updated_at": "2026-12-01T23:46:59.981702Z",
       "metrics": {
         "views": 14,
         "likes": 1,
@@ -1429,10 +1429,10 @@
         "apv": 43.85,
         "avd": 7.0
       },
-      "performance_score": 54.31,
-      "performance_score_v1": 40.72,
-      "performance_score_v2": 31.48,
-      "cgs_score": 54.31
+      "performance_score": 54.29,
+      "performance_score_v1": 40.7,
+      "performance_score_v2": 31.38,
+      "cgs_score": 54.29
     },
     {
       "video_id": "s59SvRSTauk",
@@ -1441,7 +1441,7 @@
       "category": "Biochemistry",
       "title": "Understanding Dog Canine Endogenous Ascorbate Synthesis",
       "first_tracked_at": "2026-10-12T13:07:10.936025Z",
-      "last_updated_at": "2026-11-29T20:26:07.859949Z",
+      "last_updated_at": "2026-12-01T23:46:59.981718Z",
       "metrics": {
         "views": 111,
         "likes": 2,
@@ -1452,10 +1452,10 @@
         "apv": 62.81,
         "avd": 9.0
       },
-      "performance_score": 57.63,
-      "performance_score_v1": 20.14,
-      "performance_score_v2": 16.31,
-      "cgs_score": 57.63
+      "performance_score": 57.58,
+      "performance_score_v1": 19.99,
+      "performance_score_v2": 16.09,
+      "cgs_score": 57.58
     },
     {
       "video_id": "TjJHvgjhur8",
@@ -1464,7 +1464,7 @@
       "category": "Biomechanics",
       "title": "Understanding Dog Canine Tracheal Cartilage Compression",
       "first_tracked_at": "2026-10-12T21:14:54.098317Z",
-      "last_updated_at": "2026-11-29T20:26:07.859961Z",
+      "last_updated_at": "2026-12-01T23:46:59.981734Z",
       "metrics": {
         "views": 35,
         "likes": 2,
@@ -1475,10 +1475,10 @@
         "apv": 50.42,
         "avd": 8.0
       },
-      "performance_score": 57.0,
-      "performance_score_v1": 41.81,
-      "performance_score_v2": 32.38,
-      "cgs_score": 57.0
+      "performance_score": 56.97,
+      "performance_score_v1": 41.76,
+      "performance_score_v2": 32.24,
+      "cgs_score": 56.97
     },
     {
       "video_id": "60kEZByM4P4",
@@ -1487,7 +1487,7 @@
       "category": "Toxicology",
       "title": "Understanding Dog Canine Xylitol Pancreatic Response",
       "first_tracked_at": "2026-10-13T08:23:00.980719Z",
-      "last_updated_at": "2026-11-29T20:26:07.859973Z",
+      "last_updated_at": "2026-12-01T23:46:59.981750Z",
       "metrics": {
         "views": 86,
         "likes": 1,
@@ -1498,10 +1498,10 @@
         "apv": 101.56,
         "avd": 16.0
       },
-      "performance_score": 62.87,
-      "performance_score_v1": 13.74,
-      "performance_score_v2": 11.48,
-      "cgs_score": 62.87
+      "performance_score": 62.82,
+      "performance_score_v1": 13.62,
+      "performance_score_v2": 11.29,
+      "cgs_score": 62.82
     },
     {
       "video_id": "wVe_tBFn9nc",
@@ -1510,7 +1510,7 @@
       "category": "Neurology",
       "title": "Why Your Dog Canine Cutaneous Trunci Twitch",
       "first_tracked_at": "2026-10-13T12:41:24.618407Z",
-      "last_updated_at": "2026-11-29T20:26:07.859985Z",
+      "last_updated_at": "2026-12-01T23:46:59.981767Z",
       "metrics": {
         "views": 118,
         "likes": 8,
@@ -1521,10 +1521,10 @@
         "apv": 53.56000000000001,
         "avd": 8.0
       },
-      "performance_score": 61.54,
-      "performance_score_v1": 46.09,
-      "performance_score_v2": 35.83,
-      "cgs_score": 61.54
+      "performance_score": 61.49,
+      "performance_score_v1": 45.93,
+      "performance_score_v2": 35.61,
+      "cgs_score": 61.49
     },
     {
       "video_id": "blac9SNhT00",
@@ -1533,7 +1533,7 @@
       "category": "Nephrology",
       "title": "Understanding Dog Canine Henle Loop Hyperosmolality",
       "first_tracked_at": "2026-10-13T19:22:25.502493Z",
-      "last_updated_at": "2026-11-29T20:26:07.859996Z",
+      "last_updated_at": "2026-12-01T23:46:59.981784Z",
       "metrics": {
         "views": 28,
         "likes": 3,
@@ -1544,10 +1544,10 @@
         "apv": 27.750000000000004,
         "avd": 4.0
       },
-      "performance_score": 48.44,
-      "performance_score_v1": 41.45,
-      "performance_score_v2": 32.13,
-      "cgs_score": 48.44
+      "performance_score": 48.41,
+      "performance_score_v1": 41.41,
+      "performance_score_v2": 32.0,
+      "cgs_score": 48.41
     },
     {
       "video_id": "uavfFPhMgnc",
@@ -1556,21 +1556,21 @@
       "category": "Exercise Physiology",
       "title": "Understanding Dog Canine Fatty Acid Muscle Metabolism",
       "first_tracked_at": "2026-10-14T06:40:08.028596Z",
-      "last_updated_at": "2026-11-29T20:26:07.860008Z",
+      "last_updated_at": "2026-12-01T23:46:59.981800Z",
       "metrics": {
         "views": 24,
         "likes": 0,
         "comments": 0,
         "retention": 42.11,
-        "ctr": 23.0,
+        "ctr": 24.0,
         "subscribers_gained": 0,
         "apv": 42.11,
         "avd": 5.0
       },
-      "performance_score": 46.29,
-      "performance_score_v1": 1.24,
-      "performance_score_v2": 1.99,
-      "cgs_score": 46.29
+      "performance_score": 46.26,
+      "performance_score_v1": 1.21,
+      "performance_score_v2": 1.86,
+      "cgs_score": 46.26
     },
     {
       "video_id": "_bVpVjw0O38",
@@ -1579,9 +1579,9 @@
       "category": "Microbiology",
       "title": "Understanding Dog Canine Gut Microbiome Serotonin Synthesis",
       "first_tracked_at": "2026-10-14T10:08:58.958846Z",
-      "last_updated_at": "2026-11-29T20:26:07.860019Z",
+      "last_updated_at": "2026-12-01T23:46:59.981816Z",
       "metrics": {
-        "views": 74,
+        "views": 75,
         "likes": 5,
         "comments": 0,
         "retention": 69.86,
@@ -1590,10 +1590,10 @@
         "apv": 69.86,
         "avd": 11.0
       },
-      "performance_score": 66.71,
-      "performance_score_v1": 43.82,
-      "performance_score_v2": 34.06,
-      "cgs_score": 66.71
+      "performance_score": 66.68,
+      "performance_score_v1": 43.77,
+      "performance_score_v2": 33.92,
+      "cgs_score": 66.68
     },
     {
       "video_id": "R7hRh4dSjfE",
@@ -1602,7 +1602,7 @@
       "category": "Bioenergetics",
       "title": "Why Your Dog Canine Kleiber Metabolic Body Mass Scaling",
       "first_tracked_at": "2026-10-14T17:05:08.405154Z",
-      "last_updated_at": "2026-11-29T20:26:07.860031Z",
+      "last_updated_at": "2026-12-01T23:46:59.981833Z",
       "metrics": {
         "views": 45,
         "likes": 8,
@@ -1613,10 +1613,10 @@
         "apv": 68.14,
         "avd": 10.0
       },
-      "performance_score": 65.77,
-      "performance_score_v1": 42.32,
-      "performance_score_v2": 32.88,
-      "cgs_score": 65.77
+      "performance_score": 65.73,
+      "performance_score_v1": 42.26,
+      "performance_score_v2": 32.72,
+      "cgs_score": 65.73
     },
     {
       "video_id": "nySH9NZqGP8",
@@ -1625,7 +1625,7 @@
       "category": "Digestion",
       "title": "Why Your Dog Canine Pancreatic Lipase Sensitivity",
       "first_tracked_at": "2026-10-15T06:22:57.817369Z",
-      "last_updated_at": "2026-11-29T20:26:07.860043Z",
+      "last_updated_at": "2026-12-01T23:46:59.981849Z",
       "metrics": {
         "views": 59,
         "likes": 10,
@@ -1636,10 +1636,10 @@
         "apv": 66.1,
         "avd": 9.0
       },
-      "performance_score": 63.66,
-      "performance_score_v1": 43.05,
-      "performance_score_v2": 33.48,
-      "cgs_score": 63.66
+      "performance_score": 63.61,
+      "performance_score_v1": 42.96,
+      "performance_score_v2": 33.31,
+      "cgs_score": 63.61
     },
     {
       "video_id": "GWqmG8Z1FdQ",
@@ -1648,21 +1648,21 @@
       "category": "Physiology",
       "title": "Why Your Dog Canine Diaphragmatic Spasms",
       "first_tracked_at": "2026-10-15T09:51:37.220597Z",
-      "last_updated_at": "2026-11-29T20:26:07.860055Z",
+      "last_updated_at": "2026-12-01T23:46:59.981864Z",
       "metrics": {
-        "views": 95,
+        "views": 100,
         "likes": 1,
         "comments": 0,
-        "retention": 55.57,
-        "ctr": 95.0,
+        "retention": 55.44,
+        "ctr": 97.0,
         "subscribers_gained": 0,
-        "apv": 55.57,
+        "apv": 55.44,
         "avd": 8.0
       },
-      "performance_score": 54.16,
-      "performance_score_v1": 13.33,
-      "performance_score_v2": 11.29,
-      "cgs_score": 54.16
+      "performance_score": 54.03,
+      "performance_score_v1": 13.02,
+      "performance_score_v2": 10.97,
+      "cgs_score": 54.03
     },
     {
       "video_id": "-8otj3vbV3c",
@@ -1671,7 +1671,7 @@
       "category": "Health",
       "title": "Why Your Dog Canine Epidermal Acid Mantle",
       "first_tracked_at": "2026-10-16T09:45:15.937188Z",
-      "last_updated_at": "2026-11-29T20:26:07.860067Z",
+      "last_updated_at": "2026-12-01T23:46:59.981880Z",
       "metrics": {
         "views": 62,
         "likes": 3,
@@ -1682,10 +1682,10 @@
         "apv": 99.49,
         "avd": 14.0
       },
-      "performance_score": 68.67,
-      "performance_score_v1": 41.91,
-      "performance_score_v2": 32.7,
-      "cgs_score": 68.67
+      "performance_score": 68.63,
+      "performance_score_v1": 41.82,
+      "performance_score_v2": 32.52,
+      "cgs_score": 68.63
     },
     {
       "video_id": "q57vGD13Bf0",
@@ -1694,7 +1694,7 @@
       "category": "Development",
       "title": "Why Your Dog Canine Critical Socialization Window",
       "first_tracked_at": "2026-10-16T16:33:43.159747Z",
-      "last_updated_at": "2026-11-29T20:26:07.860079Z",
+      "last_updated_at": "2026-12-01T23:46:59.981896Z",
       "metrics": {
         "views": 1026,
         "likes": 12,
@@ -1705,10 +1705,10 @@
         "apv": 63.32,
         "avd": 10.0
       },
-      "performance_score": 68.28,
+      "performance_score": 68.25,
       "performance_score_v1": 59.36,
-      "performance_score_v2": 48.14,
-      "cgs_score": 68.28
+      "performance_score_v2": 48.03,
+      "cgs_score": 68.25
     },
     {
       "video_id": "UV9vORDGrTM",
@@ -1717,7 +1717,7 @@
       "category": "Thermoregulation",
       "title": "Understanding Dog Canine Thermogenic Shivering Reflex",
       "first_tracked_at": "2026-10-17T06:06:37.912220Z",
-      "last_updated_at": "2026-11-29T20:26:07.860090Z",
+      "last_updated_at": "2026-12-01T23:46:59.981911Z",
       "metrics": {
         "views": 1075,
         "likes": 24,
@@ -1728,10 +1728,10 @@
         "apv": 57.57,
         "avd": 9.0
       },
-      "performance_score": 69.69,
+      "performance_score": 69.66,
       "performance_score_v1": 68.79,
-      "performance_score_v2": 56.41,
-      "cgs_score": 69.69
+      "performance_score_v2": 56.29,
+      "cgs_score": 69.66
     },
     {
       "video_id": "f48Gr-mVRyM",
@@ -1740,7 +1740,7 @@
       "category": "Orthopedics",
       "title": "Why Your Dog Canine Passive Synovial Mobilization",
       "first_tracked_at": "2026-10-17T09:18:56.985142Z",
-      "last_updated_at": "2026-11-29T20:26:07.860102Z",
+      "last_updated_at": "2026-12-01T23:46:59.981926Z",
       "metrics": {
         "views": 180,
         "likes": 9,
@@ -1751,10 +1751,10 @@
         "apv": 43.48,
         "avd": 7.0
       },
-      "performance_score": 58.45,
-      "performance_score_v1": 49.29,
-      "performance_score_v2": 38.6,
-      "cgs_score": 58.45
+      "performance_score": 58.38,
+      "performance_score_v1": 49.04,
+      "performance_score_v2": 38.28,
+      "cgs_score": 58.38
     },
     {
       "video_id": "Pi8HYAgWspM",
@@ -1763,7 +1763,7 @@
       "category": "Dermatology",
       "title": "Why Your Dog Canine Footpad Epidermal Papillae",
       "first_tracked_at": "2026-10-17T15:28:15.220866Z",
-      "last_updated_at": "2026-11-29T20:26:07.860114Z",
+      "last_updated_at": "2026-12-01T23:46:59.981942Z",
       "metrics": {
         "views": 374,
         "likes": 11,
@@ -1774,10 +1774,10 @@
         "apv": 83.48,
         "avd": 14.0
       },
-      "performance_score": 69.07,
-      "performance_score_v1": 42.84,
-      "performance_score_v2": 34.27,
-      "cgs_score": 69.07
+      "performance_score": 68.94,
+      "performance_score_v1": 42.32,
+      "performance_score_v2": 33.74,
+      "cgs_score": 68.94
     },
     {
       "video_id": "_7jRBoWH_-o",
@@ -1786,7 +1786,7 @@
       "category": "Cellular Biology",
       "title": "Understanding Dog Canine Cutaneous Wound Contraction",
       "first_tracked_at": "2026-10-18T06:33:19.076622Z",
-      "last_updated_at": "2026-11-29T20:26:07.860143Z",
+      "last_updated_at": "2026-12-01T23:46:59.981959Z",
       "metrics": {
         "views": 1035,
         "likes": 13,
@@ -1797,10 +1797,10 @@
         "apv": 58.14,
         "avd": 9.0
       },
-      "performance_score": 69.99,
+      "performance_score": 69.96,
       "performance_score_v1": 60.05,
-      "performance_score_v2": 48.75,
-      "cgs_score": 69.99
+      "performance_score_v2": 48.63,
+      "cgs_score": 69.96
     },
     {
       "video_id": "dy6ZVnE2CQA",
@@ -1809,7 +1809,7 @@
       "category": "Digestion",
       "title": "Understanding Dog Canine Gastric Hydrochloric Secretion",
       "first_tracked_at": "2026-10-18T09:32:29.338391Z",
-      "last_updated_at": "2026-11-29T20:26:07.860157Z",
+      "last_updated_at": "2026-12-01T23:46:59.981974Z",
       "metrics": {
         "views": 120,
         "likes": 1,
@@ -1820,10 +1820,10 @@
         "apv": 92.33,
         "avd": 14.0
       },
-      "performance_score": 63.3,
-      "performance_score_v1": 12.86,
-      "performance_score_v2": 11.18,
-      "cgs_score": 63.3
+      "performance_score": 63.23,
+      "performance_score_v1": 12.7,
+      "performance_score_v2": 10.92,
+      "cgs_score": 63.23
     },
     {
       "video_id": "rPrVqarWsm4",
@@ -1832,7 +1832,7 @@
       "category": "Behavior",
       "title": "Why Your Dog Canine Pandiculation Myofascial Reset",
       "first_tracked_at": "2026-10-18T15:48:07.243426Z",
-      "last_updated_at": "2026-11-29T20:26:07.860169Z",
+      "last_updated_at": "2026-12-01T23:46:59.981990Z",
       "metrics": {
         "views": 926,
         "likes": 17,
@@ -1843,10 +1843,10 @@
         "apv": 130.34,
         "avd": 22.0
       },
-      "performance_score": 75.12,
-      "performance_score_v1": 62.49,
-      "performance_score_v2": 50.5,
-      "cgs_score": 75.12
+      "performance_score": 74.84,
+      "performance_score_v1": 61.21,
+      "performance_score_v2": 49.34,
+      "cgs_score": 74.84
     },
     {
       "video_id": "nUUe-_LksEA",
@@ -1855,7 +1855,7 @@
       "category": "Ophthalmology",
       "title": "Understanding Dog Canine Nictitating Membrane Mobility",
       "first_tracked_at": "2026-10-19T06:45:12.036901Z",
-      "last_updated_at": "2026-11-29T20:26:07.860181Z",
+      "last_updated_at": "2026-12-01T23:46:59.982005Z",
       "metrics": {
         "views": 963,
         "likes": 7,
@@ -1866,10 +1866,10 @@
         "apv": 58.11999999999999,
         "avd": 9.0
       },
-      "performance_score": 63.15,
-      "performance_score_v1": 55.53,
-      "performance_score_v2": 45.41,
-      "cgs_score": 63.15
+      "performance_score": 62.85,
+      "performance_score_v1": 54.19,
+      "performance_score_v2": 44.21,
+      "cgs_score": 62.85
     },
     {
       "video_id": "F9OTJvEQTu4",
@@ -1878,7 +1878,7 @@
       "category": "Behavior",
       "title": "Understanding Dog Canine Affiliative Muzzle Nudge",
       "first_tracked_at": "2026-10-19T10:43:20.260520Z",
-      "last_updated_at": "2026-11-29T20:26:07.860193Z",
+      "last_updated_at": "2026-12-01T23:46:59.982021Z",
       "metrics": {
         "views": 280,
         "likes": 22,
@@ -1889,10 +1889,10 @@
         "apv": 82.16,
         "avd": 12.0
       },
-      "performance_score": 75.21,
-      "performance_score_v1": 54.46,
-      "performance_score_v2": 42.85,
-      "cgs_score": 75.21
+      "performance_score": 75.1,
+      "performance_score_v1": 54.07,
+      "performance_score_v2": 42.41,
+      "cgs_score": 75.1
     },
     {
       "video_id": "unvlP4xP1-U",
@@ -1901,7 +1901,7 @@
       "category": "Oral Biology",
       "title": "Why Your Dog Canine Salivary Bicarbonate Buffering",
       "first_tracked_at": "2026-10-19T18:42:04.573972Z",
-      "last_updated_at": "2026-11-29T20:26:07.860205Z",
+      "last_updated_at": "2026-12-01T23:46:59.982037Z",
       "metrics": {
         "views": 102,
         "likes": 4,
@@ -1912,10 +1912,10 @@
         "apv": 82.82,
         "avd": 14.0
       },
-      "performance_score": 69.76,
-      "performance_score_v1": 36.64,
-      "performance_score_v2": 29.05,
-      "cgs_score": 69.76
+      "performance_score": 69.7,
+      "performance_score_v1": 36.5,
+      "performance_score_v2": 28.81,
+      "cgs_score": 69.7
     },
     {
       "video_id": "XZMX4VLuszk",
@@ -1924,21 +1924,21 @@
       "category": "Aging",
       "title": "Why Your Dog Canine Age-Related Sarcopenia",
       "first_tracked_at": "2026-10-20T06:32:20.935285Z",
-      "last_updated_at": "2026-11-29T20:26:07.860217Z",
+      "last_updated_at": "2026-12-01T23:46:59.982053Z",
       "metrics": {
-        "views": 369,
+        "views": 370,
         "likes": 16,
         "comments": 0,
         "retention": 58.59000000000001,
-        "ctr": 367.0,
+        "ctr": 369.0,
         "subscribers_gained": 3,
         "apv": 58.59000000000001,
         "avd": 9.0
       },
-      "performance_score": 69.12,
-      "performance_score_v1": 53.74,
-      "performance_score_v2": 42.6,
-      "cgs_score": 69.12
+      "performance_score": 68.98,
+      "performance_score_v1": 53.18,
+      "performance_score_v2": 42.02,
+      "cgs_score": 68.98
     },
     {
       "video_id": "yStpju1K4h4",
@@ -1947,7 +1947,7 @@
       "category": "Dental Anatomy",
       "title": "Why Your Dog Canine Carnassial Shearing Mechanism",
       "first_tracked_at": "2026-10-20T10:00:11.846819Z",
-      "last_updated_at": "2026-11-29T20:26:07.860229Z",
+      "last_updated_at": "2026-12-01T23:46:59.982069Z",
       "metrics": {
         "views": 177,
         "likes": 9,
@@ -1958,10 +1958,10 @@
         "apv": 47.07,
         "avd": 7.0
       },
-      "performance_score": 57.82,
-      "performance_score_v1": 49.14,
-      "performance_score_v2": 38.66,
-      "cgs_score": 57.82
+      "performance_score": 57.73,
+      "performance_score_v1": 48.89,
+      "performance_score_v2": 38.33,
+      "cgs_score": 57.73
     },
     {
       "video_id": "le4dVwkyuzg",
@@ -1970,7 +1970,7 @@
       "category": "Nutrition",
       "title": "Understanding Dog Adult Canine Lactase Deficiency",
       "first_tracked_at": "2026-10-20T16:55:10.129541Z",
-      "last_updated_at": "2026-11-29T20:26:07.860241Z",
+      "last_updated_at": "2026-12-01T23:46:59.982085Z",
       "metrics": {
         "views": 183,
         "likes": 13,
@@ -1981,10 +1981,10 @@
         "apv": 131.76,
         "avd": 22.0
       },
-      "performance_score": 70.23,
-      "performance_score_v1": 49.45,
-      "performance_score_v2": 38.93,
-      "cgs_score": 70.23
+      "performance_score": 70.15,
+      "performance_score_v1": 49.19,
+      "performance_score_v2": 38.59,
+      "cgs_score": 70.15
     },
     {
       "video_id": "eS-2bjHd3eA",
@@ -1993,7 +1993,7 @@
       "category": "Parasitology",
       "title": "Understanding Dog Canine Heartworm Transmission",
       "first_tracked_at": "2026-10-21T06:31:13.619661Z",
-      "last_updated_at": "2026-11-29T20:26:07.860253Z",
+      "last_updated_at": "2026-12-01T23:46:59.982101Z",
       "metrics": {
         "views": 43,
         "likes": 0,
@@ -2004,10 +2004,10 @@
         "apv": 35.53,
         "avd": 5.0
       },
-      "performance_score": 44.62,
-      "performance_score_v1": 2.22,
-      "performance_score_v2": 3.19,
-      "cgs_score": 44.62
+      "performance_score": 44.57,
+      "performance_score_v1": 2.16,
+      "performance_score_v2": 3.0,
+      "cgs_score": 44.57
     },
     {
       "video_id": "n6hzRR07OPA",
@@ -2016,7 +2016,7 @@
       "category": "Infectious Disease",
       "title": "Why Your Dog Canine Kennel Cough Transmission",
       "first_tracked_at": "2026-10-21T10:05:34.956193Z",
-      "last_updated_at": "2026-11-29T20:26:07.860265Z",
+      "last_updated_at": "2026-12-01T23:46:59.982117Z",
       "metrics": {
         "views": 1021,
         "likes": 11,
@@ -2027,10 +2027,10 @@
         "apv": 69.81,
         "avd": 11.0
       },
-      "performance_score": 70.65,
+      "performance_score": 70.61,
       "performance_score_v1": 58.62,
-      "performance_score_v2": 47.88,
-      "cgs_score": 70.65
+      "performance_score_v2": 47.74,
+      "cgs_score": 70.61
     },
     {
       "video_id": "7LKi0BsPrRI",
@@ -2039,7 +2039,7 @@
       "category": "Environmental Safety",
       "title": "Why Your Dog Canine Cutaneous Thermal Pad Vulnerability",
       "first_tracked_at": "2026-10-21T17:06:48.699316Z",
-      "last_updated_at": "2026-11-29T20:26:07.860277Z",
+      "last_updated_at": "2026-12-01T23:46:59.982134Z",
       "metrics": {
         "views": 1028,
         "likes": 21,
@@ -2050,10 +2050,10 @@
         "apv": 48.45,
         "avd": 8.0
       },
-      "performance_score": 68.08,
+      "performance_score": 68.04,
       "performance_score_v1": 67.32,
-      "performance_score_v2": 55.64,
-      "cgs_score": 68.08
+      "performance_score_v2": 55.5,
+      "cgs_score": 68.04
     },
     {
       "video_id": "HDv-SF1CKVQ",
@@ -2062,7 +2062,7 @@
       "category": "Psychology",
       "title": "Understanding Dog Canine Secure Base Attachment Effect",
       "first_tracked_at": "2026-10-22T06:33:26.370585Z",
-      "last_updated_at": "2026-11-29T20:26:07.860289Z",
+      "last_updated_at": "2026-12-01T23:46:59.982151Z",
       "metrics": {
         "views": 2,
         "likes": 0,
@@ -2073,10 +2073,10 @@
         "apv": 0.0,
         "avd": 0.0
       },
-      "performance_score": 5.39,
+      "performance_score": 5.35,
       "performance_score_v1": 0.1,
-      "performance_score_v2": 1.56,
-      "cgs_score": 5.39
+      "performance_score_v2": 1.41,
+      "cgs_score": 5.35
     },
     {
       "video_id": "8ipH5ANr49s",
@@ -2085,21 +2085,21 @@
       "category": "History",
       "title": "Understanding Dog Canine Self Domestication Flight Distance",
       "first_tracked_at": "2026-10-23T10:00:53.987655Z",
-      "last_updated_at": "2026-11-29T20:26:07.860301Z",
+      "last_updated_at": "2026-12-01T23:46:59.982167Z",
       "metrics": {
         "views": 1001,
         "likes": 38,
         "comments": 0,
         "retention": 65.51,
-        "ctr": 1000.0,
+        "ctr": 1001.0,
         "subscribers_gained": 3,
         "apv": 65.51,
         "avd": 10.0
       },
-      "performance_score": 77.15,
+      "performance_score": 77.11,
       "performance_score_v1": 80.37,
-      "performance_score_v2": 64.34,
-      "cgs_score": 77.15
+      "performance_score_v2": 64.19,
+      "cgs_score": 77.11
     },
     {
       "video_id": "S68FCyP__Ew",
@@ -2108,7 +2108,7 @@
       "category": "Orthopedics",
       "title": "Why Your Dog Canine Epiphyseal Plate Ossification",
       "first_tracked_at": "2026-10-23T17:00:02.579180Z",
-      "last_updated_at": "2026-11-29T20:26:07.860314Z",
+      "last_updated_at": "2026-12-01T23:46:59.982184Z",
       "metrics": {
         "views": 388,
         "likes": 22,
@@ -2119,10 +2119,10 @@
         "apv": 78.04,
         "avd": 13.0
       },
-      "performance_score": 75.67,
-      "performance_score_v1": 60.03,
-      "performance_score_v2": 47.61,
-      "cgs_score": 75.67
+      "performance_score": 75.52,
+      "performance_score_v1": 59.49,
+      "performance_score_v2": 47.02,
+      "cgs_score": 75.52
     },
     {
       "video_id": "1l8fwTnUYfU",
@@ -2131,7 +2131,7 @@
       "category": "Gastroenterology",
       "title": "Why Your Dog Canine Geophagia Soil Ingestion",
       "first_tracked_at": "2026-10-24T15:51:47.349769Z",
-      "last_updated_at": "2026-11-29T20:26:07.860326Z",
+      "last_updated_at": "2026-12-01T23:46:59.982201Z",
       "metrics": {
         "views": 681,
         "likes": 56,
@@ -2142,10 +2142,10 @@
         "apv": 55.89999999999999,
         "avd": 9.0
       },
-      "performance_score": 74.41,
-      "performance_score_v1": 75.16,
-      "performance_score_v2": 59.79,
-      "cgs_score": 74.41
+      "performance_score": 74.18,
+      "performance_score_v1": 74.21,
+      "performance_score_v2": 58.87,
+      "cgs_score": 74.18
     },
     {
       "video_id": "5nZUq8MuOFo",
@@ -2154,7 +2154,7 @@
       "category": "Toxicology",
       "title": "Why Your Dog Allium Toxicosis Heinz Bodies",
       "first_tracked_at": "2026-10-25T06:45:22.330892Z",
-      "last_updated_at": "2026-11-29T20:26:07.860339Z",
+      "last_updated_at": "2026-12-01T23:46:59.982217Z",
       "metrics": {
         "views": 480,
         "likes": 31,
@@ -2165,10 +2165,10 @@
         "apv": 239.96,
         "avd": 35.0
       },
-      "performance_score": 75.39,
-      "performance_score_v1": 64.78,
-      "performance_score_v2": 51.54,
-      "cgs_score": 75.39
+      "performance_score": 75.21,
+      "performance_score_v1": 64.11,
+      "performance_score_v2": 50.84,
+      "cgs_score": 75.21
     },
     {
       "video_id": "WfTpWxPzSMM",
@@ -2177,21 +2177,21 @@
       "category": "Neurology",
       "title": "Understanding Dog Crossed Extensor Balance Reflex",
       "first_tracked_at": "2026-10-25T09:47:12.328700Z",
-      "last_updated_at": "2026-11-29T20:26:07.860351Z",
+      "last_updated_at": "2026-12-01T23:46:59.982234Z",
       "metrics": {
         "views": 1011,
         "likes": 29,
         "comments": 0,
         "retention": 65.55,
-        "ctr": 1010.0,
+        "ctr": 1011.0,
         "subscribers_gained": 1,
         "apv": 65.55,
         "avd": 11.0
       },
-      "performance_score": 71.82,
+      "performance_score": 71.77,
       "performance_score_v1": 72.95,
-      "performance_score_v2": 58.94,
-      "cgs_score": 71.82
+      "performance_score_v2": 58.77,
+      "cgs_score": 71.77
     },
     {
       "video_id": "w862P0y_TOU",
@@ -2200,9 +2200,9 @@
       "category": "Ethology",
       "title": "Why Your Dog Canine Social Self-Handicapping Play",
       "first_tracked_at": "2026-10-25T16:06:19.776997Z",
-      "last_updated_at": "2026-11-29T20:26:07.860363Z",
+      "last_updated_at": "2026-12-01T23:46:59.982250Z",
       "metrics": {
-        "views": 929,
+        "views": 930,
         "likes": 21,
         "comments": 0,
         "retention": 69.73,
@@ -2211,10 +2211,10 @@
         "apv": 69.73,
         "avd": 11.0
       },
-      "performance_score": 76.07,
-      "performance_score_v1": 66.04,
-      "performance_score_v2": 53.68,
-      "cgs_score": 76.07
+      "performance_score": 75.77,
+      "performance_score_v1": 64.79,
+      "performance_score_v2": 52.5,
+      "cgs_score": 75.77
     },
     {
       "video_id": "8mIttvvvo0Y",
@@ -2223,7 +2223,7 @@
       "category": "Gastroenterology",
       "title": "Why Your Dog Canine Bilious Vomiting Syndrome",
       "first_tracked_at": "2026-10-26T06:54:06.159044Z",
-      "last_updated_at": "2026-11-29T20:26:07.860375Z",
+      "last_updated_at": "2026-12-01T23:46:59.982267Z",
       "metrics": {
         "views": 397,
         "likes": 21,
@@ -2234,10 +2234,10 @@
         "apv": 101.23,
         "avd": 17.0
       },
-      "performance_score": 74.55,
-      "performance_score_v1": 60.5,
-      "performance_score_v2": 48.2,
-      "cgs_score": 74.55
+      "performance_score": 74.39,
+      "performance_score_v1": 59.94,
+      "performance_score_v2": 47.58,
+      "cgs_score": 74.39
     },
     {
       "video_id": "iIWSzykA8nU",
@@ -2246,7 +2246,7 @@
       "category": "Behavior",
       "title": "Understanding Dog Canine Anticipatory Paw Lift Freeze",
       "first_tracked_at": "2026-10-29T07:39:22.678577Z",
-      "last_updated_at": "2026-11-29T20:26:07.860388Z",
+      "last_updated_at": "2026-12-01T23:46:59.982297Z",
       "metrics": {
         "views": 603,
         "likes": 21,
@@ -2257,10 +2257,10 @@
         "apv": 60.08,
         "avd": 10.0
       },
-      "performance_score": 71.34,
-      "performance_score_v1": 60.65,
-      "performance_score_v2": 51.22,
-      "cgs_score": 71.34
+      "performance_score": 71.11,
+      "performance_score_v1": 59.81,
+      "performance_score_v2": 50.33,
+      "cgs_score": 71.11
     },
     {
       "video_id": "YgzyiKlOmM4",
@@ -2269,7 +2269,7 @@
       "category": "Communication",
       "title": "Understanding Dog Canine Inguinal Belly Presentation",
       "first_tracked_at": "2026-10-29T11:29:33.655329Z",
-      "last_updated_at": "2026-11-29T20:26:07.860400Z",
+      "last_updated_at": "2026-12-01T23:46:59.982317Z",
       "metrics": {
         "views": 997,
         "likes": 7,
@@ -2280,10 +2280,10 @@
         "apv": 78.49,
         "avd": 13.0
       },
-      "performance_score": 71.02,
+      "performance_score": 70.96,
       "performance_score_v1": 55.62,
-      "performance_score_v2": 46.33,
-      "cgs_score": 71.02
+      "performance_score_v2": 46.12,
+      "cgs_score": 70.96
     },
     {
       "video_id": "p_Qv0pMSQUY",
@@ -2292,7 +2292,7 @@
       "category": "Orthopedics",
       "title": "Why Your Dog Canine Stifle Joint Biomechanics",
       "first_tracked_at": "2026-10-29T18:25:35.150547Z",
-      "last_updated_at": "2026-11-29T20:26:07.860412Z",
+      "last_updated_at": "2026-12-01T23:46:59.982334Z",
       "metrics": {
         "views": 1024,
         "likes": 15,
@@ -2303,10 +2303,10 @@
         "apv": 70.71,
         "avd": 12.0
       },
-      "performance_score": 73.75,
+      "performance_score": 73.7,
       "performance_score_v1": 61.72,
-      "performance_score_v2": 50.94,
-      "cgs_score": 73.75
+      "performance_score_v2": 50.72,
+      "cgs_score": 73.7
     },
     {
       "video_id": "NJurJvzlr6Q",
@@ -2315,7 +2315,7 @@
       "category": "Ethology",
       "title": "Why Your Dog Predatory Motor Sequence Truncation",
       "first_tracked_at": "2026-10-30T07:42:16.361247Z",
-      "last_updated_at": "2026-11-29T20:26:07.860425Z",
+      "last_updated_at": "2026-12-01T23:46:59.982352Z",
       "metrics": {
         "views": 1031,
         "likes": 9,
@@ -2326,10 +2326,10 @@
         "apv": 96.01,
         "avd": 16.0
       },
-      "performance_score": 78.36,
+      "performance_score": 78.31,
       "performance_score_v1": 56.98,
-      "performance_score_v2": 47.44,
-      "cgs_score": 78.36
+      "performance_score_v2": 47.22,
+      "cgs_score": 78.31
     },
     {
       "video_id": "sYSrel8ksPs",
@@ -2338,7 +2338,7 @@
       "category": "Thermoregulation",
       "title": "Why Your Dog Canine Hypothermic Snow Ingestion",
       "first_tracked_at": "2026-10-30T11:22:00.598346Z",
-      "last_updated_at": "2026-11-29T20:26:07.860437Z",
+      "last_updated_at": "2026-12-01T23:46:59.982368Z",
       "metrics": {
         "views": 1012,
         "likes": 8,
@@ -2349,10 +2349,10 @@
         "apv": 57.48,
         "avd": 9.0
       },
-      "performance_score": 65.8,
+      "performance_score": 65.74,
       "performance_score_v1": 56.32,
-      "performance_score_v2": 46.97,
-      "cgs_score": 65.8
+      "performance_score_v2": 46.74,
+      "cgs_score": 65.74
     },
     {
       "video_id": "517zKHd8Ygg",
@@ -2361,7 +2361,7 @@
       "category": "Toxicology",
       "title": "Why Your Dog Canine Macadamia Toxicosis Mechanism",
       "first_tracked_at": "2026-10-31T07:28:05.384850Z",
-      "last_updated_at": "2026-11-29T20:26:07.860450Z",
+      "last_updated_at": "2026-12-01T23:46:59.982384Z",
       "metrics": {
         "views": 153,
         "likes": 4,
@@ -2372,10 +2372,10 @@
         "apv": 60.86,
         "avd": 9.0
       },
-      "performance_score": 61.4,
-      "performance_score_v1": 28.81,
-      "performance_score_v2": 24.32,
-      "cgs_score": 61.4
+      "performance_score": 61.3,
+      "performance_score_v1": 28.6,
+      "performance_score_v2": 23.92,
+      "cgs_score": 61.3
     },
     {
       "video_id": "nY8HBVP_SwA",
@@ -2384,7 +2384,7 @@
       "category": "Genetics",
       "title": "Understanding Dog Canine Late Pleistocene Wolf Divergence",
       "first_tracked_at": "2026-10-31T10:54:13.542734Z",
-      "last_updated_at": "2026-11-29T20:26:07.860462Z",
+      "last_updated_at": "2026-12-01T23:46:59.982401Z",
       "metrics": {
         "views": 1011,
         "likes": 26,
@@ -2395,10 +2395,10 @@
         "apv": 136.54,
         "avd": 23.0
       },
-      "performance_score": 84.94,
+      "performance_score": 84.88,
       "performance_score_v1": 71.56,
-      "performance_score_v2": 59.74,
-      "cgs_score": 84.94
+      "performance_score_v2": 59.51,
+      "cgs_score": 84.88
     },
     {
       "video_id": "ojY6fPmrHxg",
@@ -2407,7 +2407,7 @@
       "category": "Endocrinology",
       "title": "Why Your Dog Canine Calcitonin Bone Protection",
       "first_tracked_at": "2026-10-31T17:14:37.602038Z",
-      "last_updated_at": "2026-11-29T20:26:07.860474Z",
+      "last_updated_at": "2026-12-01T23:46:59.982418Z",
       "metrics": {
         "views": 173,
         "likes": 6,
@@ -2418,10 +2418,10 @@
         "apv": 48.77,
         "avd": 8.0
       },
-      "performance_score": 56.37,
-      "performance_score_v1": 36.68,
-      "performance_score_v2": 30.32,
-      "cgs_score": 56.37
+      "performance_score": 56.26,
+      "performance_score_v1": 36.44,
+      "performance_score_v2": 29.89,
+      "cgs_score": 56.26
     },
     {
       "video_id": "nlJSW-bAHjg",
@@ -2430,7 +2430,7 @@
       "category": "Embryology",
       "title": "Understanding Dog Canine Endothelial Chorioallantoic Placentation",
       "first_tracked_at": "2026-11-01T11:48:50.400408Z",
-      "last_updated_at": "2026-11-29T20:26:07.860487Z",
+      "last_updated_at": "2026-12-01T23:46:59.982435Z",
       "metrics": {
         "views": 212,
         "likes": 8,
@@ -2441,10 +2441,10 @@
         "apv": 58.8,
         "avd": 9.0
       },
-      "performance_score": 68.51,
-      "performance_score_v1": 41.13,
-      "performance_score_v2": 33.85,
-      "cgs_score": 68.51
+      "performance_score": 68.39,
+      "performance_score_v1": 40.84,
+      "performance_score_v2": 33.37,
+      "cgs_score": 68.39
     },
     {
       "video_id": "YYsoXTGRlk8",
@@ -2453,7 +2453,7 @@
       "category": "Digestive Anatomy",
       "title": "Why Your Dog Canine Esophageal Striated Musculature",
       "first_tracked_at": "2026-11-01T17:54:59.368187Z",
-      "last_updated_at": "2026-11-29T20:26:07.860499Z",
+      "last_updated_at": "2026-12-01T23:46:59.982452Z",
       "metrics": {
         "views": 86,
         "likes": 2,
@@ -2464,10 +2464,10 @@
         "apv": 55.83,
         "avd": 9.0
       },
-      "performance_score": 55.93,
-      "performance_score_v1": 23.04,
-      "performance_score_v2": 19.99,
-      "cgs_score": 55.93
+      "performance_score": 55.85,
+      "performance_score_v1": 22.93,
+      "performance_score_v2": 19.65,
+      "cgs_score": 55.85
     },
     {
       "video_id": "Walnz0eFWPs",
@@ -2476,7 +2476,7 @@
       "category": "Cardiovascular Physiology",
       "title": "Why Your Dog Canine Respiratory Sinus Arrhythmia",
       "first_tracked_at": "2026-11-07T07:44:26.835911Z",
-      "last_updated_at": "2026-11-29T20:26:07.860513Z",
+      "last_updated_at": "2026-12-01T23:46:59.982468Z",
       "metrics": {
         "views": 508,
         "likes": 28,
@@ -2487,10 +2487,10 @@
         "apv": 72.27,
         "avd": 12.0
       },
-      "performance_score": 79.17,
-      "performance_score_v1": 66.23,
-      "performance_score_v2": 54.26,
-      "cgs_score": 79.17
+      "performance_score": 78.94,
+      "performance_score_v1": 65.52,
+      "performance_score_v2": 53.36,
+      "cgs_score": 78.94
     },
     {
       "video_id": "9pLzVDHkQEE",
@@ -2499,9 +2499,9 @@
       "category": "Sensory Perception",
       "title": "Why Your Dog Canine Flicker Fusion Rate",
       "first_tracked_at": "2026-11-07T17:44:03.059574Z",
-      "last_updated_at": "2026-11-29T20:26:07.860526Z",
+      "last_updated_at": "2026-12-01T23:46:59.982485Z",
       "metrics": {
-        "views": 102,
+        "views": 103,
         "likes": 1,
         "comments": 0,
         "retention": 48.12,
@@ -2510,10 +2510,10 @@
         "apv": 48.12,
         "avd": 7.0
       },
-      "performance_score": 53.91,
-      "performance_score_v1": 13.11,
-      "performance_score_v2": 13.44,
-      "cgs_score": 53.91
+      "performance_score": 53.79,
+      "performance_score_v1": 12.94,
+      "performance_score_v2": 12.97,
+      "cgs_score": 53.79
     },
     {
       "video_id": "glaub_tBgOs",
@@ -2522,7 +2522,7 @@
       "category": "Ethology",
       "title": "Understanding Dog Canine Prey Shake Motor Pattern",
       "first_tracked_at": "2026-11-08T07:55:40.266188Z",
-      "last_updated_at": "2026-11-29T20:26:07.860538Z",
+      "last_updated_at": "2026-12-01T23:46:59.982503Z",
       "metrics": {
         "views": 991,
         "likes": 41,
@@ -2533,10 +2533,10 @@
         "apv": 120.26999999999998,
         "avd": 20.0
       },
-      "performance_score": 88.07,
-      "performance_score_v1": 83.1,
-      "performance_score_v2": 68.27,
-      "cgs_score": 88.07
+      "performance_score": 87.94,
+      "performance_score_v1": 82.88,
+      "performance_score_v2": 67.75,
+      "cgs_score": 87.94
     },
     {
       "video_id": "XKWg_25dlGI",
@@ -2545,7 +2545,7 @@
       "category": "Genetics",
       "title": "Understanding Dog Canine Igf1 Allelic Size Variation",
       "first_tracked_at": "2026-11-08T11:55:10.005555Z",
-      "last_updated_at": "2026-11-29T20:26:07.860551Z",
+      "last_updated_at": "2026-12-01T23:46:59.982520Z",
       "metrics": {
         "views": 246,
         "likes": 9,
@@ -2556,10 +2556,10 @@
         "apv": 50.21,
         "avd": 8.0
       },
-      "performance_score": 59.98,
-      "performance_score_v1": 41.97,
-      "performance_score_v2": 35.59,
-      "cgs_score": 59.98
+      "performance_score": 59.82,
+      "performance_score_v1": 41.63,
+      "performance_score_v2": 34.96,
+      "cgs_score": 59.82
     },
     {
       "video_id": "bom6nAvwtRM",
@@ -2568,7 +2568,7 @@
       "category": "Behavior",
       "title": "Understanding Dog Canine Tug Play Impulse Control",
       "first_tracked_at": "2026-11-08T17:54:30.651348Z",
-      "last_updated_at": "2026-11-29T20:26:07.860563Z",
+      "last_updated_at": "2026-12-01T23:46:59.982536Z",
       "metrics": {
         "views": 921,
         "likes": 16,
@@ -2579,10 +2579,10 @@
         "apv": 55.36,
         "avd": 9.0
       },
-      "performance_score": 66.25,
-      "performance_score_v1": 61.44,
-      "performance_score_v2": 51.98,
-      "cgs_score": 66.25
+      "performance_score": 65.91,
+      "performance_score_v1": 60.17,
+      "performance_score_v2": 50.6,
+      "cgs_score": 65.91
     },
     {
       "video_id": "guMp-8UjlAU",
@@ -2591,7 +2591,7 @@
       "category": "Evolutionary Biology",
       "title": "Why Your Dog Canine Conditioned Taste Aversion",
       "first_tracked_at": "2026-11-09T08:38:11.210080Z",
-      "last_updated_at": "2026-11-29T20:26:07.860576Z",
+      "last_updated_at": "2026-12-01T23:46:59.982553Z",
       "metrics": {
         "views": 1015,
         "likes": 12,
@@ -2602,10 +2602,10 @@
         "apv": 94.71,
         "avd": 15.0
       },
-      "performance_score": 75.68,
+      "performance_score": 75.59,
       "performance_score_v1": 59.46,
-      "performance_score_v2": 50.72,
-      "cgs_score": 75.68
+      "performance_score_v2": 50.35,
+      "cgs_score": 75.59
     },
     {
       "video_id": "LsminBELMxw",
@@ -2614,21 +2614,21 @@
       "category": "Musculoskeletal",
       "title": "Why Your Dog Canine Ligamentum Nuchae Elasticity",
       "first_tracked_at": "2026-11-09T22:16:06.322385Z",
-      "last_updated_at": "2026-11-29T20:26:07.860588Z",
+      "last_updated_at": "2026-12-01T23:46:59.982570Z",
       "metrics": {
-        "views": 968,
+        "views": 969,
         "likes": 13,
         "comments": 0,
         "retention": 82.15,
-        "ctr": 968.0,
+        "ctr": 969.0,
         "subscribers_gained": 1,
         "apv": 82.15,
         "avd": 13.0
       },
-      "performance_score": 75.44,
-      "performance_score_v1": 60.72,
-      "performance_score_v2": 51.77,
-      "cgs_score": 75.44
+      "performance_score": 75.09,
+      "performance_score_v1": 59.41,
+      "performance_score_v2": 50.35,
+      "cgs_score": 75.09
     },
     {
       "video_id": "UmRoLrrrV84",
@@ -2637,7 +2637,7 @@
       "category": "Cardiovascular Physiology",
       "title": "Understanding Dog Canine Baroreceptor Reflex",
       "first_tracked_at": "2026-11-11T08:19:01.117226Z",
-      "last_updated_at": "2026-11-29T20:26:07.860602Z",
+      "last_updated_at": "2026-12-01T23:46:59.982587Z",
       "metrics": {
         "views": 194,
         "likes": 2,
@@ -2648,10 +2648,10 @@
         "apv": 179.08,
         "avd": 30.0
       },
-      "performance_score": 65.05,
-      "performance_score_v1": 18.26,
-      "performance_score_v2": 18.2,
-      "cgs_score": 65.05
+      "performance_score": 64.89,
+      "performance_score_v1": 17.99,
+      "performance_score_v2": 17.58,
+      "cgs_score": 64.89
     },
     {
       "video_id": "kbkOKcNWCzo",
@@ -2660,7 +2660,7 @@
       "category": "Biophysics",
       "title": "Why Your Dog Canine Geomagnetic Field Alignment",
       "first_tracked_at": "2026-11-11T12:41:14.739560Z",
-      "last_updated_at": "2026-11-29T20:26:07.860615Z",
+      "last_updated_at": "2026-12-01T23:46:59.982604Z",
       "metrics": {
         "views": 229,
         "likes": 14,
@@ -2671,10 +2671,10 @@
         "apv": 56.830000000000005,
         "avd": 9.0
       },
-      "performance_score": 64.68,
-      "performance_score_v1": 51.82,
-      "performance_score_v2": 43.49,
-      "cgs_score": 64.68
+      "performance_score": 64.52,
+      "performance_score_v1": 51.5,
+      "performance_score_v2": 42.83,
+      "cgs_score": 64.52
     },
     {
       "video_id": "OuxJgb-P9Ig",
@@ -2683,9 +2683,9 @@
       "category": "Cardiovascular",
       "title": "Why Your Dog Canine Capillary Refill Time",
       "first_tracked_at": "2026-11-12T13:44:00.913597Z",
-      "last_updated_at": "2026-11-29T20:26:07.860628Z",
+      "last_updated_at": "2026-12-01T23:46:59.982621Z",
       "metrics": {
-        "views": 365,
+        "views": 366,
         "likes": 19,
         "comments": 0,
         "retention": 150.7,
@@ -2694,10 +2694,10 @@
         "apv": 150.7,
         "avd": 24.0
       },
-      "performance_score": 72.83,
-      "performance_score_v1": 58.84,
-      "performance_score_v2": 49.33,
-      "cgs_score": 72.83
+      "performance_score": 72.63,
+      "performance_score_v1": 58.39,
+      "performance_score_v2": 48.53,
+      "cgs_score": 72.63
     },
     {
       "video_id": "H91LdrIzfDQ",
@@ -2706,7 +2706,7 @@
       "category": "Dentistry",
       "title": "Understanding Dog Canine Deciduous Root Resorption",
       "first_tracked_at": "2026-11-14T07:59:16.145580Z",
-      "last_updated_at": "2026-11-29T20:26:07.860641Z",
+      "last_updated_at": "2026-12-01T23:46:59.982638Z",
       "metrics": {
         "views": 320,
         "likes": 20,
@@ -2717,10 +2717,10 @@
         "apv": 67.74,
         "avd": 10.0
       },
-      "performance_score": 69.86,
-      "performance_score_v1": 56.52,
-      "performance_score_v2": 47.85,
-      "cgs_score": 69.86
+      "performance_score": 69.66,
+      "performance_score_v1": 56.08,
+      "performance_score_v2": 47.03,
+      "cgs_score": 69.66
     },
     {
       "video_id": "n_a7_tTZHmw",
@@ -2729,7 +2729,7 @@
       "category": "Biomechanics",
       "title": "Understanding Dog Canine Interdigital Webbing Hydrodynamics",
       "first_tracked_at": "2026-11-14T12:08:14.543099Z",
-      "last_updated_at": "2026-11-29T20:26:07.860654Z",
+      "last_updated_at": "2026-12-01T23:46:59.982655Z",
       "metrics": {
         "views": 1014,
         "likes": 17,
@@ -2740,10 +2740,10 @@
         "apv": 70.34,
         "avd": 11.0
       },
-      "performance_score": 70.06,
+      "performance_score": 69.94,
       "performance_score_v1": 63.41,
-      "performance_score_v2": 54.74,
-      "cgs_score": 70.06
+      "performance_score_v2": 54.27,
+      "cgs_score": 69.94
     },
     {
       "video_id": "XU5ttCYBCno",
@@ -2752,7 +2752,7 @@
       "category": "Sensory Anatomy",
       "title": "Understanding Dog Canine Mystacial Vibrissae Tactile Navigation",
       "first_tracked_at": "2026-11-14T17:57:31.501785Z",
-      "last_updated_at": "2026-11-29T20:26:07.860666Z",
+      "last_updated_at": "2026-12-01T23:46:59.982672Z",
       "metrics": {
         "views": 986,
         "likes": 20,
@@ -2763,10 +2763,10 @@
         "apv": 61.69,
         "avd": 10.0
       },
-      "performance_score": 71.36,
-      "performance_score_v1": 66.23,
-      "performance_score_v2": 56.9,
-      "cgs_score": 71.36
+      "performance_score": 71.15,
+      "performance_score_v1": 65.76,
+      "performance_score_v2": 56.06,
+      "cgs_score": 71.15
     },
     {
       "video_id": "XJuWeE9iQus",
@@ -2775,7 +2775,7 @@
       "category": "Kinematics",
       "title": "Understanding Dog Canine Carpal Pad Friction Stabilization",
       "first_tracked_at": "2026-11-15T08:24:04.967637Z",
-      "last_updated_at": "2026-11-29T20:26:07.860679Z",
+      "last_updated_at": "2026-12-01T23:46:59.982689Z",
       "metrics": {
         "views": 390,
         "likes": 7,
@@ -2786,10 +2786,10 @@
         "apv": 76.48,
         "avd": 13.0
       },
-      "performance_score": 66.62,
-      "performance_score_v1": 34.49,
-      "performance_score_v2": 31.75,
-      "cgs_score": 66.62
+      "performance_score": 66.39,
+      "performance_score_v1": 33.95,
+      "performance_score_v2": 30.83,
+      "cgs_score": 66.39
     },
     {
       "video_id": "HmhVT55dneE",
@@ -2798,9 +2798,9 @@
       "category": "Skeletal Biomechanics",
       "title": "Why Your Dog Canine Temporomandibular Hinge Joint",
       "first_tracked_at": "2026-11-15T12:42:50.116538Z",
-      "last_updated_at": "2026-11-29T20:26:07.860692Z",
+      "last_updated_at": "2026-12-01T23:46:59.982707Z",
       "metrics": {
-        "views": 1021,
+        "views": 1022,
         "likes": 9,
         "comments": 0,
         "retention": 62.72,
@@ -2809,10 +2809,10 @@
         "apv": 62.72,
         "avd": 10.0
       },
-      "performance_score": 70.57,
+      "performance_score": 70.45,
       "performance_score_v1": 57.05,
-      "performance_score_v2": 50.21,
-      "cgs_score": 70.57
+      "performance_score_v2": 49.71,
+      "cgs_score": 70.45
     },
     {
       "video_id": "5buVHMwEFro",
@@ -2821,7 +2821,7 @@
       "category": "Internal Medicine",
       "title": "Understanding Dog Canine Gastric Dilatation-Volvulus Rotation",
       "first_tracked_at": "2026-11-15T18:46:33.986985Z",
-      "last_updated_at": "2026-11-29T20:26:07.860705Z",
+      "last_updated_at": "2026-12-01T23:46:59.982725Z",
       "metrics": {
         "views": 172,
         "likes": 11,
@@ -2832,10 +2832,10 @@
         "apv": 74.9,
         "avd": 11.0
       },
-      "performance_score": 71.52,
-      "performance_score_v1": 54.69,
-      "performance_score_v2": 53.71,
-      "cgs_score": 71.52
+      "performance_score": 71.34,
+      "performance_score_v1": 54.45,
+      "performance_score_v2": 53.02,
+      "cgs_score": 71.34
     },
     {
       "video_id": "RRYPagZa-0U",
@@ -2844,7 +2844,7 @@
       "category": "Integumentary Biology",
       "title": "Why Your Dog Canine Compound Follicular Architecture",
       "first_tracked_at": "2026-11-16T13:35:36.871220Z",
-      "last_updated_at": "2026-11-29T20:26:07.860718Z",
+      "last_updated_at": "2026-12-01T23:46:59.982743Z",
       "metrics": {
         "views": 293,
         "likes": 10,
@@ -2855,10 +2855,10 @@
         "apv": 53.31,
         "avd": 9.0
       },
-      "performance_score": 59.43,
-      "performance_score_v1": 42.43,
-      "performance_score_v2": 37.76,
-      "cgs_score": 59.43
+      "performance_score": 59.22,
+      "performance_score_v1": 42.02,
+      "performance_score_v2": 36.91,
+      "cgs_score": 59.22
     },
     {
       "video_id": "5flYiOZ0Fdg",
@@ -2867,7 +2867,7 @@
       "category": "Photobiology",
       "title": "Why Your Dog Canine Cutaneous Vitamin D Synthesis Deficiency",
       "first_tracked_at": "2026-11-16T21:56:55.656251Z",
-      "last_updated_at": "2026-11-29T20:26:07.860731Z",
+      "last_updated_at": "2026-12-01T23:46:59.982760Z",
       "metrics": {
         "views": 1012,
         "likes": 4,
@@ -2878,10 +2878,10 @@
         "apv": 61.75000000000001,
         "avd": 10.0
       },
-      "performance_score": 67.07,
+      "performance_score": 66.93,
       "performance_score_v1": 53.16,
-      "performance_score_v2": 47.64,
-      "cgs_score": 67.07
+      "performance_score_v2": 47.11,
+      "cgs_score": 66.93
     },
     {
       "video_id": "v94xK3XZJf0",
@@ -2890,21 +2890,21 @@
       "category": "Dentistry",
       "title": "Understanding Dog Canine Salivary Alkaline Ph And Calculus",
       "first_tracked_at": "2026-11-17T09:42:51.749829Z",
-      "last_updated_at": "2026-11-29T20:26:07.860744Z",
+      "last_updated_at": "2026-12-01T23:46:59.982777Z",
       "metrics": {
         "views": 42,
         "likes": 3,
         "comments": 0,
-        "retention": 43.18,
-        "ctr": 39.0,
+        "retention": 62.57,
+        "ctr": 42.0,
         "subscribers_gained": 0,
-        "apv": 43.18,
-        "avd": 7.0
+        "apv": 62.57,
+        "avd": 10.0
       },
-      "performance_score": 55.47,
-      "performance_score_v1": 42.17,
-      "performance_score_v2": 37.13,
-      "cgs_score": 55.47
+      "performance_score": 62.6,
+      "performance_score_v1": 42.11,
+      "performance_score_v2": 36.54,
+      "cgs_score": 62.6
     },
     {
       "video_id": "gLBfiO_BlKI",
@@ -2913,7 +2913,7 @@
       "category": "Nutrition & Biochemistry",
       "title": "Understanding Dog Canine Endogenous Taurine Biosynthesis",
       "first_tracked_at": "2026-11-19T09:30:22.509518Z",
-      "last_updated_at": "2026-11-29T20:26:07.860757Z",
+      "last_updated_at": "2026-12-01T23:46:59.982795Z",
       "metrics": {
         "views": 141,
         "likes": 7,
@@ -2924,10 +2924,10 @@
         "apv": 46.26,
         "avd": 7.0
       },
-      "performance_score": 59.74,
-      "performance_score_v1": 47.0,
-      "performance_score_v2": 41.57,
-      "cgs_score": 59.74
+      "performance_score": 59.55,
+      "performance_score_v1": 46.8,
+      "performance_score_v2": 40.81,
+      "cgs_score": 59.55
     },
     {
       "video_id": "9Br1eCMcyjY",
@@ -2936,7 +2936,7 @@
       "category": "Thermoregulation",
       "title": "Why Your Dog Canine Humidity Evaporative Failure",
       "first_tracked_at": "2026-11-19T14:23:05.200449Z",
-      "last_updated_at": "2026-11-29T20:26:07.860770Z",
+      "last_updated_at": "2026-12-01T23:46:59.982812Z",
       "metrics": {
         "views": 45,
         "likes": 3,
@@ -2947,10 +2947,10 @@
         "apv": 58.06,
         "avd": 9.0
       },
-      "performance_score": 61.74,
-      "performance_score_v1": 42.32,
-      "performance_score_v2": 37.88,
-      "cgs_score": 61.74
+      "performance_score": 61.58,
+      "performance_score_v1": 42.26,
+      "performance_score_v2": 37.22,
+      "cgs_score": 61.58
     },
     {
       "video_id": "NfwJpy0qAmI",
@@ -2959,7 +2959,7 @@
       "category": "Endocrinology",
       "title": "Understanding Dog Canine Obligate Prolactin Adaptation",
       "first_tracked_at": "2026-11-20T13:58:55.823831Z",
-      "last_updated_at": "2026-11-29T20:26:07.860783Z",
+      "last_updated_at": "2026-12-01T23:46:59.982832Z",
       "metrics": {
         "views": 635,
         "likes": 10,
@@ -2970,10 +2970,10 @@
         "apv": 65.12,
         "avd": 11.0
       },
-      "performance_score": 70.92,
-      "performance_score_v1": 45.38,
-      "performance_score_v2": 41.99,
-      "cgs_score": 70.92
+      "performance_score": 70.58,
+      "performance_score_v1": 44.5,
+      "performance_score_v2": 40.65,
+      "cgs_score": 70.58
     },
     {
       "video_id": "GtwYLAbAQvo",
@@ -2982,7 +2982,7 @@
       "category": "Fluid Dynamics",
       "title": "Why Your Dog Canine Water Column Lapping",
       "first_tracked_at": "2026-11-21T08:44:27.061867Z",
-      "last_updated_at": "2026-11-29T20:26:07.860796Z",
+      "last_updated_at": "2026-12-01T23:46:59.982850Z",
       "metrics": {
         "views": 66,
         "likes": 2,
@@ -2993,10 +2993,10 @@
         "apv": 89.49,
         "avd": 14.0
       },
-      "performance_score": 67.37,
-      "performance_score_v1": 27.65,
-      "performance_score_v2": 27.48,
-      "cgs_score": 67.37
+      "performance_score": 67.19,
+      "performance_score_v1": 27.56,
+      "performance_score_v2": 26.74,
+      "cgs_score": 67.19
     },
     {
       "video_id": "IoENDkfRg3I",
@@ -3005,7 +3005,7 @@
       "category": "Sensory Physiology",
       "title": "Understanding Dog Canine Water Gustatory Receptors",
       "first_tracked_at": "2026-11-21T13:26:36.996571Z",
-      "last_updated_at": "2026-11-29T20:26:07.860809Z",
+      "last_updated_at": "2026-12-01T23:46:59.982869Z",
       "metrics": {
         "views": 22,
         "likes": 3,
@@ -3016,10 +3016,10 @@
         "apv": 70.16,
         "avd": 11.0
       },
-      "performance_score": 66.2,
-      "performance_score_v1": 41.14,
-      "performance_score_v2": 37.54,
-      "cgs_score": 66.2
+      "performance_score": 66.02,
+      "performance_score_v1": 41.11,
+      "performance_score_v2": 36.85,
+      "cgs_score": 66.02
     },
     {
       "video_id": "eteW15piKIk",
@@ -3028,21 +3028,21 @@
       "category": "Endocrinology",
       "title": "Understanding Dog Canine Contact Cortisol Reduction",
       "first_tracked_at": "2026-11-21T19:08:00.145924Z",
-      "last_updated_at": "2026-11-29T20:26:07.860822Z",
+      "last_updated_at": "2026-12-01T23:46:59.982887Z",
       "metrics": {
         "views": 828,
         "likes": 11,
         "comments": 0,
         "retention": 70.3,
-        "ctr": 827.0,
+        "ctr": 828.0,
         "subscribers_gained": 2,
         "apv": 70.3,
         "avd": 11.0
       },
-      "performance_score": 72.58,
-      "performance_score_v1": 53.37,
-      "performance_score_v2": 48.88,
-      "cgs_score": 72.58
+      "performance_score": 72.19,
+      "performance_score_v1": 52.22,
+      "performance_score_v2": 47.29,
+      "cgs_score": 72.19
     },
     {
       "video_id": "IJhwt7qTGrI",
@@ -3051,7 +3051,7 @@
       "category": "Evolution",
       "title": "Understanding Dog Canine Sweet Taste Receptor Preservation",
       "first_tracked_at": "2026-11-22T08:44:40.221553Z",
-      "last_updated_at": "2026-11-29T20:26:07.860835Z",
+      "last_updated_at": "2026-12-01T23:46:59.982905Z",
       "metrics": {
         "views": 510,
         "likes": 11,
@@ -3062,10 +3062,10 @@
         "apv": 164.74,
         "avd": 28.0
       },
-      "performance_score": 72.23,
-      "performance_score_v1": 43.58,
-      "performance_score_v2": 40.91,
-      "cgs_score": 72.23
+      "performance_score": 71.91,
+      "performance_score_v1": 42.88,
+      "performance_score_v2": 39.65,
+      "cgs_score": 71.91
     },
     {
       "video_id": "8VlMf_eb5-w",
@@ -3074,7 +3074,7 @@
       "category": "Dietary Behavior",
       "title": "Understanding Dog Canine Graminivory Plant Ingestion",
       "first_tracked_at": "2026-11-27T21:07:52.100630Z",
-      "last_updated_at": "2026-11-29T20:26:07.860848Z",
+      "last_updated_at": "2026-12-01T23:46:59.982923Z",
       "metrics": {
         "views": 168,
         "likes": 11,
@@ -3085,10 +3085,10 @@
         "apv": 131.04,
         "avd": 22.0
       },
-      "performance_score": 73.5,
-      "performance_score_v1": 48.67,
-      "performance_score_v2": 46.01,
-      "cgs_score": 73.5
+      "performance_score": 73.23,
+      "performance_score_v1": 48.44,
+      "performance_score_v2": 44.91,
+      "cgs_score": 73.23
     },
     {
       "video_id": "ZBkBfE3cehI",
@@ -3097,21 +3097,21 @@
       "category": "Physics",
       "title": "Understanding Dog Canine Thoracic Limb Load Distribution",
       "first_tracked_at": "2026-11-28T09:23:48.453929Z",
-      "last_updated_at": "2026-11-29T20:26:07.860861Z",
+      "last_updated_at": "2026-12-01T23:46:59.982941Z",
       "metrics": {
-        "views": 101,
-        "likes": 5,
+        "views": 290,
+        "likes": 9,
         "comments": 0,
-        "retention": null,
-        "ctr": null,
-        "subscribers_gained": null,
-        "apv": null,
-        "avd": null
+        "retention": 51.18000000000001,
+        "ctr": 191.0,
+        "subscribers_gained": 0,
+        "apv": 51.18000000000001,
+        "avd": 8.0
       },
-      "performance_score": 41.02,
-      "performance_score_v1": 44.82,
-      "performance_score_v2": 43.18,
-      "cgs_score": 41.02
+      "performance_score": 58.85,
+      "performance_score_v1": 39.4,
+      "performance_score_v2": 38.64,
+      "cgs_score": 58.85
     },
     {
       "video_id": "zxHp3Bx8ZH4",
@@ -3120,21 +3120,21 @@
       "category": "Neurophysiology",
       "title": "Understanding Dog Canine Frenetic Random Activity Periods",
       "first_tracked_at": "2026-11-28T14:08:31.184195Z",
-      "last_updated_at": "2026-11-29T20:26:07.860874Z",
+      "last_updated_at": "2026-12-01T23:46:59.982958Z",
       "metrics": {
-        "views": 169,
+        "views": 175,
         "likes": 10,
         "comments": 0,
-        "retention": null,
-        "ctr": null,
-        "subscribers_gained": null,
-        "apv": null,
-        "avd": null
+        "retention": 40.82,
+        "ctr": 175.0,
+        "subscribers_gained": 1,
+        "apv": 40.82,
+        "avd": 6.0
       },
-      "performance_score": 44.05,
-      "performance_score_v1": 48.72,
-      "performance_score_v2": 46.37,
-      "cgs_score": 44.05
+      "performance_score": 58.68,
+      "performance_score_v1": 48.79,
+      "performance_score_v2": 45.48,
+      "cgs_score": 58.68
     },
     {
       "video_id": "-lLLS6PmGSQ",
@@ -3143,21 +3143,21 @@
       "category": "Safety",
       "title": "Understanding Dog Canine Hyponatremia Water Intoxication",
       "first_tracked_at": "2026-11-29T09:21:21.654564Z",
-      "last_updated_at": "2026-11-29T20:26:07.860888Z",
+      "last_updated_at": "2026-12-01T23:46:59.982976Z",
       "metrics": {
-        "views": 96,
-        "likes": 5,
+        "views": 168,
+        "likes": 6,
         "comments": 0,
-        "retention": null,
-        "ctr": null,
-        "subscribers_gained": null,
-        "apv": null,
-        "avd": null
+        "retention": 521.36,
+        "ctr": 140.0,
+        "subscribers_gained": 0,
+        "apv": 521.36,
+        "avd": 78.0
       },
-      "performance_score": 41.55,
-      "performance_score_v1": 44.96,
-      "performance_score_v2": 43.74,
-      "cgs_score": 41.55
+      "performance_score": 69.24,
+      "performance_score_v1": 37.01,
+      "performance_score_v2": 36.97,
+      "cgs_score": 69.24
     },
     {
       "video_id": "cNB2SmNQ7CM",
@@ -3166,21 +3166,21 @@
       "category": "Respiratory Physiology",
       "title": "Understanding Dog Canine Paroxysmal Respiration",
       "first_tracked_at": "2026-11-29T14:11:04.175703Z",
-      "last_updated_at": "2026-11-29T20:26:07.860901Z",
+      "last_updated_at": "2026-12-01T23:46:59.982994Z",
       "metrics": {
-        "views": 2,
-        "likes": 1,
+        "views": 916,
+        "likes": 5,
         "comments": 0,
-        "retention": null,
-        "ctr": null,
-        "subscribers_gained": null,
-        "apv": null,
-        "avd": null
+        "retention": 55.00000000000001,
+        "ctr": 256.0,
+        "subscribers_gained": 2,
+        "apv": 55.00000000000001,
+        "avd": 9.0
       },
-      "performance_score": 38.45,
-      "performance_score_v1": 40.1,
-      "performance_score_v2": 39.95,
-      "cgs_score": 38.45
+      "performance_score": 67.37,
+      "performance_score_v1": 50.38,
+      "performance_score_v2": 48.97,
+      "cgs_score": 67.37
     },
     {
       "video_id": "kOGI6bMF-IM",
@@ -3189,10 +3189,33 @@
       "category": "Healthcare",
       "title": "Understanding Dog Canine Flea Saliva Hypersensitivity",
       "first_tracked_at": "2026-11-29T20:26:07.860915Z",
-      "last_updated_at": "2026-11-29T20:26:07.860915Z",
+      "last_updated_at": "2026-12-01T23:46:59.983012Z",
       "metrics": {
-        "views": 75,
-        "likes": 1,
+        "views": 1069,
+        "likes": 16,
+        "comments": 0,
+        "retention": 54.52,
+        "ctr": 1070.0,
+        "subscribers_gained": 1,
+        "apv": 54.52,
+        "avd": 9.0
+      },
+      "performance_score": 66.94,
+      "performance_score_v1": 61.97,
+      "performance_score_v2": 57.98,
+      "cgs_score": 66.94
+    },
+    {
+      "video_id": "bJgSWIK9Who",
+      "cache_item_id": "aq_1795985232_0",
+      "topic": "Canine Coronary Collateral Circulation",
+      "category": "Cardiovascular",
+      "title": "Understanding Dog Canine Coronary Collateral Circulation",
+      "first_tracked_at": "2026-12-01T23:46:59.983030Z",
+      "last_updated_at": "2026-12-01T23:46:59.983030Z",
+      "metrics": {
+        "views": 168,
+        "likes": 3,
         "comments": 0,
         "retention": null,
         "ctr": null,
@@ -3200,10 +3223,10 @@
         "apv": null,
         "avd": null
       },
-      "performance_score": 20.05,
-      "performance_score_v1": 14.54,
-      "performance_score_v2": 21.1,
-      "cgs_score": 20.05
+      "performance_score": 26.1,
+      "performance_score_v1": 22.73,
+      "performance_score_v2": 27.47,
+      "cgs_score": 26.1
     }
   ]
 }

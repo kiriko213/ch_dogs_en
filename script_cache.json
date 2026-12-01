@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-11-29T20:48:33.342412Z",
+  "updated_at": "2026-12-01T23:56:05.608437Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3897,6 +3897,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-11-30T20:00:00Z"
+    },
+    {
+      "topic": "Canine Physiological Sighing",
+      "title": "Why Your Dog Canine Physiological Sighing",
+      "hook_framework": "Problem & Solution",
+      "script": "When your dog sighs deeply, their lungs reset. This deep breath reinflates tiny alveoli sacs to optimize resting oxygen. Does your dog sigh often?",
+      "video_search_query": "dog resting couch",
+      "category": "Respiration",
+      "subtopic": "Pulmonary Dynamics",
+      "unique_fact": "Canine physiological sighs act as natural recruitment maneuvers that reopen collapsed pulmonary alveoli during quiet rest.",
+      "angle": "Physiology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog resting couch",
+      "id": "aq_1796169230_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-01T23:53:50.903392Z",
+      "used_at": "2026-12-01T23:56:05.607770Z",
+      "video_id": "9vSBoTyadAU",
+      "original_title": "What Your Dog's Sigh Really Means",
+      "hook_score": 20.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 20,
+      "video_ids": [
+        19766459
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-02T20:00:00Z"
     }
   ]
 }
