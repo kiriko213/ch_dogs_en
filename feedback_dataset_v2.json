@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-01T23:47:01.364737Z",
+  "generated_at": "2026-12-02T10:45:54.402203Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 140,
+    "total_videos_analyzed": 141,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.94,
+      "cgs": 87.96,
       "ctr": 991.0,
       "apv": 120.26999999999998,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.88,
+      "cgs": 84.86,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.94,
+      "cgs": 78.96,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.66,
+      "cgs": 78.65,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.31,
+      "cgs": 78.3,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -57,15 +57,6 @@
     }
   ],
   "losing_topics": [
-    {
-      "topic": "Canine Salivary Amylase Absence",
-      "category": "Dental",
-      "cgs": 43.29,
-      "ctr": 19.0,
-      "apv": 33.1,
-      "avd": 5.0,
-      "views": 19
-    },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
@@ -78,16 +69,25 @@
     {
       "topic": "Canine Coronary Collateral Circulation",
       "category": "Cardiovascular",
-      "cgs": 26.1,
+      "cgs": 25.69,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 168
+      "views": 246
+    },
+    {
+      "topic": "Canine Physiological Sighing",
+      "category": "Respiration",
+      "cgs": 10.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.35,
+      "cgs": 5.34,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.2,
+      "cgs": 3.19,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-01T23:47:01.364804Z"
+      "blacklisted_at": "2026-12-02T10:45:54.402264Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-01T23:47:01.364809Z"
+      "blacklisted_at": "2026-12-02T10:45:54.402266Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_53.5"
+    "adjusted_by": "low_cgs_average_34.4"
   }
 }

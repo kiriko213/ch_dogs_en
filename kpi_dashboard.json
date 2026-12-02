@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T23:56:05.617355Z",
+  "generated_at": "2026-12-02T11:18:29.080841Z",
   "kpis": {
-    "uploads": 140,
-    "views": 69669,
+    "uploads": 141,
+    "views": 69751,
     "ctr_average": 494.28,
     "apv_average": 71.2,
     "subscribers_gained": 151,
-    "cgs_average": 63.67,
+    "cgs_average": 63.3,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Epiphyseal Plate Ossification",
       "Why Your Dog Canine Geophagia Soil Ingestion",
-      "Why Your Dog Allium Toxicosis Heinz Bodies"
+      "Why Your Dog Allium Toxicosis Heinz Bodies",
+      "Understanding Dog Crossed Extensor Balance Reflex"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.55,
-    "failure_rate_percent": 20.45,
-    "retry_rate_percent": 16.48,
-    "upload_latency_seconds": 4.9,
-    "generation_latency_seconds": 129.4
+    "success_rate_percent": 79.21,
+    "failure_rate_percent": 20.79,
+    "retry_rate_percent": 16.85,
+    "upload_latency_seconds": 5.04,
+    "generation_latency_seconds": 79.61
   },
   "warnings": []
 }

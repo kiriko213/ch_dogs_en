@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-01T23:56:05.608437Z",
+  "updated_at": "2026-12-02T11:18:29.074646Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3922,6 +3922,34 @@
       "hook_opening_score": 20,
       "video_ids": [
         19766459
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-02T20:00:00Z"
+    },
+    {
+      "topic": "Canine Levator Anguli Oculi Medialis",
+      "title": "Understanding Dog Canine Levator Anguli Oculi Medialis",
+      "hook_framework": "Secret Meaning",
+      "script": "Dogs uniquely evolved an eyebrow muscle absent in wild wolves. This movement triggers our maternal care instincts instantly. Does your dog make this face?",
+      "video_search_query": "cute dog looking",
+      "category": "Evolutionary Myology",
+      "subtopic": "Facial Anatomy",
+      "unique_fact": "Dogs possess a specialized facial muscle absent in wolves that raises their inner eyebrows to mimic human infant expressions.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "cute dog looking",
+      "id": "aq_1796210224_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-02T11:17:04.111930Z",
+      "used_at": "2026-12-02T11:18:29.074211Z",
+      "video_id": "_SbsrHQgU4Y",
+      "original_title": "What Your Dog's Eyebrows Really Mean",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        13528097
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-02T20:00:00Z"
