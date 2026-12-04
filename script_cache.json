@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-02T11:18:29.074646Z",
+  "updated_at": "2026-12-04T06:08:02.011098Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -3953,6 +3953,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-02T20:00:00Z"
+    },
+    {
+      "topic": "Canine Glomerular Filtration Surge",
+      "title": "Why Your Dog Canine Glomerular Filtration Surge",
+      "hook_framework": "Problem & Solution",
+      "script": "Dogs process heavy meat meals because renal filters surge instantly. This rapid filtration clears protein waste without stressing kidney tissue. Does your dog love meat?",
+      "video_search_query": "dog eating food",
+      "category": "Renal Biology",
+      "subtopic": "Filtration Dynamics",
+      "unique_fact": "Canine kidneys increase their glomerular filtration rate by up to fifty percent shortly after consuming high-protein meals.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog eating food",
+      "id": "aq_1796364405_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-04T06:06:45.748420Z",
+      "used_at": "2026-12-04T06:08:02.010409Z",
+      "video_id": "xcOymgPpzeE",
+      "original_title": "The Fascinating Reason Dogs Digest Meat",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0,
+      "video_ids": [
+        8473408
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-04T20:00:00Z"
     }
   ]
 }
