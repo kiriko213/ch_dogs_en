@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-04T05:53:50.135523Z",
+  "generated_at": "2026-12-04T20:43:04.772850Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 142,
+    "total_videos_analyzed": 143,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,16 +13,16 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.82,
-      "ctr": 991.0,
-      "apv": 120.26999999999998,
+      "cgs": 87.87,
+      "ctr": 992.0,
+      "apv": 119.82,
       "avd": 20.0,
       "views": 992
     },
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.67,
+      "cgs": 84.66,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.85,
+      "cgs": 78.86,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.52,
+      "cgs": 78.51,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.25,
+      "cgs": 78.24,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -60,7 +60,7 @@
     {
       "topic": "Canine Salivary Amylase Absence",
       "category": "Dental",
-      "cgs": 43.28,
+      "cgs": 43.27,
       "ctr": 19.0,
       "apv": 33.1,
       "avd": 5.0,
@@ -76,18 +76,18 @@
       "views": 10
     },
     {
-      "topic": "Canine Levator Anguli Oculi Medialis",
-      "category": "Evolutionary Myology",
-      "cgs": 18.87,
+      "topic": "Canine Glomerular Filtration Surge",
+      "category": "Renal Biology",
+      "cgs": 10.08,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 137
+      "views": 2
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.32,
+      "cgs": 5.31,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.18,
+      "cgs": 3.17,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-04T05:53:50.135603Z"
+      "blacklisted_at": "2026-12-04T20:43:04.772919Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-04T05:53:50.135606Z"
+      "blacklisted_at": "2026-12-04T20:43:04.772924Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 152,
+    "total_subscribers_gained": 155,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_45.5"
+    "adjusted_by": "low_cgs_average_45.8"
   }
 }

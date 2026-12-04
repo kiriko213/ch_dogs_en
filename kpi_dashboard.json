@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T06:08:02.018304Z",
+  "generated_at": "2026-12-04T21:01:36.420487Z",
   "kpis": {
-    "uploads": 142,
-    "views": 70930,
-    "ctr_average": 498.23,
-    "apv_average": 70.64,
-    "subscribers_gained": 152,
-    "cgs_average": 63.51,
+    "uploads": 143,
+    "views": 70944,
+    "ctr_average": 499.48,
+    "apv_average": 70.38,
+    "subscribers_gained": 155,
+    "cgs_average": 63.5,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Allium Toxicosis Heinz Bodies",
       "Understanding Dog Crossed Extensor Balance Reflex",
-      "Why Your Dog Canine Social Self-Handicapping Play"
+      "Why Your Dog Canine Social Self-Handicapping Play",
+      "Why Your Dog Canine Bilious Vomiting Syndrome"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.33,
-    "failure_rate_percent": 20.67,
-    "retry_rate_percent": 16.76,
-    "upload_latency_seconds": 5.09,
-    "generation_latency_seconds": 70.87
+    "success_rate_percent": 79.44,
+    "failure_rate_percent": 20.56,
+    "retry_rate_percent": 16.67,
+    "upload_latency_seconds": 5.01,
+    "generation_latency_seconds": 98.76
   },
   "warnings": []
 }
