@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-05T09:55:07.528301Z",
+  "generated_at": "2026-12-05T14:18:25.386512Z",
   "kpis": {
-    "uploads": 144,
-    "views": 70984,
+    "uploads": 145,
+    "views": 70986,
     "ctr_average": 499.47,
     "apv_average": 70.38,
     "subscribers_gained": 155,
-    "cgs_average": 63.3,
+    "cgs_average": 62.93,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Social Self-Handicapping Play",
       "Why Your Dog Canine Bilious Vomiting Syndrome",
-      "Understanding Dog Canine Anticipatory Paw Lift Freeze"
+      "Understanding Dog Canine Anticipatory Paw Lift Freeze",
+      "Understanding Dog Canine Inguinal Belly Presentation"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.56,
-    "failure_rate_percent": 20.44,
-    "retry_rate_percent": 16.57,
-    "upload_latency_seconds": 6.75,
-    "generation_latency_seconds": 64.29
+    "success_rate_percent": 79.67,
+    "failure_rate_percent": 20.33,
+    "retry_rate_percent": 16.48,
+    "upload_latency_seconds": 4.91,
+    "generation_latency_seconds": 78.5
   },
   "warnings": []
 }

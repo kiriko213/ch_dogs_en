@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-05T09:55:07.522407Z",
+  "updated_at": "2026-12-05T14:18:25.376663Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4052,14 +4052,19 @@
       "development_stage": "Puppy",
       "search_query": "dog playing",
       "id": "aq_1796464436_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-05T14:17:01.671873Z",
+      "used_at": "2026-12-05T14:18:25.376081Z",
+      "video_id": "KoyOze5TZDM",
       "original_title": "The Fascinating Reason Dogs Nurse Fast",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        10894181
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-05T20:00:00Z"
     }
   ]
 }
