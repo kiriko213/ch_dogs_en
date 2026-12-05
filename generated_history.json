@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Endogenous Taurine Biosynthesis",
-    "topic": "Canine Endogenous Taurine Biosynthesis",
-    "script_content": "Your dog actually makes taurine internally from simple dietary proteins. Active liver enzymes protect their heart by synthesizing this nutrient. What does your dog eat?",
-    "video_ids": [
-      20243544
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-11-17T09:50:02.896542"
-  },
-  {
     "title": "Why Your Dog Canine Humidity Evaporative Failure",
     "topic": "Canine Humidity Evaporative Failure",
     "script_content": "High humidity prevents your dog from cooling down through panting. Moisture blocks evaporation, making cool shaded resting spots essential. Does your dog seek shade?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-05T14:18:25.376106"
+  },
+  {
+    "title": "Why Your Dog Canine Tendon Compliance Warm-Up",
+    "topic": "Canine Tendon Compliance Warm-Up",
+    "script_content": "Cold canine tendons remain stiff before engaging in fast sprints. A gentle walking warmup increases joint lubrication and flexibility. Do you warm up together?",
+    "video_ids": [
+      41108428
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-05T20:38:52.265541"
   }
 ]

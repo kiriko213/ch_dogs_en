@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-05T14:17:01.544604Z",
+  "generated_at": "2026-12-05T20:21:59.110328Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 145,
+    "total_videos_analyzed": 146,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.84,
+      "cgs": 87.83,
       "ctr": 992.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.91,
+      "cgs": 78.93,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Glomerular Filtration Surge",
-      "category": "Renal Biology",
-      "cgs": 33.44,
+      "topic": "Canine Rotary Gallop Double Suspension",
+      "category": "Locomotion",
+      "cgs": 10.38,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 25
+      "views": 28
     },
     {
       "topic": "Canine DEA 1.1 Blood Antigen System",
       "category": "Hematology",
-      "cgs": 9.75,
+      "cgs": 9.64,
       "ctr": null,
       "apv": null,
       "avd": null,
       "views": 0
     },
     {
-      "topic": "Canine Rotary Gallop Double Suspension",
-      "category": "Locomotion",
-      "cgs": 9.41,
+      "topic": "Canine Enterocyte Macromolecular Gut Closure",
+      "category": "Neonatal Biology",
+      "cgs": 9.5,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.3,
+      "cgs": 5.29,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.17,
+      "cgs": 3.16,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-05T14:17:01.544672Z"
+      "blacklisted_at": "2026-12-05T20:21:59.110369Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-05T14:17:01.544676Z"
+      "blacklisted_at": "2026-12-05T20:21:59.110372Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_17.5"
+    "adjusted_by": "low_cgs_average_9.8"
   }
 }
