@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-04T21:01:36.411416Z",
+  "updated_at": "2026-12-05T09:55:07.522407Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4009,6 +4009,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-05T20:00:00Z"
+    },
+    {
+      "topic": "Canine DEA 1.1 Blood Antigen System",
+      "title": "Understanding Dog Canine Dea 1.1 Blood Antigen System",
+      "hook_framework": "Warning",
+      "script": "Your dog has unique blood groups requiring careful matching. Universal donor dogs provide lifesaving help during sudden medical emergencies. Has your dog visited vets recently?",
+      "video_search_query": "dog owner",
+      "category": "Hematology",
+      "subtopic": "Transfusion Medicine",
+      "unique_fact": "Dogs lacking the DEA 1.1 red cell antigen serve as universal blood donors for canine transfusion medicine.",
+      "angle": "Health",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog owner",
+      "id": "aq_1796464436_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-05T09:53:56.135426Z",
+      "used_at": "2026-12-05T09:55:07.521705Z",
+      "video_id": "gsQsnjhhXbc",
+      "original_title": "Why You Should Check Your Dog's Blood",
+      "hook_score": 5.0,
+      "hook_title_score": 10,
+      "hook_opening_score": 0,
+      "video_ids": [
+        37214032
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-05T20:00:00Z"
+    },
+    {
+      "topic": "Canine Enterocyte Macromolecular Gut Closure",
+      "title": "Understanding Dog Canine Enterocyte Macromolecular Gut Closure",
+      "hook_framework": "Secret Meaning",
+      "script": "Newborn puppies absorb protective maternal antibodies within one single day. Their digestive walls quickly close, locking in natural immune defenses. How old was your puppy?",
+      "video_search_query": "dog playing",
+      "category": "Neonatal Biology",
+      "subtopic": "Immunology",
+      "unique_fact": "Intestinal enterocytes in neonatal puppies permit macromolecular absorption of maternal colostral immunoglobulins for only twenty-four hours before permanent cellular closure.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Puppy",
+      "search_query": "dog playing",
+      "id": "aq_1796464436_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "The Fascinating Reason Dogs Nurse Fast",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }

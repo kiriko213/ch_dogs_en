@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-04T20:43:04.772850Z",
+  "generated_at": "2026-12-05T09:44:37.653896Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 143,
+    "total_videos_analyzed": 144,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,16 +13,16 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.87,
+      "cgs": 87.84,
       "ctr": 992.0,
       "apv": 119.82,
       "avd": 20.0,
-      "views": 992
+      "views": 994
     },
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.66,
+      "cgs": 84.65,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.86,
+      "cgs": 78.88,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.51,
+      "cgs": 78.5,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.24,
+      "cgs": 78.23,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -57,15 +57,6 @@
     }
   ],
   "losing_topics": [
-    {
-      "topic": "Canine Salivary Amylase Absence",
-      "category": "Dental",
-      "cgs": 43.27,
-      "ctr": 19.0,
-      "apv": 33.1,
-      "avd": 5.0,
-      "views": 20
-    },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
@@ -78,16 +69,25 @@
     {
       "topic": "Canine Glomerular Filtration Surge",
       "category": "Renal Biology",
-      "cgs": 10.08,
+      "cgs": 34.42,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 2
+      "views": 24
+    },
+    {
+      "topic": "Canine Rotary Gallop Double Suspension",
+      "category": "Locomotion",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.31,
+      "cgs": 5.3,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-04T20:43:04.772919Z"
+      "blacklisted_at": "2026-12-05T09:44:37.653944Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-04T20:43:04.772924Z"
+      "blacklisted_at": "2026-12-05T09:44:37.653947Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_45.8"
+    "adjusted_by": "low_cgs_average_32.9"
   }
 }
