@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-05T20:38:52.271534Z",
+  "generated_at": "2026-12-06T09:47:08.603162Z",
   "kpis": {
-    "uploads": 146,
-    "views": 71025,
-    "ctr_average": 499.62,
+    "uploads": 147,
+    "views": 71168,
+    "ctr_average": 499.61,
     "apv_average": 70.36,
     "subscribers_gained": 155,
-    "cgs_average": 62.56,
+    "cgs_average": 62.41,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Understanding Dog Canine Anticipatory Paw Lift Freeze",
       "Understanding Dog Canine Inguinal Belly Presentation",
-      "Why Your Dog Canine Stifle Joint Biomechanics"
+      "Why Your Dog Canine Stifle Joint Biomechanics",
+      "Why Your Dog Predatory Motor Sequence Truncation"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.78,
-    "failure_rate_percent": 20.22,
-    "retry_rate_percent": 16.39,
-    "upload_latency_seconds": 5.08,
-    "generation_latency_seconds": 61.4
+    "success_rate_percent": 79.89,
+    "failure_rate_percent": 20.11,
+    "retry_rate_percent": 16.3,
+    "upload_latency_seconds": 5.12,
+    "generation_latency_seconds": 106.04
   },
   "warnings": []
 }

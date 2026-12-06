@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "video_id": "iIWSzykA8nU",
-      "title": "Understanding Dog Canine Anticipatory Paw Lift Freeze",
-      "ctr": 0.0,
-      "apv": 0.0,
-      "subscribers_gained": 0,
-      "performance_score": 0.0,
-      "recorded_at": "2026-10-26T07:46:25.907388Z"
-    },
-    {
       "video_id": "YgzyiKlOmM4",
       "title": "Understanding Dog Canine Inguinal Belly Presentation",
       "ctr": 0.0,
@@ -449,6 +440,15 @@
       "subscribers_gained": 0,
       "performance_score": 0.0,
       "recorded_at": "2026-12-05T20:38:52.269089Z"
+    },
+    {
+      "video_id": "7oJzi6dBEbM",
+      "title": "Understanding Dog Canine Thin Dental Enamel Vulnerability",
+      "ctr": 0.0,
+      "apv": 0.0,
+      "subscribers_gained": 0,
+      "performance_score": 0.0,
+      "recorded_at": "2026-12-06T09:47:08.599765Z"
     }
   ]
 }

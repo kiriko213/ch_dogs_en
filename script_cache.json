@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-05T20:38:52.265926Z",
+  "updated_at": "2026-12-06T09:47:08.595651Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4090,6 +4090,34 @@
       "hook_opening_score": 0,
       "video_ids": [
         41108428
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-06T20:00:00Z"
+    },
+    {
+      "topic": "Canine Thin Dental Enamel Vulnerability",
+      "title": "Understanding Dog Canine Thin Dental Enamel Vulnerability",
+      "hook_framework": "Problem & Solution",
+      "script": "Dog teeth possess surprisingly thin enamel. Hard chews can fracture their teeth, so flexible toys keep them safe. What does your dog chew most?",
+      "video_search_query": "dog chewing toy",
+      "category": "Dental Health",
+      "subtopic": "Oral Biology",
+      "unique_fact": "Canine dental enamel is only about 0.1 to 0.6 millimeters thick, making teeth prone to slab fractures when chewing hard objects.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog chewing toy",
+      "id": "aq_1796550317_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-06T09:45:17.040814Z",
+      "used_at": "2026-12-06T09:47:08.594982Z",
+      "video_id": "7oJzi6dBEbM",
+      "original_title": "Why You Should Check Your Dog's Teeth",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        5894725
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-06T20:00:00Z"
