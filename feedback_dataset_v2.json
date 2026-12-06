@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-06T09:25:38.969386Z",
+  "generated_at": "2026-12-06T14:20:55.464769Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 147,
+    "total_videos_analyzed": 148,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.94,
+      "cgs": 78.97,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.21,
+      "cgs": 78.2,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Rotary Gallop Double Suspension",
-      "category": "Locomotion",
-      "cgs": 13.68,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 118
-    },
-    {
       "topic": "Canine DEA 1.1 Blood Antigen System",
       "category": "Hematology",
-      "cgs": 10.41,
+      "cgs": 10.4,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 26
+      "views": 28
     },
     {
       "topic": "Canine Tendon Compliance Warm-Up",
       "category": "Musculoskeletal",
-      "cgs": 10.0,
+      "cgs": 9.9,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
+      "topic": "Canine Thin Dental Enamel Vulnerability",
+      "category": "Dental Health",
+      "cgs": 9.5,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.29,
+      "cgs": 5.28,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-06T09:25:38.969458Z"
+      "blacklisted_at": "2026-12-06T14:20:55.464822Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-06T09:25:38.969461Z"
+      "blacklisted_at": "2026-12-06T14:20:55.464824Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_19.6"
+    "adjusted_by": "low_cgs_average_18.4"
   }
 }
