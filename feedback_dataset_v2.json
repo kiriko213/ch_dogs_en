@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-06T14:20:55.464769Z",
+  "generated_at": "2026-12-06T20:23:30.974539Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 148,
+    "total_videos_analyzed": 149,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,8 +13,8 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.81,
-      "ctr": 992.0,
+      "cgs": 87.8,
+      "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
       "views": 994
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.62,
+      "cgs": 84.61,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.97,
+      "cgs": 78.99,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.5,
+      "cgs": 78.62,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -58,31 +58,31 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine DEA 1.1 Blood Antigen System",
-      "category": "Hematology",
-      "cgs": 10.4,
+      "topic": "Canine Rotary Gallop Double Suspension",
+      "category": "Locomotion",
+      "cgs": 18.36,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 28
+      "views": 123
+    },
+    {
+      "topic": "Canine DEA 1.1 Blood Antigen System",
+      "category": "Hematology",
+      "cgs": 10.41,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 31
     },
     {
       "topic": "Canine Tendon Compliance Warm-Up",
       "category": "Musculoskeletal",
-      "cgs": 9.9,
+      "cgs": 10.23,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
-    },
-    {
-      "topic": "Canine Thin Dental Enamel Vulnerability",
-      "category": "Dental Health",
-      "cgs": 9.5,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
+      "views": 11
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-06T14:20:55.464822Z"
+      "blacklisted_at": "2026-12-06T20:23:30.974611Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-06T14:20:55.464824Z"
+      "blacklisted_at": "2026-12-06T20:23:30.974616Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_18.4"
+    "adjusted_by": "low_cgs_average_26.4"
   }
 }
