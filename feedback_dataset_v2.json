@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-08T12:19:48.921046Z",
+  "generated_at": "2026-12-08T16:37:34.130579Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 150,
+    "total_videos_analyzed": 151,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.75,
+      "cgs": 87.74,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.91,
+      "cgs": 78.94,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.17,
+      "cgs": 78.16,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,18 +58,9 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Thin Dental Enamel Vulnerability",
-      "category": "Dental Health",
-      "cgs": 37.5,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 9
-    },
-    {
       "topic": "Canine Interspecific Yawn Contagion",
       "category": "Social Cognition",
-      "cgs": 34.01,
+      "cgs": 33.95,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,11 +69,20 @@
     {
       "topic": "Canine Tendon Compliance Warm-Up",
       "category": "Musculoskeletal",
-      "cgs": 32.33,
+      "cgs": 32.28,
       "ctr": null,
       "apv": null,
       "avd": null,
       "views": 124
+    },
+    {
+      "topic": "Canine Amy2B Starch Gene Duplication",
+      "category": "Genetics",
+      "cgs": 10.25,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.15,
+      "cgs": 3.14,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-08T12:19:48.921115Z"
+      "blacklisted_at": "2026-12-08T16:37:34.130661Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-08T12:19:48.921120Z"
+      "blacklisted_at": "2026-12-08T16:37:34.130666Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_40.4"
+    "adjusted_by": "low_cgs_average_31.4"
   }
 }

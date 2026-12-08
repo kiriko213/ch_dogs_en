@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T13:20:18.654432Z",
+  "generated_at": "2026-12-08T16:39:20.849781Z",
   "kpis": {
-    "uploads": 150,
-    "views": 72353,
-    "ctr_average": 487.45,
+    "uploads": 151,
+    "views": 72354,
+    "ctr_average": 487.44,
     "apv_average": 70.26,
     "subscribers_gained": 156,
-    "cgs_average": 63.15,
+    "cgs_average": 62.82,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Hypothermic Snow Ingestion",
       "Why Your Dog Canine Macadamia Toxicosis Mechanism",
-      "Understanding Dog Canine Late Pleistocene Wolf Divergence"
+      "Understanding Dog Canine Late Pleistocene Wolf Divergence",
+      "Why Your Dog Canine Calcitonin Bone Protection"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.79,
-    "failure_rate_percent": 20.21,
-    "retry_rate_percent": 16.49,
-    "upload_latency_seconds": 10.06,
-    "generation_latency_seconds": 103.36
+    "success_rate_percent": 79.89,
+    "failure_rate_percent": 20.11,
+    "retry_rate_percent": 16.4,
+    "upload_latency_seconds": 4.57,
+    "generation_latency_seconds": 101.66
   },
   "warnings": []
 }
