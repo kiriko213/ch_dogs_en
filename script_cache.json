@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-06T20:43:42.645732Z",
+  "updated_at": "2026-12-08T13:20:18.644906Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4177,6 +4177,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-07T20:00:00Z"
+    },
+    {
+      "topic": "Canine Amy2B Starch Gene Duplication",
+      "title": "Why Your Dog Canine Amy2B Starch Gene Duplication",
+      "hook_framework": "Myth vs Fact",
+      "script": "Dogs actually evolved special genes to digest wholesome carbohydrates. Their bodies produce extra enzymes converting grains into clean energy. Does your dog love rice?",
+      "video_search_query": "happy dog",
+      "category": "Genetics",
+      "subtopic": "Evolution",
+      "unique_fact": "Dogs carry up to thirty copies of the AMY2B gene allowing efficient starch digestion unlike wolves",
+      "angle": "Evolutionary Biology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog",
+      "id": "aq_1796735905_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-08T13:18:25.044040Z",
+      "used_at": "2026-12-08T13:20:18.644066Z",
+      "video_id": "Laab2l0g098",
+      "original_title": "The Fascinating Reason Dogs Eat Starch",
+      "hook_score": 15.0,
+      "hook_title_score": 30,
+      "hook_opening_score": 0,
+      "video_ids": [
+        34889944
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-08T20:00:00Z"
+    },
+    {
+      "topic": "Canine Aerobic Stroke Volume",
+      "title": "Understanding Dog Canine Aerobic Stroke Volume",
+      "hook_framework": "Curiosity Gap",
+      "script": "A running dog pumps quadruple their normal blood volume. Their powerful heart delivers tremendous oxygen to working muscles within seconds. Does your dog run daily?",
+      "video_search_query": "dog playing",
+      "category": "Physiology",
+      "subtopic": "Cardiovascular",
+      "unique_fact": "A canine heart can pump four times its resting stroke volume during maximum running exertion",
+      "angle": "Exercise Physiology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog playing",
+      "id": "aq_1796735905_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "What Your Dog's Sprint Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }
