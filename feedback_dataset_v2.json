@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-08T16:37:34.130579Z",
+  "generated_at": "2026-12-09T13:33:54.525214Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 151,
+    "total_videos_analyzed": 152,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.74,
+      "cgs": 87.72,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.58,
+      "cgs": 84.56,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.94,
+      "cgs": 78.93,
       "ctr": 508.0,
       "apv": 72.27,
       "avd": 12.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.61,
+      "cgs": 78.6,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.16,
+      "cgs": 78.15,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,36 +58,36 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Interspecific Yawn Contagion",
-      "category": "Social Cognition",
-      "cgs": 33.95,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 79
+      "topic": "Canine Paw Pad Thermoregulation",
+      "category": "Physiology",
+      "cgs": 42.3,
+      "ctr": 10.0,
+      "apv": 44.51,
+      "avd": 7.0,
+      "views": 10
     },
     {
-      "topic": "Canine Tendon Compliance Warm-Up",
-      "category": "Musculoskeletal",
-      "cgs": 32.28,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 124
+      "topic": "Canine Thin Dental Enamel Vulnerability",
+      "category": "Dental Health",
+      "cgs": 37.77,
+      "ctr": 7.0,
+      "apv": 28.000000000000004,
+      "avd": 4.0,
+      "views": 11
     },
     {
       "topic": "Canine Amy2B Starch Gene Duplication",
       "category": "Genetics",
-      "cgs": 10.25,
+      "cgs": 34.67,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 205
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.26,
+      "cgs": 5.25,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-08T16:37:34.130661Z"
+      "blacklisted_at": "2026-12-09T13:33:54.525282Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-08T16:37:34.130666Z"
+      "blacklisted_at": "2026-12-09T13:33:54.525285Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_31.4"
+    "adjusted_by": "low_cgs_average_42.4"
   }
 }

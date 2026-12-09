@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-08T16:39:20.832626Z",
+  "updated_at": "2026-12-09T13:47:45.080406Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4233,6 +4233,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-08T20:00:00Z"
+    },
+    {
+      "topic": "Canine Vestigial Clavicle",
+      "title": "Why Your Dog Canine Vestigial Clavicle",
+      "hook_framework": "Curiosity Gap",
+      "script": "Your dog has a hidden skeletal secret for blazing speed. Missing collarbones lets their shoulders float freely, extending every stride. Is your dog fast?",
+      "video_search_query": "dog running fast",
+      "category": "Comparative Anatomy",
+      "subtopic": "Skeletal Biomechanics",
+      "unique_fact": "Dogs lack a functional collarbone, allowing their shoulder blades to slide freely along the ribcage for an extended running stride.",
+      "angle": "Biomechanics",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog running fast",
+      "id": "aq_1796823961_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-09T13:46:01.210061Z",
+      "used_at": "2026-12-09T13:47:45.079645Z",
+      "video_id": "RGQ4443J25c",
+      "original_title": "The Fascinating Reason Dogs Run Fast",
+      "hook_score": 20.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 20,
+      "video_ids": [
+        39226560
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-09T20:00:00Z"
+    },
+    {
+      "topic": "Canine Skin Turgor Hydration",
+      "title": "Why Your Dog Canine Skin Turgor Hydration",
+      "hook_framework": "Problem & Solution",
+      "script": "Checking your dog scruff reveals hydration. Elastic skin snaps back instantly, while slow settling shows your companion needs fresh water. Does your dog drink enough?",
+      "video_search_query": "dog drinking water",
+      "category": "Hydration",
+      "subtopic": "Vital Signs",
+      "unique_fact": "The skin turgor test assesses interstitial fluid volume by measuring the recoil speed of the dorsal neck fold.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog drinking water",
+      "id": "aq_1796823961_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "What Your Dog's Loose Skin Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }
