@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-09T18:57:13.279519Z",
+  "generated_at": "2026-12-10T20:58:28.961550Z",
   "kpis": {
-    "uploads": 153,
-    "views": 72737,
-    "ctr_average": 479.21,
-    "apv_average": 69.8,
-    "subscribers_gained": 156,
-    "cgs_average": 62.84,
+    "uploads": 154,
+    "views": 74105,
+    "ctr_average": 478.22,
+    "apv_average": 69.95,
+    "subscribers_gained": 157,
+    "cgs_average": 63.45,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Calcitonin Bone Protection",
       "Understanding Dog Canine Endothelial Chorioallantoic Placentation",
-      "Why Your Dog Canine Esophageal Striated Musculature"
+      "Why Your Dog Canine Esophageal Striated Musculature",
+      "Why Your Dog Canine Respiratory Sinus Arrhythmia"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.69,
-    "failure_rate_percent": 20.31,
-    "retry_rate_percent": 16.67,
-    "upload_latency_seconds": 4.77,
-    "generation_latency_seconds": 126.71
+    "success_rate_percent": 79.79,
+    "failure_rate_percent": 20.21,
+    "retry_rate_percent": 16.58,
+    "upload_latency_seconds": 5.26,
+    "generation_latency_seconds": 102.52
   },
   "warnings": []
 }

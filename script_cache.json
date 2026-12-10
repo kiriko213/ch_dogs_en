@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-09T18:57:13.261428Z",
+  "updated_at": "2026-12-10T20:58:28.954314Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4289,6 +4289,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-09T20:00:00Z"
+    },
+    {
+      "topic": "Canine Linoleic Acid Conversion to Arachidonic Acid",
+      "title": "Understanding Dog Canine Linoleic Acid Conversion To Arachidonic Acid",
+      "hook_framework": "Myth vs Fact",
+      "script": "Your dog actually converts plant oils into essential cellular fats. Special liver enzymes transform simple linoleic acid to sustain health. What does yours eat?",
+      "video_search_query": "happy dog kitchen",
+      "category": "Biochemistry",
+      "subtopic": "Lipid Metabolism",
+      "unique_fact": "Dogs express delta-6 desaturase to synthesize arachidonic acid from linoleic acid, unlike feline carnivores",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog kitchen",
+      "id": "aq_1796936200_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-10T20:56:40.835689Z",
+      "used_at": "2026-12-10T20:58:28.953623Z",
+      "video_id": "ROsEnFbhDIs",
+      "original_title": "The Fascinating Reason Dogs Make Fats",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        32326624
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-11T20:00:00Z"
     }
   ]
 }
