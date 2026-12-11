@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Hyponatremia Water Intoxication",
-    "topic": "Canine Hyponatremia Water Intoxication",
-    "script_content": "When your dog swims, taking calm breaks prevents water overconsumption. This pause keeps their sodium levels perfectly balanced. Does your dog love swimming?",
-    "video_ids": [
-      6664402
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-11-28T14:09:39.940557"
-  },
-  {
     "title": "Understanding Dog Canine Paroxysmal Respiration",
     "topic": "Canine Paroxysmal Respiration",
     "script_content": "When your dog snorts inward suddenly, they are experiencing reverse sneezing. Gently stroking their throat resets the soft palate quickly. Has your dog done this?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-11T17:22:56.067201"
+  },
+  {
+    "title": "Understanding Dog Canine Photoperiod Coat Shedding",
+    "topic": "Canine Photoperiod Coat Shedding",
+    "script_content": "When your dog sheds constantly, artificial lighting confuses their follicles. Natural sunlight solves this by resetting their seasonal coat cycle. Does your dog shed often?",
+    "video_ids": [
+      11622181
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-11T21:57:32.556963"
   }
 ]

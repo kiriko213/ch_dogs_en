@@ -1,36 +1,36 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-11T17:05:20.534978Z",
+  "generated_at": "2026-12-11T21:55:07.328150Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.66,
+      "score": 66.64,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.65,
+      "score": 63.64,
       "views": 1001
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.36,
+      "score": 59.47,
       "views": 682
     },
     {
       "topic": "Crossed Extensor Balance Reflex",
       "category": "Neurology",
-      "score": 58.14,
+      "score": 58.13,
       "views": 1013
     },
     {
-      "topic": "Canine Late Pleistocene Wolf Divergence",
-      "category": "Genetics",
-      "score": 58.11,
-      "views": 1011
+      "topic": "Canine Physiological Sighing",
+      "category": "Respiration",
+      "score": 58.12,
+      "views": 953
     }
   ],
   "underperforming_topics": [
@@ -49,13 +49,13 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.91,
+      "score": 0.9,
       "views": 2
     },
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.51,
+      "score": 0.5,
       "views": 1
     },
     {

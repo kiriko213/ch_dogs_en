@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-11T17:05:21.629540Z",
+  "generated_at": "2026-12-11T21:55:09.032752Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 155,
+    "total_videos_analyzed": 156,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.85,
+      "cgs": 78.87,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -67,27 +67,27 @@
       "views": 10
     },
     {
-      "topic": "Canine Skin Turgor Hydration",
-      "category": "Hydration",
-      "cgs": 37.27,
+      "topic": "Canine Muscle Carnosine Acid Buffering",
+      "category": "Muscle Physiology",
+      "cgs": 40.11,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 538
+      "views": 53
     },
     {
       "topic": "Canine Linoleic Acid Conversion to Arachidonic Acid",
       "category": "Biochemistry",
-      "cgs": 9.5,
+      "cgs": 20.49,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 68
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.23,
+      "cgs": 5.22,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.13,
+      "cgs": 3.12,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-11T17:05:21.629609Z"
+      "blacklisted_at": "2026-12-11T21:55:09.032867Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-11T17:05:21.629614Z"
+      "blacklisted_at": "2026-12-11T21:55:09.032871Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 157,
+    "total_subscribers_gained": 159,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_34.0"
+    "adjusted_by": "low_cgs_average_41.4"
   }
 }
