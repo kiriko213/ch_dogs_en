@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-10T20:58:28.954314Z",
+  "updated_at": "2026-12-11T17:22:56.067715Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4317,6 +4317,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-11T20:00:00Z"
+    },
+    {
+      "topic": "Canine Muscle Carnosine Acid Buffering",
+      "title": "Why Your Dog Canine Muscle Carnosine Acid Buffering",
+      "hook_framework": "Curiosity Gap",
+      "script": "Your dog can sprint repeatedly without feeling painful muscle fatigue. Natural muscle compounds buffer lactic acid instantly during sudden bursts. Does your dog love sprinting?",
+      "video_search_query": "dog running fast",
+      "category": "Muscle Physiology",
+      "subtopic": "Biochemistry",
+      "unique_fact": "High intramuscular carnosine concentrations allow canines to buffer lactic hydrogen ions rapidly during repeated anaerobic sprints.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog running fast",
+      "id": "aq_1797009685_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-11T17:21:25.876909Z",
+      "used_at": "2026-12-11T17:22:56.067177Z",
+      "video_id": "U9Sij1p9fpM",
+      "original_title": "The Fascinating Reason Dogs Sprint",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        29243901
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-11T20:00:00Z"
+    },
+    {
+      "topic": "Canine Photoperiod Coat Shedding",
+      "title": "Understanding Dog Canine Photoperiod Coat Shedding",
+      "hook_framework": "Problem & Solution",
+      "script": "When your dog sheds constantly, artificial lighting confuses their follicles. Natural sunlight solves this by resetting their seasonal coat cycle. Does your dog shed often?",
+      "video_search_query": "happy dog outside",
+      "category": "Chronobiology",
+      "subtopic": "Follicular Cycling",
+      "unique_fact": "Canine fur shedding is driven primarily by changes in daylight exposure rather than room temperature.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog outside",
+      "id": "aq_1797009685_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "The Fascinating Reason Dogs Shed Fur",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }

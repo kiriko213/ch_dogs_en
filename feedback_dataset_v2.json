@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-10T20:48:37.713908Z",
+  "generated_at": "2026-12-11T17:05:21.629540Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 154,
+    "total_videos_analyzed": 155,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.69,
+      "cgs": 87.66,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.54,
+      "cgs": 84.53,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.86,
+      "cgs": 78.85,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.13,
+      "cgs": 78.11,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -57,15 +57,6 @@
     }
   ],
   "losing_topics": [
-    {
-      "topic": "Canine Salivary Amylase Absence",
-      "category": "Dental",
-      "cgs": 43.25,
-      "ctr": 20.0,
-      "apv": 33.1,
-      "avd": 5.0,
-      "views": 21
-    },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
@@ -78,11 +69,20 @@
     {
       "topic": "Canine Skin Turgor Hydration",
       "category": "Hydration",
-      "cgs": 35.45,
+      "cgs": 37.27,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 375
+      "views": 538
+    },
+    {
+      "topic": "Canine Linoleic Acid Conversion to Arachidonic Acid",
+      "category": "Biochemistry",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-10T20:48:37.713977Z"
+      "blacklisted_at": "2026-12-11T17:05:21.629609Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-10T20:48:37.713981Z"
+      "blacklisted_at": "2026-12-11T17:05:21.629614Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_49.4"
+    "adjusted_by": "low_cgs_average_34.0"
   }
 }
