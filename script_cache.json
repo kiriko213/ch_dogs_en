@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-12T06:02:25.444965Z",
+  "updated_at": "2026-12-12T16:03:58.668253Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4416,14 +4416,19 @@
       "development_stage": "Adult",
       "search_query": "dog resting",
       "id": "aq_1797055227_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-12T16:02:12.797288Z",
+      "used_at": "2026-12-12T16:03:58.667453Z",
+      "video_id": "xao9wQ-dOUo",
       "original_title": "What Your Dog's Pant Really Means",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        8434015
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-12T20:00:00Z"
     }
   ]
 }

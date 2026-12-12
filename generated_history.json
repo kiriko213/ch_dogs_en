@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Flea Saliva Hypersensitivity",
-    "topic": "Canine Flea Saliva Hypersensitivity",
-    "script_content": "Your dog actually reacts to flea saliva rather than bug bites. One bite triggers intense itching across their entire coat. Does your dog scratch often?",
-    "video_ids": [
-      36609977
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-11-29T14:12:27.124189"
-  },
-  {
     "title": "Understanding Dog Canine Coronary Collateral Circulation",
     "topic": "Canine Coronary Collateral Circulation",
     "script_content": "Your dog possesses natural heart protection. Dense collateral vessels create alternative bypass routes, keeping heart tissue fully oxygenated. Does your dog walk daily?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-12T06:02:25.444154"
+  },
+  {
+    "title": "Understanding Dog Canine Lingual Venous Engorgement",
+    "topic": "Canine Lingual Venous Engorgement",
+    "script_content": "When your dog pants heavily, their tongue expands deliberately. Swelling blood vessels release trapped internal heat into cooler air. Does your dog pant after play?",
+    "video_ids": [
+      8434015
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-12T16:03:58.667480"
   }
 ]
