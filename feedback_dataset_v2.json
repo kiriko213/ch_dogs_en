@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-12T16:02:12.624475Z",
+  "generated_at": "2026-12-12T20:41:19.372803Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 158,
+    "total_videos_analyzed": 159,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.84,
+      "cgs": 78.87,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Paw Pad Thermoregulation",
-      "category": "Physiology",
-      "cgs": 42.3,
-      "ctr": 10.0,
-      "apv": 44.51,
-      "avd": 7.0,
-      "views": 10
+      "topic": "Canine Lingual Venous Engorgement",
+      "category": "Cardiovascular",
+      "cgs": 38.48,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 12
     },
     {
       "topic": "Canine Photoperiod Coat Shedding",
       "category": "Chronobiology",
-      "cgs": 9.8,
+      "cgs": 28.8,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 32
     },
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 9.5,
+      "cgs": 9.4,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.22,
+      "cgs": 5.21,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-12T16:02:12.624552Z"
+      "blacklisted_at": "2026-12-12T20:41:19.372864Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-12T16:02:12.624556Z"
+      "blacklisted_at": "2026-12-12T20:41:19.372868Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 159,
+    "total_subscribers_gained": 160,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_23.2"
+    "adjusted_by": "low_cgs_average_25.6"
   }
 }
