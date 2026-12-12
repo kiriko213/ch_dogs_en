@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Paroxysmal Respiration",
-    "topic": "Canine Paroxysmal Respiration",
-    "script_content": "When your dog snorts inward suddenly, they are experiencing reverse sneezing. Gently stroking their throat resets the soft palate quickly. Has your dog done this?",
-    "video_ids": [
-      34931516
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-11-29T09:47:36.638119"
-  },
-  {
     "title": "Understanding Dog Canine Flea Saliva Hypersensitivity",
     "topic": "Canine Flea Saliva Hypersensitivity",
     "script_content": "Your dog actually reacts to flea saliva rather than bug bites. One bite triggers intense itching across their entire coat. Does your dog scratch often?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-11T21:57:32.556963"
+  },
+  {
+    "title": "Understanding Dog Canine Oscillatory Water Shedding",
+    "topic": "Canine Oscillatory Water Shedding",
+    "script_content": "Your dog actually shakes loose skin with tuned speed. This whipping motion sheds seventy percent of water instantly. Does your dog shake like this?",
+    "video_ids": [
+      10622029
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-12T06:02:25.444154"
   }
 ]

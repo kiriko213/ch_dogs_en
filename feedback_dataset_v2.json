@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-11T21:55:09.032752Z",
+  "generated_at": "2026-12-12T05:47:03.751456Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 156,
+    "total_videos_analyzed": 157,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.66,
+      "cgs": 87.65,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.53,
+      "cgs": 84.52,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.87,
+      "cgs": 78.86,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -67,22 +67,22 @@
       "views": 10
     },
     {
-      "topic": "Canine Muscle Carnosine Acid Buffering",
-      "category": "Muscle Physiology",
-      "cgs": 40.11,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 53
-    },
-    {
       "topic": "Canine Linoleic Acid Conversion to Arachidonic Acid",
       "category": "Biochemistry",
-      "cgs": 20.49,
+      "cgs": 34.15,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 68
+      "views": 423
+    },
+    {
+      "topic": "Canine Photoperiod Coat Shedding",
+      "category": "Chronobiology",
+      "cgs": 10.0,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-11T21:55:09.032867Z"
+      "blacklisted_at": "2026-12-12T05:47:03.751546Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-11T21:55:09.032871Z"
+      "blacklisted_at": "2026-12-12T05:47:03.751549Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_41.4"
+    "adjusted_by": "low_cgs_average_30.3"
   }
 }

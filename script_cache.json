@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-11T21:57:32.557510Z",
+  "updated_at": "2026-12-12T06:02:25.444965Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4373,6 +4373,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-12T20:00:00Z"
+    },
+    {
+      "topic": "Canine Oscillatory Water Shedding",
+      "title": "Understanding Dog Canine Oscillatory Water Shedding",
+      "hook_framework": "Myth vs Fact",
+      "script": "Your dog actually shakes loose skin with tuned speed. This whipping motion sheds seventy percent of water instantly. Does your dog shake like this?",
+      "video_search_query": "happy dog",
+      "category": "Kinematics",
+      "subtopic": "Water Shedding Mechanics",
+      "unique_fact": "A wet dog oscillates its loose skin at precise harmonic frequencies to produce acceleration up to seventy times gravity, removing most water in fractions of a second.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog",
+      "id": "aq_1797055227_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-12T06:00:27.606071Z",
+      "used_at": "2026-12-12T06:02:25.444133Z",
+      "video_id": "TubOMAK_aIo",
+      "original_title": "The Fascinating Reason Dogs Shake",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        10622029
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-12T20:00:00Z"
+    },
+    {
+      "topic": "Canine Lingual Venous Engorgement",
+      "title": "Understanding Dog Canine Lingual Venous Engorgement",
+      "hook_framework": "Secret Meaning",
+      "script": "When your dog pants heavily, their tongue expands deliberately. Swelling blood vessels release trapped internal heat into cooler air. Does your dog pant after play?",
+      "video_search_query": "dog resting",
+      "category": "Cardiovascular",
+      "subtopic": "Thermoregulatory Vasodilation",
+      "unique_fact": "Dogs expand blood volume inside their tongue veins fivefold during heavy panting to dissipate metabolic heat via evaporative cooling.",
+      "angle": "Physiology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog resting",
+      "id": "aq_1797055227_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "What Your Dog's Pant Really Means",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }

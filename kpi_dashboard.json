@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-11T21:57:32.585577Z",
+  "generated_at": "2026-12-12T06:02:25.454629Z",
   "kpis": {
-    "uploads": 156,
-    "views": 74526,
-    "ctr_average": 479.64,
+    "uploads": 157,
+    "views": 75051,
+    "ctr_average": 479.6,
     "apv_average": 72.29,
     "subscribers_gained": 159,
-    "cgs_average": 63.42,
+    "cgs_average": 63.2,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Respiratory Sinus Arrhythmia",
       "Why Your Dog Canine Flicker Fusion Rate",
-      "Understanding Dog Canine Prey Shake Motor Pattern"
+      "Understanding Dog Canine Prey Shake Motor Pattern",
+      "Understanding Dog Canine Igf1 Allelic Size Variation"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.0,
-    "failure_rate_percent": 20.0,
-    "retry_rate_percent": 16.41,
-    "upload_latency_seconds": 5.0,
-    "generation_latency_seconds": 138.03
+    "success_rate_percent": 80.1,
+    "failure_rate_percent": 19.9,
+    "retry_rate_percent": 16.33,
+    "upload_latency_seconds": 5.93,
+    "generation_latency_seconds": 111.61
   },
   "warnings": []
 }
