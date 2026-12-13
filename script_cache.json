@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-12T21:03:54.310734Z",
+  "updated_at": "2026-12-13T04:20:01.871176Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4472,14 +4472,19 @@
       "development_stage": "Adult",
       "search_query": "happy dog hugging",
       "id": "aq_1797109350_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-13T04:18:41.757444Z",
+      "used_at": "2026-12-13T04:20:01.870531Z",
+      "video_id": "ruqjsKCGPyE",
       "original_title": "The Fascinating Reason Dogs Love You",
       "hook_score": 5.0,
       "hook_title_score": 10,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        32309993
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-13T20:00:00Z"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-12T21:03:54.318806Z",
+  "generated_at": "2026-12-13T04:20:01.886897Z",
   "kpis": {
-    "uploads": 159,
-    "views": 75711,
+    "uploads": 160,
+    "views": 76419,
     "ctr_average": 482.13,
     "apv_average": 72.22,
     "subscribers_gained": 160,
-    "cgs_average": 62.96,
+    "cgs_average": 62.78,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Understanding Dog Canine Igf1 Allelic Size Variation",
       "Understanding Dog Canine Tug Play Impulse Control",
-      "Why Your Dog Canine Conditioned Taste Aversion"
+      "Why Your Dog Canine Conditioned Taste Aversion",
+      "Why Your Dog Canine Ligamentum Nuchae Elasticity"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 79.9,
-    "failure_rate_percent": 20.1,
-    "retry_rate_percent": 16.58,
-    "upload_latency_seconds": 10.1,
-    "generation_latency_seconds": 73.59
+    "success_rate_percent": 80.0,
+    "failure_rate_percent": 20.0,
+    "retry_rate_percent": 16.5,
+    "upload_latency_seconds": 5.44,
+    "generation_latency_seconds": 74.47
   },
   "warnings": []
 }
