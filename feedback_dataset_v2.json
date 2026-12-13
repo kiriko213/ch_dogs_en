@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-13T14:59:02.492545Z",
+  "generated_at": "2026-12-13T19:52:56.149745Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 161,
+    "total_videos_analyzed": 162,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -31,11 +31,11 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.84,
+      "cgs": 78.88,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
-      "views": 509
+      "views": 510
     },
     {
       "topic": "Theobromine Hepatic Clearance",
@@ -60,7 +60,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 9.79,
+      "cgs": 9.7,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -69,7 +69,7 @@
     {
       "topic": "Canine GTF2I Gene Hypersociability",
       "category": "Genetics",
-      "cgs": 9.75,
+      "cgs": 9.65,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,7 +78,7 @@
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 9.22,
+      "cgs": 9.13,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-13T14:59:02.492594Z"
+      "blacklisted_at": "2026-12-13T19:52:56.149784Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-13T14:59:02.492596Z"
+      "blacklisted_at": "2026-12-13T19:52:56.149786Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_23.2"
+    "adjusted_by": "low_cgs_average_9.8"
   }
 }

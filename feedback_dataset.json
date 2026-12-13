@@ -1,23 +1,23 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-13T14:59:01.241599Z",
+  "generated_at": "2026-12-13T19:52:54.591903Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.49,
+      "score": 66.47,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.57,
+      "score": 63.56,
       "views": 1001
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.46,
+      "score": 59.6,
       "views": 682
     },
     {
@@ -29,7 +29,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "score": 57.99,
+      "score": 57.98,
       "views": 1011
     }
   ],
@@ -37,7 +37,7 @@
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.17,
+      "score": 1.18,
       "views": 21
     },
     {
@@ -61,7 +61,7 @@
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
-      "score": 0.43,
+      "score": 0.44,
       "views": 10
     }
   ]

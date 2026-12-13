@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "video_id": "guMp-8UjlAU",
-      "title": "Why Your Dog Canine Conditioned Taste Aversion",
-      "ctr": 0.0,
-      "apv": 0.0,
-      "subscribers_gained": 0,
-      "performance_score": 0.0,
-      "recorded_at": "2026-11-08T17:56:04.291815Z"
-    },
-    {
       "video_id": "LsminBELMxw",
       "title": "Why Your Dog Canine Ligamentum Nuchae Elasticity",
       "ctr": 0.0,
@@ -449,6 +440,15 @@
       "subscribers_gained": 0,
       "performance_score": 0.0,
       "recorded_at": "2026-12-13T15:12:49.984498Z"
+    },
+    {
+      "video_id": "yaFcvIgBi8k",
+      "title": "Why Your Dog Canine Passive Lymphatic Clearance",
+      "ctr": 0.0,
+      "apv": 0.0,
+      "subscribers_gained": 0,
+      "performance_score": 0.0,
+      "recorded_at": "2026-12-13T19:53:58.389223Z"
     }
   ]
 }
