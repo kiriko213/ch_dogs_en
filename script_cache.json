@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-13T04:20:01.871176Z",
+  "updated_at": "2026-12-13T15:12:49.980780Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4485,6 +4485,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-13T20:00:00Z"
+    },
+    {
+      "topic": "Canine Neophilic Object Investigation",
+      "title": "Why Your Dog Canine Neophilic Object Investigation",
+      "hook_framework": "Problem & Solution",
+      "script": "Dogs often chew strange items to solve mental understimulation. Providing novel textures channels this innate curiosity into safe play. What toy does your dog love?",
+      "video_search_query": "dog playing",
+      "category": "Cognition",
+      "subtopic": "Behavior",
+      "unique_fact": "Canine neophilia drives tactile mouth exploration of novel densities to evaluate resource utility and environmental safety.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog playing",
+      "id": "aq_1797174700_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-13T15:11:40.639908Z",
+      "used_at": "2026-12-13T15:12:49.980154Z",
+      "video_id": "KTOMdF_DYKA",
+      "original_title": "What Your Dog's Chewing Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0,
+      "video_ids": [
+        35390211
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-13T20:00:00Z"
+    },
+    {
+      "topic": "Canine Passive Lymphatic Clearance",
+      "title": "Why Your Dog Canine Passive Lymphatic Clearance",
+      "hook_framework": "Warning",
+      "script": "Your dog cannot flush cellular waste without exercise. Canine bodies lack a lymph pump, needing muscle movement to circulate fluid. Does your dog walk daily?",
+      "video_search_query": "dog walking park",
+      "category": "Immunology",
+      "subtopic": "Circulation",
+      "unique_fact": "Canines possess no intrinsic pump for lymph propulsion, relying entirely upon skeletal muscle contractions during locomotion to clear cellular waste.",
+      "angle": "Health",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog walking park",
+      "id": "aq_1797174700_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Walk With Your Dog",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }
