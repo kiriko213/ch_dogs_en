@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-13T19:53:58.403262Z",
+  "generated_at": "2026-12-14T03:56:48.251331Z",
   "kpis": {
-    "uploads": 162,
-    "views": 76823,
-    "ctr_average": 482.1,
-    "apv_average": 72.22,
+    "uploads": 163,
+    "views": 78443,
+    "ctr_average": 482.78,
+    "apv_average": 71.88,
     "subscribers_gained": 160,
-    "cgs_average": 62.18,
+    "cgs_average": 62.8,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Ligamentum Nuchae Elasticity",
       "Understanding Dog Canine Baroreceptor Reflex",
-      "Why Your Dog Canine Geomagnetic Field Alignment"
+      "Why Your Dog Canine Geomagnetic Field Alignment",
+      "Why Your Dog Canine Capillary Refill Time"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.2,
-    "failure_rate_percent": 19.8,
-    "retry_rate_percent": 16.34,
-    "upload_latency_seconds": 4.58,
-    "generation_latency_seconds": 57.25
+    "success_rate_percent": 80.3,
+    "failure_rate_percent": 19.7,
+    "retry_rate_percent": 16.26,
+    "upload_latency_seconds": 5.38,
+    "generation_latency_seconds": 125.97
   },
   "warnings": []
 }

@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-13T19:52:56.149745Z",
+  "generated_at": "2026-12-14T03:44:04.249982Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 162,
+    "total_videos_analyzed": 163,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.62,
+      "cgs": 87.61,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.5,
+      "cgs": 84.49,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.88,
+      "cgs": 78.79,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.09,
+      "cgs": 78.08,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,18 +58,18 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Maternal Coprophagia Sanitation",
-      "category": "Ethology",
-      "cgs": 9.7,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
+      "topic": "Canine Paw Pad Thermoregulation",
+      "category": "Physiology",
+      "cgs": 42.3,
+      "ctr": 10.0,
+      "apv": 44.51,
+      "avd": 7.0,
+      "views": 10
     },
     {
-      "topic": "Canine GTF2I Gene Hypersociability",
-      "category": "Genetics",
-      "cgs": 9.65,
+      "topic": "Canine Passive Lymphatic Clearance",
+      "category": "Immunology",
+      "cgs": 10.0,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,7 +78,7 @@
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 9.13,
+      "cgs": 8.99,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.21,
+      "cgs": 5.2,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-13T19:52:56.149784Z"
+      "blacklisted_at": "2026-12-14T03:44:04.250077Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-13T19:52:56.149786Z"
+      "blacklisted_at": "2026-12-14T03:44:04.250080Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_9.8"
+    "adjusted_by": "low_cgs_average_38.2"
   }
 }

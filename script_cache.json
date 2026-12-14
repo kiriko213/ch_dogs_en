@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-13T19:53:58.383577Z",
+  "updated_at": "2026-12-14T03:56:48.241689Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4538,6 +4538,34 @@
       "hook_opening_score": 0,
       "video_ids": [
         11288238
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-14T20:00:00Z"
+    },
+    {
+      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
+      "title": "Why Your Dog Canine Salivary Lysozyme Antimicrobial Activity",
+      "hook_framework": "Secret Meaning",
+      "script": "When your dog licks scrapes, something clever happens. Saliva contains lysozyme, an enzyme that breaks down harmful bacterial walls. Does your dog do this?",
+      "video_search_query": "dog licking paw",
+      "category": "Dermatology",
+      "subtopic": "Wound Care",
+      "unique_fact": "Canine saliva contains antimicrobial lysozyme and histatins that chemically break down peptidoglycan in bacterial cell walls.",
+      "angle": "Biology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog licking paw",
+      "id": "aq_1797220476_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-14T03:54:36.574471Z",
+      "used_at": "2026-12-14T03:56:48.240796Z",
+      "video_id": "upV1GSqyNVM",
+      "original_title": "What Your Dog's Licking Really Means",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        31916188
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-14T20:00:00Z"

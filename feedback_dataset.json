@@ -1,67 +1,67 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-13T19:52:54.591903Z",
+  "generated_at": "2026-12-14T03:44:02.698632Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.47,
+      "score": 66.45,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.56,
+      "score": 63.55,
       "views": 1001
+    },
+    {
+      "topic": "Canine Neophilic Object Investigation",
+      "category": "Cognition",
+      "score": 60.28,
+      "views": 977
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.6,
+      "score": 59.16,
       "views": 682
     },
     {
       "topic": "Crossed Extensor Balance Reflex",
       "category": "Neurology",
-      "score": 58.03,
-      "views": 1014
-    },
-    {
-      "topic": "Canine Late Pleistocene Wolf Divergence",
-      "category": "Genetics",
-      "score": 57.98,
-      "views": 1011
+      "score": 57.99,
+      "views": 1015
     }
   ],
   "underperforming_topics": [
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.18,
+      "score": 1.16,
       "views": 21
     },
     {
       "topic": "Canine Sebaceous Fur Coating",
       "category": "Dermatology",
-      "score": 1.16,
+      "score": 1.14,
       "views": 17
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.83,
+      "score": 0.81,
       "views": 2
     },
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.46,
+      "score": 0.45,
       "views": 1
     },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
-      "score": 0.44,
+      "score": 0.43,
       "views": 10
     }
   ]
