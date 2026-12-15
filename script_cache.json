@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-14T16:41:37.891514Z",
+  "updated_at": "2026-12-15T10:38:52.265860Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4597,6 +4597,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-14T20:00:00Z"
+    },
+    {
+      "topic": "Canine Splenic Erythrocyte Reservoir Release",
+      "title": "Why Your Dog Canine Splenic Erythrocyte Reservoir Release",
+      "hook_framework": "Problem & Solution",
+      "script": "Your dog actually stores backup oxygen inside their spleen. During exhausting sprints, it contracts to flood muscles with fresh blood. Can your dog outrun you?",
+      "video_search_query": "dog sprinting field",
+      "category": "Physiology",
+      "subtopic": "Hematology",
+      "unique_fact": "The canine spleen stores concentrated red blood cells and contracts during exertion to boost oxygen delivery.",
+      "angle": "Cardiovascular",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog sprinting field",
+      "id": "aq_1797331036_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-15T10:37:16.071737Z",
+      "used_at": "2026-12-15T10:38:52.265335Z",
+      "video_id": "Jwlu7HEBmcQ",
+      "original_title": "The Fascinating Reason Dogs Run Fast",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        39804571
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-15T20:00:00Z"
     }
   ]
 }

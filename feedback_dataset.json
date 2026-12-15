@@ -1,68 +1,68 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-14T16:18:56.483669Z",
+  "generated_at": "2026-12-15T10:00:15.225270Z",
   "top_topics": [
+    {
+      "topic": "Canine Maternal Coprophagia Sanitation",
+      "category": "Ethology",
+      "score": 66.4,
+      "views": 664
+    },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.4,
+      "score": 66.34,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.53,
+      "score": 63.5,
       "views": 1001
+    },
+    {
+      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
+      "category": "Dermatology",
+      "score": 63.45,
+      "views": 92
     },
     {
       "topic": "Canine Neophilic Object Investigation",
       "category": "Cognition",
-      "score": 59.9,
-      "views": 989
-    },
-    {
-      "topic": "Canine Geophagia Soil Ingestion",
-      "category": "Gastroenterology",
-      "score": 59.21,
-      "views": 682
-    },
-    {
-      "topic": "Canine Maternal Coprophagia Sanitation",
-      "category": "Ethology",
-      "score": 58.57,
-      "views": 463
+      "score": 59.25,
+      "views": 1019
     }
   ],
   "underperforming_topics": [
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.15,
+      "score": 1.14,
       "views": 21
     },
     {
       "topic": "Canine Sebaceous Fur Coating",
       "category": "Dermatology",
-      "score": 1.13,
+      "score": 1.11,
       "views": 17
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.79,
+      "score": 0.77,
       "views": 2
-    },
-    {
-      "topic": "Canine Resource Caching Instinct",
-      "category": "Behavior",
-      "score": 0.44,
-      "views": 1
     },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
       "score": 0.43,
       "views": 10
+    },
+    {
+      "topic": "Canine Resource Caching Instinct",
+      "category": "Behavior",
+      "score": 0.43,
+      "views": 1
     }
   ]
 }

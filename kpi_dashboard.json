@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-14T16:41:37.899774Z",
+  "generated_at": "2026-12-15T10:38:52.272995Z",
   "kpis": {
-    "uploads": 164,
-    "views": 78733,
-    "ctr_average": 482.78,
-    "apv_average": 71.88,
-    "subscribers_gained": 160,
-    "cgs_average": 62.53,
+    "uploads": 165,
+    "views": 79817,
+    "ctr_average": 481.81,
+    "apv_average": 71.74,
+    "subscribers_gained": 162,
+    "cgs_average": 63.21,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Respiratory Sinus Arrhythmia"
     ],
     "top_titles": [
-      "Why Your Dog Canine Geomagnetic Field Alignment",
       "Why Your Dog Canine Capillary Refill Time",
-      "Understanding Dog Canine Deciduous Root Resorption"
+      "Understanding Dog Canine Deciduous Root Resorption",
+      "Understanding Dog Canine Interdigital Webbing Hydrodynamics"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.0,
-    "failure_rate_percent": 20.0,
-    "retry_rate_percent": 16.59,
-    "upload_latency_seconds": 9.95,
-    "generation_latency_seconds": 75.14
+    "success_rate_percent": 80.1,
+    "failure_rate_percent": 19.9,
+    "retry_rate_percent": 16.5,
+    "upload_latency_seconds": 5.59,
+    "generation_latency_seconds": 90.31
   },
   "warnings": []
 }

@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-14T16:18:57.655924Z",
+  "generated_at": "2026-12-15T10:00:17.436657Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 164,
+    "total_videos_analyzed": 165,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.6,
+      "cgs": 87.59,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.48,
+      "cgs": 84.47,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.8,
+      "cgs": 78.74,
       "ctr": 509.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Predatory Motor Sequence Truncation",
       "category": "Ethology",
-      "cgs": 78.08,
+      "cgs": 78.06,
       "ctr": 1031.0,
       "apv": 96.01,
       "avd": 16.0,
@@ -58,36 +58,36 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Passive Lymphatic Clearance",
-      "category": "Immunology",
-      "cgs": 9.75,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
+      "topic": "Canine Paw Pad Thermoregulation",
+      "category": "Physiology",
+      "cgs": 42.3,
+      "ctr": 10.0,
+      "apv": 44.51,
+      "avd": 7.0,
+      "views": 10
     },
     {
-      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
-      "category": "Dermatology",
-      "cgs": 9.5,
+      "topic": "Canine Seawater Hypernatremia Osmotic Shift",
+      "category": "Osmoregulation",
+      "cgs": 40.28,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 58
     },
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 8.76,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
+      "cgs": 21.05,
+      "ctr": 3.0,
+      "apv": 30.210000000000004,
+      "avd": 4.0,
       "views": 4
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.2,
+      "cgs": 5.19,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-14T16:18:57.656008Z"
+      "blacklisted_at": "2026-12-15T10:00:17.436714Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-14T16:18:57.656011Z"
+      "blacklisted_at": "2026-12-15T10:00:17.436718Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 160,
+    "total_subscribers_gained": 162,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_25.6"
+    "adjusted_by": "low_cgs_average_48.4"
   }
 }
