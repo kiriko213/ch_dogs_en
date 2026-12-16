@@ -1,55 +1,55 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-15T10:00:15.225270Z",
+  "generated_at": "2026-12-16T05:53:35.974309Z",
   "top_topics": [
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 66.4,
-      "views": 664
+      "score": 67.73,
+      "views": 706
     },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.34,
+      "score": 66.28,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.5,
+      "score": 63.47,
       "views": 1001
     },
     {
       "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
       "category": "Dermatology",
-      "score": 63.45,
-      "views": 92
+      "score": 60.97,
+      "views": 119
     },
     {
-      "topic": "Canine Neophilic Object Investigation",
-      "category": "Cognition",
-      "score": 59.25,
-      "views": 1019
+      "topic": "Canine Geophagia Soil Ingestion",
+      "category": "Gastroenterology",
+      "score": 58.89,
+      "views": 682
     }
   ],
   "underperforming_topics": [
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.14,
+      "score": 1.12,
       "views": 21
     },
     {
       "topic": "Canine Sebaceous Fur Coating",
       "category": "Dermatology",
-      "score": 1.11,
+      "score": 1.09,
       "views": 17
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.77,
+      "score": 0.74,
       "views": 2
     },
     {
@@ -61,7 +61,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.43,
+      "score": 0.41,
       "views": 1
     }
   ]
