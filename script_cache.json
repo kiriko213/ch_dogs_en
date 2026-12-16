@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-16T15:57:43.132398Z",
+  "updated_at": "2026-12-16T21:01:46.560657Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4724,14 +4724,19 @@
       "development_stage": "Adult",
       "search_query": "dog owner",
       "id": "aq_1797425953_2",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-16T21:00:16.511482Z",
+      "used_at": "2026-12-16T21:01:46.559984Z",
+      "video_id": "x21VM8-5BAA",
       "original_title": "The Fascinating Reason Dogs Have Spots",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        6651625
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-17T20:00:00Z"
     }
   ]
 }

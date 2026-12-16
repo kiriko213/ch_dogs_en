@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T15:57:43.141294Z",
+  "generated_at": "2026-12-16T21:01:46.572070Z",
   "kpis": {
-    "uploads": 168,
-    "views": 80593,
-    "ctr_average": 485.19,
+    "uploads": 169,
+    "views": 80899,
+    "ctr_average": 483.76,
     "apv_average": 72.2,
-    "subscribers_gained": 166,
-    "cgs_average": 62.94,
+    "subscribers_gained": 171,
+    "cgs_average": 63.36,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
-      "Canine Late Pleistocene Wolf Divergence",
-      "Canine Maternal Coprophagia Sanitation"
+      "Canine Maternal Coprophagia Sanitation",
+      "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Mystacial Vibrissae Tactile Navigation",
       "Understanding Dog Canine Carpal Pad Friction Stabilization",
-      "Why Your Dog Canine Temporomandibular Hinge Joint"
+      "Why Your Dog Canine Temporomandibular Hinge Joint",
+      "Understanding Dog Canine Gastric Dilatation-Volvulus Rotation"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.38,
-    "failure_rate_percent": 19.62,
-    "retry_rate_percent": 16.27,
-    "upload_latency_seconds": 5.15,
-    "generation_latency_seconds": 66.21
+    "success_rate_percent": 80.48,
+    "failure_rate_percent": 19.52,
+    "retry_rate_percent": 16.19,
+    "upload_latency_seconds": 7.17,
+    "generation_latency_seconds": 82.57
   },
   "warnings": []
 }

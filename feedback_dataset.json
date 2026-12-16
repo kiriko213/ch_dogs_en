@@ -1,35 +1,35 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-16T15:56:30.070887Z",
+  "generated_at": "2026-12-16T21:00:14.802700Z",
   "top_topics": [
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 67.85,
-      "views": 706
+      "score": 67.95,
+      "views": 709
     },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.25,
+      "score": 66.23,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.46,
+      "score": 63.45,
       "views": 1001
     },
     {
       "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
       "category": "Dermatology",
-      "score": 60.28,
-      "views": 125
+      "score": 59.79,
+      "views": 130
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.16,
+      "score": 59.21,
       "views": 682
     }
   ],
@@ -49,7 +49,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.73,
+      "score": 0.72,
       "views": 2
     },
     {
@@ -61,7 +61,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.41,
+      "score": 0.4,
       "views": 1
     }
   ]
