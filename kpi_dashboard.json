@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T06:05:58.598851Z",
+  "generated_at": "2026-12-16T13:01:17.298571Z",
   "kpis": {
-    "uploads": 166,
-    "views": 80441,
+    "uploads": 167,
+    "views": 80550,
     "ctr_average": 485.19,
     "apv_average": 72.2,
     "subscribers_gained": 166,
-    "cgs_average": 63.54,
+    "cgs_average": 63.24,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Late Pleistocene Wolf Divergence",
       "Canine Maternal Coprophagia Sanitation"
     ],
     "top_titles": [
-      "Understanding Dog Canine Deciduous Root Resorption",
       "Understanding Dog Canine Interdigital Webbing Hydrodynamics",
-      "Understanding Dog Canine Mystacial Vibrissae Tactile Navigation"
+      "Understanding Dog Canine Mystacial Vibrissae Tactile Navigation",
+      "Understanding Dog Canine Carpal Pad Friction Stabilization"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.19,
-    "failure_rate_percent": 19.81,
-    "retry_rate_percent": 16.43,
-    "upload_latency_seconds": 4.83,
-    "generation_latency_seconds": 90.25
+    "success_rate_percent": 80.29,
+    "failure_rate_percent": 19.71,
+    "retry_rate_percent": 16.35,
+    "upload_latency_seconds": 6.26,
+    "generation_latency_seconds": 117.21
   },
   "warnings": []
 }

@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-16T05:53:37.155781Z",
+  "generated_at": "2026-12-16T12:51:48.623906Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 166,
+    "total_videos_analyzed": 167,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.57,
+      "cgs": 87.56,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -31,16 +31,16 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 83.43,
+      "cgs": 83.46,
       "ctr": 401.0,
       "apv": 83.23,
       "avd": 14.0,
-      "views": 706
+      "views": 708
     },
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.72,
+      "cgs": 78.73,
       "ctr": 510.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -67,22 +67,22 @@
       "views": 10
     },
     {
-      "topic": "Canine Splenic Erythrocyte Reservoir Release",
-      "category": "Physiology",
-      "cgs": 41.17,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 81
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 24.43,
+      "cgs": 24.4,
       "ctr": 4.0,
       "apv": 32.76,
       "avd": 5.0,
       "views": 5
+    },
+    {
+      "topic": "Canine Oculocardiac Reflex Bradycardia",
+      "category": "Autonomic Physiology",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-16T05:53:37.155850Z"
+      "blacklisted_at": "2026-12-16T12:51:48.624005Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-16T05:53:37.155852Z"
+      "blacklisted_at": "2026-12-16T12:51:48.624009Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_48.0"
+    "adjusted_by": "low_cgs_average_32.6"
   }
 }
