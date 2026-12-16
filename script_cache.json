@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-16T13:01:17.288535Z",
+  "updated_at": "2026-12-16T15:57:43.132398Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4696,14 +4696,19 @@
       "development_stage": "Adult",
       "search_query": "dog running",
       "id": "aq_1797425953_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-16T15:56:31.509812Z",
+      "used_at": "2026-12-16T15:57:43.131483Z",
+      "video_id": "pVh47JyWvnU",
       "original_title": "The Fascinating Reason Dogs Grip Grass",
       "hook_score": 10.0,
       "hook_title_score": 20,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        34739863
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-16T20:00:00Z"
     },
     {
       "topic": "Canine Neural Crest Domestication Syndrome",

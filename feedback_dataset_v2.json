@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-16T12:51:48.623906Z",
+  "generated_at": "2026-12-16T15:56:31.407382Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 167,
+    "total_videos_analyzed": 168,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -35,12 +35,12 @@
       "ctr": 401.0,
       "apv": 83.23,
       "avd": 14.0,
-      "views": 708
+      "views": 706
     },
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.73,
+      "cgs": 78.76,
       "ctr": 510.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Paw Pad Thermoregulation",
-      "category": "Physiology",
-      "cgs": 42.3,
-      "ctr": 10.0,
-      "apv": 44.51,
-      "avd": 7.0,
-      "views": 10
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 24.4,
+      "cgs": 24.39,
       "ctr": 4.0,
       "apv": 32.76,
       "avd": 5.0,
       "views": 5
     },
     {
+      "topic": "Canine Pre-Rest Circling Motor Pattern",
+      "category": "Ethology",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "cgs": 9.5,
+      "cgs": 9.44,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-16T12:51:48.624005Z"
+      "blacklisted_at": "2026-12-16T15:56:31.407449Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-16T12:51:48.624009Z"
+      "blacklisted_at": "2026-12-16T15:56:31.407452Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_32.6"
+    "adjusted_by": "low_cgs_average_21.2"
   }
 }
