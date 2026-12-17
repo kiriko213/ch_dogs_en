@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T21:01:46.572070Z",
+  "generated_at": "2026-12-17T07:59:42.950718Z",
   "kpis": {
-    "uploads": 169,
-    "views": 80899,
+    "uploads": 170,
+    "views": 82295,
     "ctr_average": 483.76,
     "apv_average": 72.2,
     "subscribers_gained": 171,
-    "cgs_average": 63.36,
+    "cgs_average": 63.24,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Carpal Pad Friction Stabilization",
       "Why Your Dog Canine Temporomandibular Hinge Joint",
-      "Understanding Dog Canine Gastric Dilatation-Volvulus Rotation"
+      "Understanding Dog Canine Gastric Dilatation-Volvulus Rotation",
+      "Why Your Dog Canine Compound Follicular Architecture"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.48,
-    "failure_rate_percent": 19.52,
-    "retry_rate_percent": 16.19,
-    "upload_latency_seconds": 7.17,
-    "generation_latency_seconds": 82.57
+    "success_rate_percent": 80.57,
+    "failure_rate_percent": 19.43,
+    "retry_rate_percent": 16.11,
+    "upload_latency_seconds": 5.47,
+    "generation_latency_seconds": 95.1
   },
   "warnings": []
 }

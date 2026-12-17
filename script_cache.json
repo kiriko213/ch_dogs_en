@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-16T21:01:46.560657Z",
+  "updated_at": "2026-12-17T07:59:42.940810Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4734,6 +4734,34 @@
       "hook_opening_score": 0,
       "video_ids": [
         6651625
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-17T20:00:00Z"
+    },
+    {
+      "topic": "Canine Xylitol Pancreatic Surge",
+      "title": "Why Your Dog Canine Xylitol Pancreatic Surge",
+      "hook_framework": "Warning",
+      "script": "Your dog actually mistakes artificial sweeteners for glucose. This triggers sudden insulin releases that rapidly lower their blood sugar. Do you check treat ingredients?",
+      "video_search_query": "dog owner kitchen",
+      "category": "Safety",
+      "subtopic": "Toxicology",
+      "unique_fact": "Canine pancreatic beta cells recognize xylitol as concentrated glucose, triggering a massive insulin release.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog owner kitchen",
+      "id": "aq_1797494282_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-17T07:58:02.023280Z",
+      "used_at": "2026-12-17T07:59:42.940094Z",
+      "video_id": "MFZyTi257Ek",
+      "original_title": "The Fascinating Reason Dogs Avoid Gum",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0,
+      "video_ids": [
+        34755400
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-17T20:00:00Z"
