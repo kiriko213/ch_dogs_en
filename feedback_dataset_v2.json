@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-17T07:43:54.000593Z",
+  "generated_at": "2026-12-17T11:38:40.612224Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 170,
+    "total_videos_analyzed": 171,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -22,11 +22,11 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 85.37,
+      "cgs": 85.41,
       "ctr": 668.0,
       "apv": 101.25999999999999,
       "avd": 17.0,
-      "views": 710
+      "views": 712
     },
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.7,
+      "cgs": 78.72,
       "ctr": 510.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Dewclaw Cornering Traction",
-      "category": "Biomechanics",
-      "cgs": 25.44,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 96
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 24.32,
+      "cgs": 24.31,
       "ctr": 4.0,
       "apv": 32.76,
       "avd": 5.0,
       "views": 5
     },
     {
+      "topic": "Canine Xylitol Pancreatic Surge",
+      "category": "Safety",
+      "cgs": 10.0,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Neural Crest Domestication Syndrome",
       "category": "Genetics",
-      "cgs": 9.5,
+      "cgs": 9.42,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.18,
+      "cgs": 5.17,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-17T07:43:54.000673Z"
+      "blacklisted_at": "2026-12-17T11:38:40.612277Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-17T07:43:54.000678Z"
+      "blacklisted_at": "2026-12-17T11:38:40.612279Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_30.5"
+    "adjusted_by": "low_cgs_average_16.2"
   }
 }

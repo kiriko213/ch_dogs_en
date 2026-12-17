@@ -1,36 +1,36 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-17T07:43:52.365576Z",
+  "generated_at": "2026-12-17T11:38:39.580255Z",
   "top_topics": [
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 67.48,
-      "views": 710
+      "score": 67.62,
+      "views": 712
     },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.2,
+      "score": 66.19,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.44,
+      "score": 63.43,
       "views": 1001
-    },
-    {
-      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
-      "category": "Dermatology",
-      "score": 59.53,
-      "views": 130
     },
     {
       "topic": "Canine Pre-Rest Circling Motor Pattern",
       "category": "Ethology",
-      "score": 59.49,
+      "score": 59.57,
       "views": 922
+    },
+    {
+      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
+      "category": "Dermatology",
+      "score": 59.48,
+      "views": 130
     }
   ],
   "underperforming_topics": [
@@ -49,13 +49,13 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.71,
+      "score": 0.7,
       "views": 2
     },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
-      "score": 0.42,
+      "score": 0.43,
       "views": 10
     },
     {

@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Aerobic Stroke Volume",
-    "topic": "Canine Aerobic Stroke Volume",
-    "script_content": "A running dog pumps quadruple their normal blood volume. Their powerful heart delivers tremendous oxygen to working muscles within seconds. Does your dog run daily?",
-    "video_ids": [
-      27721382
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-12-08T16:39:20.832044"
-  },
-  {
     "title": "Why Your Dog Canine Vestigial Clavicle",
     "topic": "Canine Vestigial Clavicle",
     "script_content": "Your dog has a hidden skeletal secret for blazing speed. Missing collarbones lets their shoulders float freely, extending every stride. Is your dog fast?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-17T07:59:42.940115"
+  },
+  {
+    "title": "Understanding Dog Canine Digitigrade Stance Mechanics",
+    "topic": "Canine Digitigrade Stance Mechanics",
+    "script_content": "Your dog actually walks on toes instead of flat feet. This digitigrade stance extends stride length while absorbing running impact. Does your dog run fast?",
+    "video_ids": [
+      9970029
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-17T12:08:28.062969"
   }
 ]

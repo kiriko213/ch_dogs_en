@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-17T07:59:42.940810Z",
+  "updated_at": "2026-12-17T12:08:28.063527Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4762,6 +4762,34 @@
       "hook_opening_score": 0,
       "video_ids": [
         34755400
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-17T20:00:00Z"
+    },
+    {
+      "topic": "Canine Digitigrade Stance Mechanics",
+      "title": "Understanding Dog Canine Digitigrade Stance Mechanics",
+      "hook_framework": "Problem & Solution",
+      "script": "Your dog actually walks on toes instead of flat feet. This digitigrade stance extends stride length while absorbing running impact. Does your dog run fast?",
+      "video_search_query": "dog paws running",
+      "category": "Biomechanics",
+      "subtopic": "Skeletal Locomotion",
+      "unique_fact": "A digitigrade stance elevates the wrist and ankle joints off the ground to increase mechanical running leverage.",
+      "angle": "Anatomy",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog paws running",
+      "id": "aq_1797509239_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-17T12:07:19.356923Z",
+      "used_at": "2026-12-17T12:08:28.062947Z",
+      "video_id": "ubtf0O0M1lk",
+      "original_title": "The Fascinating Reason Dogs Walk on Toes",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        9970029
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-17T20:00:00Z"
