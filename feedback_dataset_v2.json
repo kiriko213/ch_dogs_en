@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-18T11:15:24.392447Z",
+  "generated_at": "2026-12-18T17:40:23.670885Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 173,
+    "total_videos_analyzed": 174,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 85.27,
+      "cgs": 85.25,
       "ctr": 708.0,
       "apv": 112.05000000000001,
       "avd": 19.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.44,
+      "cgs": 84.43,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -58,18 +58,18 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Oscillatory Water Shedding",
-      "category": "Kinematics",
-      "cgs": 28.94,
-      "ctr": 5.0,
-      "apv": 38.71,
-      "avd": 6.0,
-      "views": 5
+      "topic": "Canine Cutaneous Sebum Distribution",
+      "category": "Dermatology",
+      "cgs": 10.0,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Play Bow Metacommunication",
       "category": "Behavior",
-      "cgs": 10.0,
+      "cgs": 9.88,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,16 +78,16 @@
     {
       "topic": "Canine Xylitol Pancreatic Surge",
       "category": "Safety",
-      "cgs": 9.59,
+      "cgs": 9.51,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 1
+      "views": 2
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.17,
+      "cgs": 5.16,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-18T11:15:24.392532Z"
+      "blacklisted_at": "2026-12-18T17:40:23.670946Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-18T11:15:24.392535Z"
+      "blacklisted_at": "2026-12-18T17:40:23.670949Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_22.6"
+    "adjusted_by": "low_cgs_average_25.4"
   }
 }

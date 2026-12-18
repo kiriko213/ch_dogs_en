@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T11:16:57.322937Z",
+  "generated_at": "2026-12-18T17:59:12.180337Z",
   "kpis": {
-    "uploads": 173,
-    "views": 84016,
+    "uploads": 174,
+    "views": 84434,
     "ctr_average": 485.03,
     "apv_average": 72.17,
     "subscribers_gained": 171,
-    "cgs_average": 62.91,
+    "cgs_average": 62.68,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Why Your Dog Canine Cutaneous Vitamin D Synthesis Deficiency",
       "Understanding Dog Canine Salivary Alkaline Ph And Calculus",
-      "Understanding Dog Canine Endogenous Taurine Biosynthesis"
+      "Understanding Dog Canine Endogenous Taurine Biosynthesis",
+      "Why Your Dog Canine Humidity Evaporative Failure"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.84,
-    "failure_rate_percent": 19.16,
-    "retry_rate_percent": 15.89,
-    "upload_latency_seconds": 5.14,
-    "generation_latency_seconds": 87.37
+    "success_rate_percent": 80.93,
+    "failure_rate_percent": 19.07,
+    "retry_rate_percent": 15.81,
+    "upload_latency_seconds": 4.39,
+    "generation_latency_seconds": 100.2
   },
   "warnings": []
 }

@@ -1,43 +1,43 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-18T11:15:23.365031Z",
+  "generated_at": "2026-12-18T17:40:22.614545Z",
   "top_topics": [
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 67.06,
+      "score": 66.98,
       "views": 713
     },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.12,
+      "score": 66.1,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.4,
+      "score": 63.39,
       "views": 1001
     },
     {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "score": 63.26,
+      "score": 63.17,
       "views": 919
     },
     {
-      "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
-      "category": "Dermatology",
-      "score": 58.95,
-      "views": 131
+      "topic": "Canine Digitigrade Stance Mechanics",
+      "category": "Biomechanics",
+      "score": 59.2,
+      "views": 831
     }
   ],
   "underperforming_topics": [
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.1,
+      "score": 1.09,
       "views": 21
     },
     {
@@ -49,7 +49,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.67,
+      "score": 0.66,
       "views": 2
     },
     {
