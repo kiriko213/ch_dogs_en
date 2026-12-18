@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-17T12:08:28.063527Z",
+  "updated_at": "2026-12-18T07:19:37.830351Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4793,6 +4793,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-17T20:00:00Z"
+    },
+    {
+      "topic": "Canine Play Bow Metacommunication",
+      "title": "Why Your Dog Canine Play Bow Metacommunication",
+      "hook_framework": "Secret Meaning",
+      "script": "When your dog bows down, they share pure affection. This sweet pose proves that upcoming rough play is entirely friendly. Does your dog bow often?",
+      "video_search_query": "dog playing",
+      "category": "Behavior",
+      "subtopic": "Communication",
+      "unique_fact": "The play bow serves as a meta-communicative signal establishing that subsequent aggressive-looking behaviors are non-violent play.",
+      "angle": "Ethology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog playing",
+      "id": "aq_1797578286_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-18T07:18:06.149826Z",
+      "used_at": "2026-12-18T07:19:37.829754Z",
+      "video_id": "ho-fkY4EJ0A",
+      "original_title": "What Your Dog's Bow Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0,
+      "video_ids": [
+        37636186
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-18T20:00:00Z"
+    },
+    {
+      "topic": "Canine Cutaneous Sebum Distribution",
+      "title": "Why Your Dog Canine Cutaneous Sebum Distribution",
+      "hook_framework": "Problem & Solution",
+      "script": "To build a healthy coat, regular brushing solves dryness. Each stroke spreads protective natural skin oils across hair shafts. Do you brush your dog weekly?",
+      "video_search_query": "dog owner",
+      "category": "Dermatology",
+      "subtopic": "Coat Maintenance",
+      "unique_fact": "Mechanical brushing evenly distributes glandular sebaceous lipid secretions along the follicular shafts, reinforcing the epidermal barrier against desiccation.",
+      "angle": "Care",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog owner",
+      "id": "aq_1797578286_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Brush Your Dog",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }

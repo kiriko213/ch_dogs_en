@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-17T12:08:28.069897Z",
+  "generated_at": "2026-12-18T07:19:37.840592Z",
   "kpis": {
-    "uploads": 171,
-    "views": 82425,
-    "ctr_average": 483.76,
-    "apv_average": 72.2,
+    "uploads": 172,
+    "views": 83788,
+    "ctr_average": 485.03,
+    "apv_average": 72.17,
     "subscribers_gained": 171,
-    "cgs_average": 62.96,
+    "cgs_average": 63.18,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Gastric Dilatation-Volvulus Rotation",
       "Why Your Dog Canine Compound Follicular Architecture",
-      "Why Your Dog Canine Cutaneous Vitamin D Synthesis Deficiency"
+      "Why Your Dog Canine Cutaneous Vitamin D Synthesis Deficiency",
+      "Understanding Dog Canine Salivary Alkaline Ph And Calculus"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.66,
-    "failure_rate_percent": 19.34,
-    "retry_rate_percent": 16.04,
-    "upload_latency_seconds": 4.68,
-    "generation_latency_seconds": 63.65
+    "success_rate_percent": 80.75,
+    "failure_rate_percent": 19.25,
+    "retry_rate_percent": 15.96,
+    "upload_latency_seconds": 4.46,
+    "generation_latency_seconds": 86.87
   },
   "warnings": []
 }

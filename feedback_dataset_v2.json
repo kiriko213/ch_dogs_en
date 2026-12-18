@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-17T11:38:40.612224Z",
+  "generated_at": "2026-12-18T07:07:57.431133Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 171,
+    "total_videos_analyzed": 172,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.55,
+      "cgs": 87.53,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,16 +22,16 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 85.41,
-      "ctr": 668.0,
-      "apv": 101.25999999999999,
-      "avd": 17.0,
-      "views": 712
+      "cgs": 85.26,
+      "ctr": 708.0,
+      "apv": 112.05000000000001,
+      "avd": 19.0,
+      "views": 713
     },
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.45,
+      "cgs": 84.44,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -40,11 +40,11 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.72,
+      "cgs": 78.66,
       "ctr": 510.0,
       "apv": 72.24,
       "avd": 12.0,
-      "views": 510
+      "views": 511
     },
     {
       "topic": "Theobromine Hepatic Clearance",
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
+      "topic": "Canine Dewclaw Cornering Traction",
+      "category": "Biomechanics",
+      "cgs": 33.46,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 397
+    },
+    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 24.31,
-      "ctr": 4.0,
-      "apv": 32.76,
-      "avd": 5.0,
+      "cgs": 28.96,
+      "ctr": 5.0,
+      "apv": 38.71,
+      "avd": 6.0,
       "views": 5
     },
     {
       "topic": "Canine Xylitol Pancreatic Surge",
       "category": "Safety",
-      "cgs": 10.0,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
-    },
-    {
-      "topic": "Canine Neural Crest Domestication Syndrome",
-      "category": "Genetics",
-      "cgs": 9.42,
+      "cgs": 9.63,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.1,
+      "cgs": 3.09,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-17T11:38:40.612277Z"
+      "blacklisted_at": "2026-12-18T07:07:57.431226Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-17T11:38:40.612279Z"
+      "blacklisted_at": "2026-12-18T07:07:57.431232Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_16.2"
+    "adjusted_by": "low_cgs_average_31.0"
   }
 }
