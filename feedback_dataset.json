@@ -1,35 +1,35 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-18T07:07:56.424268Z",
+  "generated_at": "2026-12-18T11:15:23.365031Z",
   "top_topics": [
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 67.03,
+      "score": 67.06,
       "views": 713
     },
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 66.13,
+      "score": 66.12,
       "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.41,
+      "score": 63.4,
       "views": 1001
     },
     {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "score": 61.26,
-      "views": 862
+      "score": 63.26,
+      "views": 919
     },
     {
       "topic": "Canine Salivary Lysozyme Antimicrobial Activity",
       "category": "Dermatology",
-      "score": 59.01,
+      "score": 58.95,
       "views": 131
     }
   ],
@@ -37,7 +37,7 @@
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.09,
+      "score": 1.1,
       "views": 21
     },
     {
@@ -49,7 +49,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.68,
+      "score": 0.67,
       "views": 2
     },
     {
@@ -61,7 +61,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.38,
+      "score": 0.37,
       "views": 1
     }
   ]
