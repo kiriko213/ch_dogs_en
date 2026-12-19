@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-19T10:43:20.590858Z",
+  "generated_at": "2026-12-19T16:56:58.255369Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 176,
+    "total_videos_analyzed": 177,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 85.09,
+      "cgs": 85.07,
       "ctr": 712.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Xylitol Pancreatic Surge",
-      "category": "Safety",
-      "cgs": 37.89,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 7
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.85,
+      "cgs": 28.83,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
       "views": 5
     },
     {
+      "topic": "Canine Renal Medullary Hyperosmolality",
+      "category": "Renal Physiology",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Non-Shivering Brown Fat Thermogenesis",
       "category": "Thermobiology",
-      "cgs": 9.5,
+      "cgs": 9.38,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-19T10:43:20.590949Z"
+      "blacklisted_at": "2026-12-19T16:56:58.255451Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-19T10:43:20.590954Z"
+      "blacklisted_at": "2026-12-19T16:56:58.255456Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_35.8"
+    "adjusted_by": "low_cgs_average_24.5"
   }
 }

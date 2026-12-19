@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-19T10:45:43.142590Z",
+  "updated_at": "2026-12-19T17:09:09.210768Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4933,6 +4933,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-19T20:00:00Z"
+    },
+    {
+      "topic": "Canine Microchip Passive RFID Activation",
+      "title": "Why Your Dog Canine Microchip Passive Rfid Activation",
+      "hook_framework": "Myth vs Fact",
+      "script": "Pet microchips actually store digital identification without batteries. Specialized shelter scanners emit gentle radio waves to read the code. Is your dog microchipped?",
+      "video_search_query": "dog at vet",
+      "category": "Technology",
+      "subtopic": "Pet Safety",
+      "unique_fact": "Canine microchips are passive transponders containing no internal power source, energized solely by the electromagnetic field of an RFID scanner.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog at vet",
+      "id": "aq_1797700043_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-19T17:07:23.898782Z",
+      "used_at": "2026-12-19T17:09:09.210028Z",
+      "video_id": "h8RafY-2DQ4",
+      "original_title": "Why You Should Microchip Your Dog",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        10669155
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-19T20:00:00Z"
+    },
+    {
+      "topic": "Canine Hepatic Gluconeogenesis",
+      "title": "Why Your Dog Canine Hepatic Gluconeogenesis",
+      "hook_framework": "Secret Meaning",
+      "script": "Your dog actually creates vital blood sugar directly from dietary protein. Hepatic gluconeogenesis powers steady canine energy without eating carbohydrates. What does your dog eat?",
+      "video_search_query": "happy dog",
+      "category": "Metabolism",
+      "subtopic": "Hepatic Physiology",
+      "unique_fact": "Canine livers sustain continuous glucose homeostasis through high endogenous gluconeogenesis from amino acids without dietary carbohydrates.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog",
+      "id": "aq_1797700043_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "The Fascinating Reason Dogs Burn Fat",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }
