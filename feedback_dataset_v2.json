@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-18T17:40:23.670885Z",
+  "generated_at": "2026-12-19T06:54:42.335626Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 174,
+    "total_videos_analyzed": 175,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.53,
+      "cgs": 87.52,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,10 +22,10 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 85.25,
-      "ctr": 708.0,
-      "apv": 112.05000000000001,
-      "avd": 19.0,
+      "cgs": 85.08,
+      "ctr": 712.0,
+      "apv": 110.07000000000001,
+      "avd": 18.0,
       "views": 713
     },
     {
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.68,
+      "cgs": 78.59,
       "ctr": 510.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.56,
+      "cgs": 78.55,
       "ctr": 1208.0,
       "apv": 95.23,
       "avd": 16.0,
@@ -58,31 +58,31 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Cutaneous Sebum Distribution",
-      "category": "Dermatology",
-      "cgs": 10.0,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
-    },
-    {
       "topic": "Canine Play Bow Metacommunication",
       "category": "Behavior",
-      "cgs": 9.88,
+      "cgs": 42.14,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 444
     },
     {
       "topic": "Canine Xylitol Pancreatic Surge",
       "category": "Safety",
-      "cgs": 9.51,
+      "cgs": 37.96,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 2
+      "views": 7
+    },
+    {
+      "topic": "Canine Oscillatory Water Shedding",
+      "category": "Kinematics",
+      "cgs": 28.87,
+      "ctr": 5.0,
+      "apv": 38.71,
+      "avd": 6.0,
+      "views": 5
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-18T17:40:23.670946Z"
+      "blacklisted_at": "2026-12-19T06:54:42.335724Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-18T17:40:23.670949Z"
+      "blacklisted_at": "2026-12-19T06:54:42.335729Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 171,
+    "total_subscribers_gained": 175,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_25.4"
+    "adjusted_by": "low_cgs_average_47.1"
   }
 }

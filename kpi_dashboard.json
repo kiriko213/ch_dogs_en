@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T17:59:12.180337Z",
+  "generated_at": "2026-12-19T07:06:56.667205Z",
   "kpis": {
-    "uploads": 174,
-    "views": 84434,
-    "ctr_average": 485.03,
-    "apv_average": 72.17,
-    "subscribers_gained": 171,
-    "cgs_average": 62.68,
+    "uploads": 175,
+    "views": 86280,
+    "ctr_average": 487.49,
+    "apv_average": 72.35,
+    "subscribers_gained": 175,
+    "cgs_average": 63.49,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Salivary Alkaline Ph And Calculus",
       "Understanding Dog Canine Endogenous Taurine Biosynthesis",
-      "Why Your Dog Canine Humidity Evaporative Failure"
+      "Why Your Dog Canine Humidity Evaporative Failure",
+      "Understanding Dog Canine Obligate Prolactin Adaptation"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.93,
-    "failure_rate_percent": 19.07,
-    "retry_rate_percent": 15.81,
-    "upload_latency_seconds": 4.39,
-    "generation_latency_seconds": 100.2
+    "success_rate_percent": 81.02,
+    "failure_rate_percent": 18.98,
+    "retry_rate_percent": 15.74,
+    "upload_latency_seconds": 4.82,
+    "generation_latency_seconds": 85.4
   },
   "warnings": []
 }

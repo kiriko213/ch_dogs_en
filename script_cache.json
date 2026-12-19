@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-18T17:59:12.172180Z",
+  "updated_at": "2026-12-19T07:06:56.656551Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4877,6 +4877,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-18T20:00:00Z"
+    },
+    {
+      "topic": "Canine Non-Shivering Brown Fat Thermogenesis",
+      "title": "Understanding Dog Canine Non-Shivering Brown Fat Thermogenesis",
+      "hook_framework": "Warning",
+      "script": "To keep comfortable outdoors, dogs burn brown fat tissue. Frigid winter winds can drain these cellular reserves quickly. Does your dog like snow?",
+      "video_search_query": "dog walking snow",
+      "category": "Thermobiology",
+      "subtopic": "Cellular Thermogenesis",
+      "unique_fact": "Dogs utilize specialized brown adipose tissue containing uncoupling protein 1 to generate internal heat without shivering when exposed to cold temperatures.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog walking snow",
+      "id": "aq_1797663926_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-19T07:05:26.116914Z",
+      "used_at": "2026-12-19T07:06:56.655811Z",
+      "video_id": "F0Dhs8saMac",
+      "original_title": "Why You Should Warm Your Dog Gently",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        39524672
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-19T20:00:00Z"
+    },
+    {
+      "topic": "Canine Renal Medullary Hyperosmolality",
+      "title": "Understanding Dog Canine Renal Medullary Hyperosmolality",
+      "hook_framework": "Problem & Solution",
+      "script": "Your dog actually concentrates urine using specialized kidney architecture. Long renal loops reclaim water efficiently to maintain hydration. Does your dog drink enough?",
+      "video_search_query": "dog running",
+      "category": "Renal Physiology",
+      "subtopic": "Hydration",
+      "unique_fact": "Dogs possess exceptionally elongated loops of Henle creating an osmotic gradient that concentrates urine three times higher than human kidneys",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog running",
+      "id": "aq_1797663926_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Hydrate Your Dog",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }

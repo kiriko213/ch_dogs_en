@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "video_id": "v94xK3XZJf0",
-      "title": "Understanding Dog Canine Salivary Alkaline Ph And Calculus",
-      "ctr": 0.0,
-      "apv": 0.0,
-      "subscribers_gained": 0,
-      "performance_score": 0.0,
-      "recorded_at": "2026-11-16T21:58:08.314285Z"
-    },
-    {
       "video_id": "gLBfiO_BlKI",
       "title": "Understanding Dog Canine Endogenous Taurine Biosynthesis",
       "ctr": 0.0,
@@ -449,6 +440,15 @@
       "subscribers_gained": 0,
       "performance_score": 0.0,
       "recorded_at": "2026-12-18T17:59:12.176627Z"
+    },
+    {
+      "video_id": "F0Dhs8saMac",
+      "title": "Understanding Dog Canine Non-Shivering Brown Fat Thermogenesis",
+      "ctr": 0.0,
+      "apv": 0.0,
+      "subscribers_gained": 0,
+      "performance_score": 0.0,
+      "recorded_at": "2026-12-19T07:06:56.662776Z"
     }
   ]
 }
