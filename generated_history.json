@@ -1,15 +1,5 @@
 [
   {
-    "title": "Understanding Dog Canine Photoperiod Coat Shedding",
-    "topic": "Canine Photoperiod Coat Shedding",
-    "script_content": "When your dog sheds constantly, artificial lighting confuses their follicles. Natural sunlight solves this by resetting their seasonal coat cycle. Does your dog shed often?",
-    "video_ids": [
-      11622181
-    ],
-    "local_filenames": [],
-    "timestamp": "2026-12-11T21:57:32.556963"
-  },
-  {
     "title": "Understanding Dog Canine Oscillatory Water Shedding",
     "topic": "Canine Oscillatory Water Shedding",
     "script_content": "Your dog actually shakes loose skin with tuned speed. This whipping motion sheds seventy percent of water instantly. Does your dog shake like this?",
@@ -198,5 +188,15 @@
     ],
     "local_filenames": [],
     "timestamp": "2026-12-19T07:06:56.655839"
+  },
+  {
+    "title": "Understanding Dog Canine Renal Medullary Hyperosmolality",
+    "topic": "Canine Renal Medullary Hyperosmolality",
+    "script_content": "Your dog actually concentrates urine using specialized kidney architecture. Long renal loops reclaim water efficiently to maintain hydration. Does your dog drink enough?",
+    "video_ids": [
+      8434059
+    ],
+    "local_filenames": [],
+    "timestamp": "2026-12-19T10:45:43.141710"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-19T07:06:56.656551Z",
+  "updated_at": "2026-12-19T10:45:43.142590Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4920,14 +4920,19 @@
       "development_stage": "Adult",
       "search_query": "dog running",
       "id": "aq_1797663926_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-19T10:43:20.782788Z",
+      "used_at": "2026-12-19T10:45:43.141678Z",
+      "video_id": "NFyJRXrb5fE",
       "original_title": "Why You Should Hydrate Your Dog",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        8434059
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-19T20:00:00Z"
     }
   ]
 }
