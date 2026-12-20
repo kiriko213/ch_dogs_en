@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20T11:04:47.318737Z",
+  "generated_at": "2026-12-20T17:15:47.202979Z",
   "kpis": {
-    "uploads": 179,
-    "views": 87917,
+    "uploads": 180,
+    "views": 88115,
     "ctr_average": 488.17,
     "apv_average": 72.3,
     "subscribers_gained": 177,
-    "cgs_average": 63.22,
+    "cgs_average": 62.93,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Water Gustatory Receptors",
       "Understanding Dog Canine Contact Cortisol Reduction",
-      "Understanding Dog Canine Sweet Taste Receptor Preservation"
+      "Understanding Dog Canine Sweet Taste Receptor Preservation",
+      "Understanding Dog Canine Graminivory Plant Ingestion"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 81.36,
-    "failure_rate_percent": 18.64,
-    "retry_rate_percent": 15.45,
-    "upload_latency_seconds": 6.54,
-    "generation_latency_seconds": 74.97
+    "success_rate_percent": 81.45,
+    "failure_rate_percent": 18.55,
+    "retry_rate_percent": 15.38,
+    "upload_latency_seconds": 5.0,
+    "generation_latency_seconds": 114.98
   },
   "warnings": []
 }

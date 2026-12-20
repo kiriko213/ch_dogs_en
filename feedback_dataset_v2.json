@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-20T10:46:45.448628Z",
+  "generated_at": "2026-12-20T17:13:46.720168Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 179,
+    "total_videos_analyzed": 180,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.5,
+      "cgs": 87.49,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.59,
+      "cgs": 78.6,
       "ctr": 511.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,18 +58,9 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Renal Medullary Hyperosmolality",
-      "category": "Renal Physiology",
-      "cgs": 38.35,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 18
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.77,
+      "cgs": 28.75,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
@@ -78,7 +69,16 @@
     {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 10.0,
+      "cgs": 9.88,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
+      "topic": "Canine Paw Pad Merocrine Sweating",
+      "category": "Integumentary Biology",
+      "cgs": 9.5,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-20T10:46:45.448748Z"
+      "blacklisted_at": "2026-12-20T17:13:46.720312Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-20T10:46:45.448752Z"
+      "blacklisted_at": "2026-12-20T17:13:46.720315Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_30.2"
+    "adjusted_by": "low_cgs_average_20.5"
   }
 }
