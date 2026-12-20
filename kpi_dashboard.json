@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-19T17:09:09.221053Z",
+  "generated_at": "2026-12-20T07:04:21.840886Z",
   "kpis": {
-    "uploads": 177,
-    "views": 86924,
-    "ctr_average": 487.49,
-    "apv_average": 72.35,
-    "subscribers_gained": 175,
-    "cgs_average": 62.98,
+    "uploads": 178,
+    "views": 87616,
+    "ctr_average": 488.19,
+    "apv_average": 72.3,
+    "subscribers_gained": 177,
+    "cgs_average": 63.48,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Obligate Prolactin Adaptation",
       "Why Your Dog Canine Water Column Lapping",
-      "Understanding Dog Canine Water Gustatory Receptors"
+      "Understanding Dog Canine Water Gustatory Receptors",
+      "Understanding Dog Canine Contact Cortisol Reduction"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 81.19,
-    "failure_rate_percent": 18.81,
-    "retry_rate_percent": 15.6,
-    "upload_latency_seconds": 5.45,
-    "generation_latency_seconds": 99.55
+    "success_rate_percent": 81.28,
+    "failure_rate_percent": 18.72,
+    "retry_rate_percent": 15.53,
+    "upload_latency_seconds": 4.71,
+    "generation_latency_seconds": 96.97
   },
   "warnings": []
 }

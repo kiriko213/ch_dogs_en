@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-19T17:09:09.210768Z",
+  "updated_at": "2026-12-20T07:04:21.831100Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4976,14 +4976,19 @@
       "development_stage": "Adult",
       "search_query": "happy dog",
       "id": "aq_1797700043_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-20T07:02:39.941778Z",
+      "used_at": "2026-12-20T07:04:21.830510Z",
+      "video_id": "qu6CacMm-LE",
       "original_title": "The Fascinating Reason Dogs Burn Fat",
       "hook_score": 10.0,
       "hook_title_score": 20,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        40969718
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-20T20:00:00Z"
     }
   ]
 }
