@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-20T07:04:21.831100Z",
+  "updated_at": "2026-12-20T11:04:47.310300Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -4989,6 +4989,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-20T20:00:00Z"
+    },
+    {
+      "topic": "Canine Paw Pad Merocrine Sweating",
+      "title": "Understanding Dog Canine Paw Pad Merocrine Sweating",
+      "hook_framework": "Secret Meaning",
+      "script": "When your dog leaves damp footprints, paw glands are sweating. These unique pores release moisture to manage nervous heat. Does your dog sweat?",
+      "video_search_query": "dog walking floor",
+      "category": "Integumentary Biology",
+      "subtopic": "Physical",
+      "unique_fact": "Dogs possess functional merocrine sweat glands exclusively on their footpads that activate during heat load and sympathetic nervous arousal.",
+      "angle": "Biology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog walking floor",
+      "id": "aq_1797764605_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-20T11:03:25.427041Z",
+      "used_at": "2026-12-20T11:04:47.309719Z",
+      "video_id": "6U2HnzL4_R0",
+      "original_title": "What Your Dog's Sweat Really Means",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        34299325
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-20T20:00:00Z"
+    },
+    {
+      "topic": "Canine Synovial Cartilage Perfusion",
+      "title": "Why Your Dog Canine Synovial Cartilage Perfusion",
+      "hook_framework": "Problem & Solution",
+      "script": "To build a stronger bond, take regular walks together. Gentle movement circulates essential synovial fluid to nourish their joints. How often do you walk?",
+      "video_search_query": "dog walking park",
+      "category": "Physiology",
+      "subtopic": "Musculoskeletal",
+      "unique_fact": "Canine articular cartilage lacks direct blood vessels and depends entirely on weight-bearing movement to circulate synovial fluid.",
+      "angle": "Health",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog walking park",
+      "id": "aq_1797764605_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "Why You Should Walk With Your Dog",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }

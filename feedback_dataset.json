@@ -1,35 +1,35 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-20T07:02:38.757930Z",
+  "generated_at": "2026-12-20T10:46:44.393251Z",
   "top_topics": [
-    {
-      "topic": "Canine Prey Shake Motor Pattern",
-      "category": "Ethology",
-      "score": 66.0,
-      "views": 994
-    },
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 66.0,
+      "score": 66.01,
       "views": 713
+    },
+    {
+      "topic": "Canine Prey Shake Motor Pattern",
+      "category": "Ethology",
+      "score": 65.99,
+      "views": 994
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.35,
+      "score": 63.34,
       "views": 1001
     },
     {
       "topic": "Canine Digitigrade Stance Mechanics",
       "category": "Biomechanics",
-      "score": 62.43,
+      "score": 62.36,
       "views": 987
     },
     {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "score": 61.87,
+      "score": 61.89,
       "views": 915
     }
   ],
