@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-20T17:15:47.189466Z",
+  "updated_at": "2026-12-21T09:00:27.293070Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5045,6 +5045,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-20T20:00:00Z"
+    },
+    {
+      "topic": "Canine Adrenal Gland Hypoplasia",
+      "title": "Why Your Dog Canine Adrenal Gland Hypoplasia",
+      "hook_framework": "Problem & Solution",
+      "script": "When your dog leans on you, ancient genetics helps. Domestication shrunk their adrenal glands to lower stress hormones. Does your dog lean on you?",
+      "video_search_query": "dog owner hugging",
+      "category": "Evolutionary Biology",
+      "subtopic": "Endocrine Domestication",
+      "unique_fact": "Domestication produced relative adrenal gland hypoplasia in dogs, yielding significantly lower baseline corticosteroid responses compared to wolves.",
+      "angle": "History",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog owner hugging",
+      "id": "aq_1797843534_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-21T08:58:54.653130Z",
+      "used_at": "2026-12-21T09:00:27.292548Z",
+      "video_id": "qzhOELfn0F4",
+      "original_title": "How to Tell if Your Dog Trusts You",
+      "hook_score": 20.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 20,
+      "video_ids": [
+        7117646
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-21T20:00:00Z"
     }
   ]
 }
