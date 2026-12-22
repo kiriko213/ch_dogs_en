@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T09:00:27.300895Z",
+  "generated_at": "2026-12-22T08:17:35.143399Z",
   "kpis": {
-    "uploads": 181,
-    "views": 89057,
-    "ctr_average": 494.47,
-    "apv_average": 72.17,
-    "subscribers_gained": 180,
-    "cgs_average": 63.31,
+    "uploads": 182,
+    "views": 89894,
+    "ctr_average": 494.98,
+    "apv_average": 71.89,
+    "subscribers_gained": 183,
+    "cgs_average": 63.63,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Sweet Taste Receptor Preservation",
       "Understanding Dog Canine Graminivory Plant Ingestion",
-      "Understanding Dog Canine Thoracic Limb Load Distribution"
+      "Understanding Dog Canine Thoracic Limb Load Distribution",
+      "Understanding Dog Canine Frenetic Random Activity Periods"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 81.53,
-    "failure_rate_percent": 18.47,
-    "retry_rate_percent": 15.32,
-    "upload_latency_seconds": 5.73,
-    "generation_latency_seconds": 86.56
+    "success_rate_percent": 80.89,
+    "failure_rate_percent": 19.11,
+    "retry_rate_percent": 16.0,
+    "upload_latency_seconds": 10.57,
+    "generation_latency_seconds": 60.01
   },
   "warnings": []
 }

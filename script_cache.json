@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-21T09:00:27.293070Z",
+  "updated_at": "2026-12-22T08:17:35.134732Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5073,6 +5073,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-21T20:00:00Z"
+    },
+    {
+      "topic": "Canine Paleolithic Mammoth Co-Hunting",
+      "title": "Understanding Dog Canine Paleolithic Mammoth Co-Hunting",
+      "hook_framework": "Myth vs Fact",
+      "script": "Early canines actually partnered with human mammoth hunters. Fossil bones prove both species shared meat twenty millennia ago. Does your dog share food?",
+      "video_search_query": "dog owner",
+      "category": "Archaeology",
+      "subtopic": "Paleolithic History",
+      "unique_fact": "Predmosti fossil deposits reveal ancient canines consumed mammoth carcasses alongside human hunters twenty-five thousand years ago.",
+      "angle": "History",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog owner",
+      "id": "aq_1797927384_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-22T08:16:24.498723Z",
+      "used_at": "2026-12-22T08:17:35.134118Z",
+      "video_id": "tS1aIigSrYs",
+      "original_title": "The Fascinating Reason Dogs Chose Us",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        10839447
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-22T20:00:00Z"
     }
   ]
 }
