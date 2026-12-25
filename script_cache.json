@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-24T13:01:14.825411Z",
+  "updated_at": "2026-12-25T12:26:29.207292Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5129,6 +5129,34 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-24T20:00:00Z"
+    },
+    {
+      "topic": "Canine Pacing Gait Energy Conservation",
+      "title": "Why Your Dog Canine Pacing Gait Energy Conservation",
+      "hook_framework": "Warning",
+      "script": "When your dog paces steadily, do not worry. Moving matching lateral legs together saves energy on long strolls. Have you seen this rhythm?",
+      "video_search_query": "dog walking park",
+      "category": "Locomotion",
+      "subtopic": "Physical",
+      "unique_fact": "A pacing gait swings ipsilateral limbs simultaneously to conserve metabolic energy during sustained travel.",
+      "angle": "Kinematics",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog walking park",
+      "id": "aq_1798201498_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-25T12:24:58.102863Z",
+      "used_at": "2026-12-25T12:26:29.206734Z",
+      "video_id": "ej9ewm8WKVE",
+      "original_title": "What Your Dog's Pacing Really Means",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        38980584
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-25T20:00:00Z"
     }
   ]
 }

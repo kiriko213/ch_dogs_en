@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-24T12:22:43.151449Z",
+  "generated_at": "2026-12-25T12:08:27.158565Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 183,
+    "total_videos_analyzed": 184,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.44,
+      "cgs": 87.43,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.66,
+      "cgs": 84.63,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.38,
+      "cgs": 84.37,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.51,
+      "cgs": 78.53,
       "ctr": 511.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,18 +58,18 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Paleolithic Mammoth Co-Hunting",
-      "category": "Archaeology",
-      "cgs": 30.52,
+      "topic": "Canine Scratch Reflex Spinal Arc",
+      "category": "Trivia",
+      "cgs": 39.39,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 295
+      "views": 23
     },
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.46,
+      "cgs": 28.39,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
@@ -78,7 +78,7 @@
     {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.72,
+      "cgs": 24.62,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.13,
+      "cgs": 5.12,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,23 +118,23 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-24T12:22:43.151520Z"
+      "blacklisted_at": "2026-12-25T12:08:27.158641Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-24T12:22:43.151523Z"
+      "blacklisted_at": "2026-12-25T12:08:27.158646Z"
     }
   ],
   "growth_signals": {
-    "total_subscribers_gained": 184,
+    "total_subscribers_gained": 185,
     "growth_trend": "growing"
   },
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_53.3"
+    "adjusted_by": "low_cgs_average_56.1"
   }
 }

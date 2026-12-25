@@ -1,36 +1,36 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-24T12:22:42.342736Z",
+  "generated_at": "2026-12-25T12:08:26.224483Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 65.76,
+      "score": 65.72,
       "views": 994
     },
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 64.65,
+      "score": 64.53,
       "views": 714
     },
     {
       "topic": "Canine Self Domestication Flight Distance",
       "category": "History",
-      "score": 63.22,
+      "score": 63.19,
       "views": 1002
     },
     {
       "topic": "Canine Digitigrade Stance Mechanics",
       "category": "Biomechanics",
-      "score": 60.64,
+      "score": 60.29,
       "views": 993
     },
     {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "score": 60.32,
-      "views": 919
+      "score": 60.21,
+      "views": 920
     }
   ],
   "underperforming_topics": [
@@ -43,25 +43,25 @@
     {
       "topic": "Canine Sebaceous Fur Coating",
       "category": "Dermatology",
-      "score": 0.95,
+      "score": 0.94,
       "views": 17
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "score": 0.52,
+      "score": 0.5,
       "views": 2
     },
     {
       "topic": "Canine Paw Pad Thermoregulation",
       "category": "Physiology",
-      "score": 0.41,
+      "score": 0.42,
       "views": 10
     },
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "score": 0.29,
+      "score": 0.28,
       "views": 1
     }
   ]

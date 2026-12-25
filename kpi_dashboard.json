@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-24T13:01:14.836286Z",
+  "generated_at": "2026-12-25T12:26:29.217896Z",
   "kpis": {
-    "uploads": 183,
-    "views": 90274,
-    "ctr_average": 494.18,
-    "apv_average": 71.43,
-    "subscribers_gained": 184,
-    "cgs_average": 63.79,
+    "uploads": 184,
+    "views": 90308,
+    "ctr_average": 493.13,
+    "apv_average": 71.41,
+    "subscribers_gained": 185,
+    "cgs_average": 63.84,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Thoracic Limb Load Distribution",
       "Understanding Dog Canine Frenetic Random Activity Periods",
-      "Understanding Dog Canine Hyponatremia Water Intoxication"
+      "Understanding Dog Canine Hyponatremia Water Intoxication",
+      "Understanding Dog Canine Paroxysmal Respiration"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.97,
-    "failure_rate_percent": 19.03,
-    "retry_rate_percent": 15.93,
-    "upload_latency_seconds": 5.03,
-    "generation_latency_seconds": 109.96
+    "success_rate_percent": 81.06,
+    "failure_rate_percent": 18.94,
+    "retry_rate_percent": 15.86,
+    "upload_latency_seconds": 4.71,
+    "generation_latency_seconds": 86.04
   },
   "warnings": []
 }
