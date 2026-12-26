@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-25T12:08:27.158565Z",
+  "generated_at": "2026-12-26T11:38:43.508522Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 184,
+    "total_videos_analyzed": 185,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.43,
+      "cgs": 87.42,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.63,
+      "cgs": 84.59,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -31,20 +31,11 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.37,
+      "cgs": 84.36,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
       "views": 1011
-    },
-    {
-      "topic": "Theobromine Hepatic Clearance",
-      "category": "Toxicology",
-      "cgs": 78.53,
-      "ctr": 1209.0,
-      "apv": 95.03,
-      "avd": 16.0,
-      "views": 1210
     },
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
@@ -54,31 +45,40 @@
       "apv": 72.24,
       "avd": 12.0,
       "views": 511
+    },
+    {
+      "topic": "Theobromine Hepatic Clearance",
+      "category": "Toxicology",
+      "cgs": 78.52,
+      "ctr": 1210.0,
+      "apv": 94.79,
+      "avd": 16.0,
+      "views": 1210
     }
   ],
   "losing_topics": [
     {
-      "topic": "Canine Scratch Reflex Spinal Arc",
-      "category": "Trivia",
-      "cgs": 39.39,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 23
-    },
-    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.39,
+      "cgs": 28.33,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
       "views": 5
     },
     {
+      "topic": "Canine Scratch Reflex Spinal Arc",
+      "category": "Trivia",
+      "cgs": 26.51,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 158
+    },
+    {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.62,
+      "cgs": 24.53,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
@@ -96,11 +96,11 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.07,
+      "cgs": 3.08,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
-      "views": 1
+      "views": 2
     }
   ],
   "winning_title_patterns": [],
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-25T12:08:27.158641Z"
+      "blacklisted_at": "2026-12-26T11:38:43.508632Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-25T12:08:27.158646Z"
+      "blacklisted_at": "2026-12-26T11:38:43.508637Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_56.1"
+    "adjusted_by": "low_cgs_average_45.1"
   }
 }

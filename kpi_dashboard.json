@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T12:26:29.217896Z",
+  "generated_at": "2026-12-26T12:13:27.807998Z",
   "kpis": {
-    "uploads": 184,
-    "views": 90308,
-    "ctr_average": 493.13,
-    "apv_average": 71.41,
+    "uploads": 185,
+    "views": 90486,
+    "ctr_average": 493.3,
+    "apv_average": 71.45,
     "subscribers_gained": 185,
-    "cgs_average": 63.84,
+    "cgs_average": 63.64,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Frenetic Random Activity Periods",
       "Understanding Dog Canine Hyponatremia Water Intoxication",
-      "Understanding Dog Canine Paroxysmal Respiration"
+      "Understanding Dog Canine Paroxysmal Respiration",
+      "Understanding Dog Canine Flea Saliva Hypersensitivity"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 81.06,
-    "failure_rate_percent": 18.94,
-    "retry_rate_percent": 15.86,
-    "upload_latency_seconds": 4.71,
-    "generation_latency_seconds": 86.04
+    "success_rate_percent": 81.14,
+    "failure_rate_percent": 18.86,
+    "retry_rate_percent": 15.79,
+    "upload_latency_seconds": 5.41,
+    "generation_latency_seconds": 86.05
   },
   "warnings": []
 }
