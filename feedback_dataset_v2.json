@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-26T11:38:43.508522Z",
+  "generated_at": "2026-12-27T11:45:12.805157Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 185,
+    "total_videos_analyzed": 186,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.42,
+      "cgs": 87.41,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.59,
+      "cgs": 84.56,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.36,
+      "cgs": 84.35,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.53,
+      "cgs": 78.54,
       "ctr": 511.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,27 +58,27 @@
   ],
   "losing_topics": [
     {
+      "topic": "Canine Pacing Gait Energy Conservation",
+      "category": "Locomotion",
+      "cgs": 38.83,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 33
+    },
+    {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.33,
+      "cgs": 28.27,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
       "views": 5
     },
     {
-      "topic": "Canine Scratch Reflex Spinal Arc",
-      "category": "Trivia",
-      "cgs": 26.51,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 158
-    },
-    {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.53,
+      "cgs": 24.44,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
@@ -87,7 +87,7 @@
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.12,
+      "cgs": 5.11,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -96,7 +96,7 @@
     {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
-      "cgs": 3.08,
+      "cgs": 3.07,
       "ctr": 1.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,14 +118,14 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-26T11:38:43.508632Z"
+      "blacklisted_at": "2026-12-27T11:45:12.805235Z"
     },
     {
       "topic_category": "Behavior",
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-26T11:38:43.508637Z"
+      "blacklisted_at": "2026-12-27T11:45:12.805240Z"
     }
   ],
   "growth_signals": {
@@ -135,6 +135,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_45.1"
+    "adjusted_by": "low_cgs_average_44.4"
   }
 }

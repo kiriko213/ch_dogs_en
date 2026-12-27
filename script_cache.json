@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-26T12:13:27.796897Z",
+  "updated_at": "2026-12-27T12:39:16.234241Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5185,6 +5185,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-26T20:00:00Z"
+    },
+    {
+      "topic": "Canine Muzzle-Licking Greeting Allogrooming",
+      "title": "Why Your Dog Canine Muzzle-Licking Greeting Allogrooming",
+      "hook_framework": "Secret Meaning",
+      "script": "When your dog gently licks you, they show peaceful social respect. This ancestral ritual communicates trust and lowers stress. Does your dog give kisses?",
+      "video_search_query": "dog licking owner",
+      "category": "Social Ethology",
+      "subtopic": "Communication",
+      "unique_fact": "Muzzle-licking originates from wolf pup regurgitation requests and persists in adult domestic dogs as a benign social appeasement gesture.",
+      "angle": "Action",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog licking owner",
+      "id": "aq_1798375052_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-27T12:37:33.028417Z",
+      "used_at": "2026-12-27T12:39:16.233403Z",
+      "video_id": "NoOkgjgnO-4",
+      "original_title": "What Your Dog's Face Lick Really Means",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        25839700
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-27T20:00:00Z"
+    },
+    {
+      "topic": "Canine Pilomotor Arrector Pili Reflex",
+      "title": "Why Your Dog Canine Pilomotor Arrector Pili Reflex",
+      "hook_framework": "Warning",
+      "script": "When your dog raises back fur, an involuntary reflex occurs. Adrenaline simply fluffs their coat during excitement or surprise. Does your dog puff up?",
+      "video_search_query": "dog fur standing",
+      "category": "Autonomic Neurology",
+      "subtopic": "Reflexes",
+      "unique_fact": "Piloerection is mediated by sympathetic nervous system stimulation contracting arrector pili smooth muscle fibers, indicating emotional arousal rather than definitive aggression.",
+      "angle": "Science",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog fur standing",
+      "id": "aq_1798375052_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "What Your Dog's Raised Fur Really Means",
+      "hook_score": 10.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 0
     }
   ]
 }
