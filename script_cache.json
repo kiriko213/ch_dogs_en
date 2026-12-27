@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-27T12:39:16.234241Z",
+  "updated_at": "2026-12-27T18:02:23.236053Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5228,14 +5228,19 @@
       "development_stage": "Adult",
       "search_query": "dog fur standing",
       "id": "aq_1798375052_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-27T18:00:31.972900Z",
+      "used_at": "2026-12-27T18:02:23.235400Z",
+      "video_id": "PSSLakEY9r4",
       "original_title": "What Your Dog's Raised Fur Really Means",
       "hook_score": 10.0,
       "hook_title_score": 20,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        7197970
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-27T20:00:00Z"
     }
   ]
 }
