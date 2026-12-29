@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-27T18:02:23.247753Z",
+  "generated_at": "2026-12-29T09:14:38.354450Z",
   "kpis": {
-    "uploads": 187,
-    "views": 90632,
-    "ctr_average": 490.79,
-    "apv_average": 71.3,
-    "subscribers_gained": 185,
-    "cgs_average": 63.37,
+    "uploads": 188,
+    "views": 90760,
+    "ctr_average": 487.27,
+    "apv_average": 71.66,
+    "subscribers_gained": 187,
+    "cgs_average": 63.83,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Flea Saliva Hypersensitivity",
       "Understanding Dog Canine Coronary Collateral Circulation",
-      "Why Your Dog Canine Physiological Sighing"
+      "Why Your Dog Canine Physiological Sighing",
+      "Understanding Dog Canine Levator Anguli Oculi Medialis"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.95,
-    "failure_rate_percent": 19.05,
-    "retry_rate_percent": 16.02,
-    "upload_latency_seconds": 5.16,
-    "generation_latency_seconds": 105.87
+    "success_rate_percent": 80.69,
+    "failure_rate_percent": 19.31,
+    "retry_rate_percent": 16.31,
+    "upload_latency_seconds": 9.85,
+    "generation_latency_seconds": 62.18
   },
   "warnings": []
 }
