@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T09:14:38.354450Z",
+  "generated_at": "2026-12-29T13:57:07.088504Z",
   "kpis": {
-    "uploads": 188,
-    "views": 90760,
+    "uploads": 189,
+    "views": 90764,
     "ctr_average": 487.27,
     "apv_average": 71.66,
     "subscribers_gained": 187,
-    "cgs_average": 63.83,
+    "cgs_average": 63.55,
     "top_topics": [
       "Canine Prey Shake Motor Pattern",
       "Canine Maternal Coprophagia Sanitation",
       "Canine Late Pleistocene Wolf Divergence"
     ],
     "top_titles": [
-      "Understanding Dog Canine Coronary Collateral Circulation",
       "Why Your Dog Canine Physiological Sighing",
-      "Understanding Dog Canine Levator Anguli Oculi Medialis"
+      "Understanding Dog Canine Levator Anguli Oculi Medialis",
+      "Why Your Dog Canine Glomerular Filtration Surge"
     ]
   },
   "production_metrics": {
-    "success_rate_percent": 80.69,
-    "failure_rate_percent": 19.31,
-    "retry_rate_percent": 16.31,
-    "upload_latency_seconds": 9.85,
-    "generation_latency_seconds": 62.18
+    "success_rate_percent": 80.08,
+    "failure_rate_percent": 19.92,
+    "retry_rate_percent": 16.95,
+    "upload_latency_seconds": 10.37,
+    "generation_latency_seconds": 68.89
   },
   "warnings": []
 }

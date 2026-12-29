@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-29T09:14:38.345380Z",
+  "updated_at": "2026-12-29T13:57:07.075924Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5266,6 +5266,34 @@
       "hook_opening_score": 0,
       "video_ids": [
         8498746
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2026-12-29T20:00:00Z"
+    },
+    {
+      "topic": "Canine Colostrum Oligosaccharide Immunity",
+      "title": "Why Your Dog Canine Colostrum Oligosaccharide Immunity",
+      "hook_framework": "Myth vs Fact",
+      "script": "Early canine nursing delivers specialized sugars that feed protective gut bacteria. These complex oligosaccharides build lifelong internal defenses before antibodies fade away. How old is your dog?",
+      "video_search_query": "dog running field",
+      "category": "Immunology",
+      "subtopic": "Neonatal",
+      "unique_fact": "Maternal colostrum oligosaccharides serve as prebiotics that selectively colonize beneficial Bifidobacteria in newborn puppies.",
+      "angle": "Evolution",
+      "region": "Global",
+      "development_stage": "Puppy",
+      "search_query": "dog running field",
+      "id": "aq_1798552547_0",
+      "status": "uploaded",
+      "locked_at": "2026-12-29T13:55:47.767280Z",
+      "used_at": "2026-12-29T13:57:07.075511Z",
+      "video_id": "3zbB79eDIWQ",
+      "original_title": "The Fascinating Reason Dogs Grow",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0,
+      "video_ids": [
+        34337119
       ],
       "local_filenames": [],
       "scheduled_for": "2026-12-29T20:00:00Z"

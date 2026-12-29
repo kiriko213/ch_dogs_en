@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-29T08:48:10.748498Z",
+  "generated_at": "2026-12-29T13:28:33.000964Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 188,
+    "total_videos_analyzed": 189,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.52,
+      "cgs": 84.55,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.58,
+      "cgs": 78.61,
       "ctr": 511.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,15 +58,6 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Muzzle-Licking Greeting Allogrooming",
-      "category": "Social Ethology",
-      "cgs": 38.65,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 35
-    },
-    {
       "topic": "Canine Resource Caching Instinct",
       "category": "Behavior",
       "cgs": 35.57,
@@ -78,7 +69,7 @@
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.16,
+      "cgs": 28.15,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
@@ -87,16 +78,25 @@
     {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.28,
+      "cgs": 24.27,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
       "views": 4
     },
     {
+      "topic": "Canine Carnassial Shear Mechanics",
+      "category": "Dentition",
+      "cgs": 10.0,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
+    },
+    {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.11,
+      "cgs": 5.1,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,7 +118,7 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-29T08:48:10.748558Z"
+      "blacklisted_at": "2026-12-29T13:28:33.001001Z"
     }
   ],
   "growth_signals": {
@@ -128,6 +128,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_48.9"
+    "adjusted_by": "low_cgs_average_29.7"
   }
 }
