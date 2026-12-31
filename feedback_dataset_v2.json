@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-31T08:33:08.275089Z",
+  "generated_at": "2026-12-31T13:01:42.027837Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 190,
+    "total_videos_analyzed": 191,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.48,
+      "cgs": 84.51,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -40,7 +40,7 @@
     {
       "topic": "Canine Respiratory Sinus Arrhythmia",
       "category": "Cardiovascular Physiology",
-      "cgs": 78.62,
+      "cgs": 78.64,
       "ctr": 512.0,
       "apv": 72.24,
       "avd": 12.0,
@@ -58,18 +58,9 @@
   ],
   "losing_topics": [
     {
-      "topic": "Canine Resource Caching Instinct",
-      "category": "Behavior",
-      "cgs": 35.56,
-      "ctr": 2.0,
-      "apv": 98.0,
-      "avd": 14.0,
-      "views": 2
-    },
-    {
       "topic": "Canine Colostrum Oligosaccharide Immunity",
       "category": "Immunology",
-      "cgs": 30.3,
+      "cgs": 30.23,
       "ctr": null,
       "apv": null,
       "avd": null,
@@ -78,7 +69,7 @@
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.06,
+      "cgs": 28.05,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
@@ -87,11 +78,20 @@
     {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.13,
+      "cgs": 24.12,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
       "views": 4
+    },
+    {
+      "topic": "Canine Rapid Gastrointestinal Transit Rate",
+      "category": "Gastrointestinal Physiology",
+      "cgs": 9.5,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 0
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
@@ -118,7 +118,7 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-31T08:33:08.275167Z"
+      "blacklisted_at": "2026-12-31T13:01:42.027920Z"
     }
   ],
   "growth_signals": {
@@ -128,6 +128,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_44.4"
+    "adjusted_by": "low_cgs_average_26.4"
   }
 }
