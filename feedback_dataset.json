@@ -1,17 +1,17 @@
 {
   "feedback_version": 1,
-  "generated_at": "2026-12-31T13:01:41.057635Z",
+  "generated_at": "2026-12-31T19:46:53.293600Z",
   "top_topics": [
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "score": 65.47,
+      "score": 65.46,
       "views": 994
     },
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "score": 64.04,
+      "score": 64.15,
       "views": 714
     },
     {
@@ -23,13 +23,13 @@
     {
       "topic": "Canine Oculocardiac Reflex Bradycardia",
       "category": "Autonomic Physiology",
-      "score": 59.74,
+      "score": 59.87,
       "views": 920
     },
     {
       "topic": "Canine Geophagia Soil Ingestion",
       "category": "Gastroenterology",
-      "score": 59.06,
+      "score": 59.2,
       "views": 683
     }
   ],
@@ -37,7 +37,7 @@
     {
       "topic": "Canine Heat Exhaustion Panting Limits",
       "category": "Health",
-      "score": 1.0,
+      "score": 1.01,
       "views": 21
     },
     {

@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-31T13:03:07.011247Z",
+  "updated_at": "2026-12-31T19:48:20.046761Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5368,14 +5368,19 @@
       "development_stage": "Adult",
       "search_query": "dog face close",
       "id": "aq_1798707128_2",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2026-12-31T19:46:54.842295Z",
+      "used_at": "2026-12-31T19:48:20.046161Z",
+      "video_id": "pu57EmwLvLw",
       "original_title": "The Fascinating Reason Dogs Stain Fur",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        28829625
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2027-01-01T20:00:00Z"
     }
   ]
 }
