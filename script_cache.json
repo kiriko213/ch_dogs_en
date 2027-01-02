@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2026-12-31T19:48:20.046761Z",
+  "updated_at": "2027-01-02T08:48:44.908236Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5381,6 +5381,57 @@
       ],
       "local_filenames": [],
       "scheduled_for": "2027-01-01T20:00:00Z"
+    },
+    {
+      "topic": "Canine Tartaric Acid Grape Toxicosis",
+      "title": "Why Your Dog Canine Tartaric Acid Grape Toxicosis",
+      "hook_framework": "Warning",
+      "script": "Grapes contain hidden tartaric acid. This unique compound can overwhelm canine kidneys, so loving owners always keep sweet vineyard fruits away. What treats does yours love?",
+      "video_search_query": "dog",
+      "category": "Toxicology",
+      "subtopic": "Renal Health",
+      "unique_fact": "Canine kidneys are unable to process tartaric acid and potassium bitartrate found in grapes, causing acute proximal tubular necrosis.",
+      "angle": "Care",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "dog",
+      "id": "aq_1798879630_0",
+      "status": "uploaded",
+      "locked_at": "2027-01-02T08:47:10.889118Z",
+      "used_at": "2027-01-02T08:48:44.907596Z",
+      "video_id": "M34KVTu3AaU",
+      "original_title": "The Fascinating Reason Dogs Avoid Fruit",
+      "hook_score": 20.0,
+      "hook_title_score": 20,
+      "hook_opening_score": 20,
+      "video_ids": [
+        7628757
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2027-01-02T20:00:00Z"
+    },
+    {
+      "topic": "Canine Endogenous Ascorbic Acid Synthesis",
+      "title": "Why Your Dog Canine Endogenous Ascorbic Acid Synthesis",
+      "hook_framework": "Curiosity Gap",
+      "script": "Dogs make their own vitamins. Their liver enzymes convert glucose into fresh ascorbic acid, keeping their immune system strong without oranges. Does your dog like veggies?",
+      "video_search_query": "happy dog",
+      "category": "Nutrition",
+      "subtopic": "Biochemistry",
+      "unique_fact": "Unlike humans, canines synthesize active vitamin C internally in the liver using the enzyme gulonolactone oxidase.",
+      "angle": "Biology",
+      "region": "Global",
+      "development_stage": "Adult",
+      "search_query": "happy dog",
+      "id": "aq_1798879630_1",
+      "status": "pending",
+      "locked_at": null,
+      "used_at": null,
+      "video_id": null,
+      "original_title": "The Fascinating Reason Dogs Skip Citrus",
+      "hook_score": 0.0,
+      "hook_title_score": 0,
+      "hook_opening_score": 0
     }
   ]
 }

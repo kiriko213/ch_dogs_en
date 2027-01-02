@@ -1,9 +1,9 @@
 {
   "feedback_version": 2,
-  "generated_at": "2026-12-31T19:46:54.677519Z",
+  "generated_at": "2027-01-02T08:25:30.850286Z",
   "channel": "ch_dogs_en",
   "metadata": {
-    "total_videos_analyzed": 192,
+    "total_videos_analyzed": 193,
     "analytics_api_available": true,
     "cgs_mode": "beta",
     "data_freshness_hours": 72,
@@ -13,7 +13,7 @@
     {
       "topic": "Canine Prey Shake Motor Pattern",
       "category": "Ethology",
-      "cgs": 87.36,
+      "cgs": 87.35,
       "ctr": 994.0,
       "apv": 119.82,
       "avd": 20.0,
@@ -22,7 +22,7 @@
     {
       "topic": "Canine Maternal Coprophagia Sanitation",
       "category": "Ethology",
-      "cgs": 84.54,
+      "cgs": 84.49,
       "ctr": 714.0,
       "apv": 110.07000000000001,
       "avd": 18.0,
@@ -31,7 +31,7 @@
     {
       "topic": "Canine Late Pleistocene Wolf Divergence",
       "category": "Genetics",
-      "cgs": 84.32,
+      "cgs": 84.31,
       "ctr": 1011.0,
       "apv": 136.54,
       "avd": 23.0,
@@ -49,7 +49,7 @@
     {
       "topic": "Theobromine Hepatic Clearance",
       "category": "Toxicology",
-      "cgs": 78.51,
+      "cgs": 78.5,
       "ctr": 1210.0,
       "apv": 94.79,
       "avd": 16.0,
@@ -60,7 +60,7 @@
     {
       "topic": "Canine Oscillatory Water Shedding",
       "category": "Kinematics",
-      "cgs": 28.04,
+      "cgs": 27.97,
       "ctr": 5.0,
       "apv": 38.71,
       "avd": 6.0,
@@ -69,34 +69,34 @@
     {
       "topic": "Canine Hepatic Gluconeogenesis",
       "category": "Metabolism",
-      "cgs": 24.1,
+      "cgs": 23.99,
       "ctr": 4.0,
       "apv": 32.35,
       "avd": 5.0,
       "views": 4
     },
     {
-      "topic": "Canine Passive Range of Motion Stretches",
-      "category": "Orthopedic Biomechanics",
-      "cgs": 9.5,
-      "ctr": null,
-      "apv": null,
-      "avd": null,
-      "views": 0
-    },
-    {
       "topic": "Canine Rapid Gastrointestinal Transit Rate",
       "category": "Gastrointestinal Physiology",
-      "cgs": 9.37,
+      "cgs": 18.53,
       "ctr": null,
       "apv": null,
       "avd": null,
-      "views": 0
+      "views": 94
+    },
+    {
+      "topic": "Canine Passive Range of Motion Stretches",
+      "category": "Orthopedic Biomechanics",
+      "cgs": 9.01,
+      "ctr": null,
+      "apv": null,
+      "avd": null,
+      "views": 5
     },
     {
       "topic": "Canine Secure Base Attachment Effect",
       "category": "Psychology",
-      "cgs": 5.1,
+      "cgs": 5.09,
       "ctr": 2.0,
       "apv": 0.0,
       "avd": 0.0,
@@ -118,7 +118,7 @@
       "hook_type": "low_retention_proxy",
       "reason": "swipe_away_proxy",
       "avg_apv_proxy": 0.0,
-      "blacklisted_at": "2026-12-31T19:46:54.677596Z"
+      "blacklisted_at": "2027-01-02T08:25:30.850370Z"
     }
   ],
   "growth_signals": {
@@ -128,6 +128,6 @@
   "exploration_ratio": {
     "reinforce_pct": 80,
     "explore_pct": 20,
-    "adjusted_by": "low_cgs_average_16.3"
+    "adjusted_by": "low_cgs_average_22.1"
   }
 }
