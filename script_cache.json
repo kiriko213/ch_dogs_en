@@ -1,7 +1,7 @@
 {
   "channel": "ch_dogs_en",
   "schema_version": 2,
-  "updated_at": "2027-01-02T08:48:44.908236Z",
+  "updated_at": "2027-01-02T12:10:14.344162Z",
   "items": [
     {
       "topic": "Dog episodic memory",
@@ -5424,14 +5424,19 @@
       "development_stage": "Adult",
       "search_query": "happy dog",
       "id": "aq_1798879630_1",
-      "status": "pending",
-      "locked_at": null,
-      "used_at": null,
-      "video_id": null,
+      "status": "uploaded",
+      "locked_at": "2027-01-02T12:09:02.052073Z",
+      "used_at": "2027-01-02T12:10:14.341706Z",
+      "video_id": "DvJwwD5xOdI",
       "original_title": "The Fascinating Reason Dogs Skip Citrus",
       "hook_score": 0.0,
       "hook_title_score": 0,
-      "hook_opening_score": 0
+      "hook_opening_score": 0,
+      "video_ids": [
+        35289401
+      ],
+      "local_filenames": [],
+      "scheduled_for": "2027-01-02T20:00:00Z"
     }
   ]
 }
